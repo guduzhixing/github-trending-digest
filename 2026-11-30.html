@@ -31,27 +31,27 @@ footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
 <div class="card"><h3><a href="https://github.com/obra/superpowers">obra/superpowers</a></h3>
 <div><span class="badge">Agent Skills</span><span class="badge">开发方法论</span><span class="badge">TDD</span></div>
 <div class="stats">今日新增 826 ⭐ · 总星 329,875 · Fork 29,389 · 日榜第 2 · 全榜总星最高</div>
-<div class="verdict">💡 Jesse Vincent（obra）的 15 个技能方法论，把“资深工程师的工作习惯”写成 Agent 必须遵守的流程：先头脑风暴出设计、再开 git worktree 隔离开发、写成 2–5 分钟一小步的执行计划、子代理分工执行并互相评审、全程强制 TDD、收尾前再做一次代码评审。它覆盖 Claude Code、Cursor、Codex、Gemini CLI 等 16 个编程工具，已进 Anthropic 官方插件市场，最新 v7.0.2 于 11 月 3 日发布。争议点也很明确：技能只是提示词层面的约束，不是硬护栏；作者自测的盲评数据也没有第三方基准背书。</div>
+<div class="verdict">💡 Jesse Vincent（obra）的 15 个技能方法论，把“资深工程师的工作习惯”写成 Agent 必须遵守的流程：先头脑风暴出设计、再开 git worktree 隔离开发、写成 2–5 分钟一小步的执行计划、子代理分工执行并互相评审、全程强制 TDD、收尾前再做一次代码评审。它覆盖 Claude Code、Cursor、Codex、Gemini CLI 等 16 个编程工具，已进 Anthropic 官方插件市场。争议点也很明确：技能只是提示词层面的约束，不是硬护栏；效果数据来自作者自测，无第三方基准背书。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a></h3>
 <div><span class="badge">Agent 原生化</span><span class="badge">CLI 生成</span><span class="badge">港大</span></div>
 <div class="stats">今日新增 622 ⭐ · 总星 68,161 · Fork 6,333 · 日榜第 3 · Python 榜第 2</div>
-<div class="verdict">💡 港大 HKUDS 数据智能实验室的作品，论点很直白：今天的软件是给人用的，明天的用户是 Agent。它给桌面软件生成一层命令行：七阶段生成器读源码、把界面操作映射到底层 API，再生成带 JSON 输出与撤销/重做的 Click 命令行，Agent 像调普通命令一样操作软件。配套的 CLI-Hub 注册表已有 100 多个现成 CLI，覆盖 Blender、GIMP、LibreOffice、Zotero、Obsidian、n8n 等。和 MCP 路线的区别在于它不模拟点击、不读屏幕，直接调软件本身，确定性更强。Apache-2.0 开源，附 arXiv 技术报告。</div>
+<div class="verdict">💡 港大 HKUDS 数据智能实验室的作品，论点很直白：今天的软件是给人用的，明天的用户是 Agent。它给桌面软件生成一层命令行：七阶段生成器读源码、把界面操作映射到底层 API，再生成带 JSON 输出与撤销/重做的 Click 命令行。配套的 CLI-Hub 注册表已有 100 多个现成 CLI，覆盖 Blender、GIMP、LibreOffice、Zotero、Obsidian、n8n 等。和 MCP 路线的区别在于它不模拟点击、不读屏幕，直接调软件本身，确定性更强。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a></h3>
 <div><span class="badge">LLM 教学</span><span class="badge">从零训练</span><span class="badge">PyTorch</span></div>
 <div class="stats">今日新增 353 ⭐ · 总星 72,968 · Fork 9,629 · 日榜第 4 · Python 榜第 3</div>
-<div class="verdict">💡 一个 64M 参数的小模型，约 GPT-3 的 1/2700，却把 LLM 全流程都走了一遍：分词、预训练、SFT、LoRA、DPO、PPO、GRPO、工具调用、蒸馏，全部用原生 PyTorch 手写，一个阶段一个可读脚本。招牌的“2 小时 3 块钱”要读准口径：mini 数据集预训练加 SFT 各跑 1 个 epoch，在单张 3090 上约 2.31 小时、租卡约 3 元；完整流程与 RL 阶段要久得多，作者自己的机器是 8 张 3090。另有 198M 总参数、64M 激活的 MoE 版本，权重可转 transformers、llama.cpp、Ollama 与 vLLM。定位是教学仓库而非实用模型。</div>
+<div class="verdict">💡 一个 64M 参数的小模型，却把 LLM 全流程都走了一遍：分词、预训练、SFT、LoRA、DPO、PPO、GRPO、工具调用、蒸馏，全部用原生 PyTorch 手写。招牌的“2 小时 3 块钱”要读准口径：mini 数据集预训练加 SFT 各跑 1 个 epoch，在单张 3090 上约 2.31 小时、租卡约 3 元；完整流程与 RL 阶段要久得多，作者自己的机器是 8 张 3090。另有 198M 总参数、64M 激活的 MoE 版，权重可转主流推理框架。定位是教学仓库而非实用模型。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/cursor/plugins">cursor/plugins</a></h3>
 <div><span class="badge">Cursor 插件</span><span class="badge">官方规范</span><span class="badge">插件市场</span></div>
 <div class="stats">今日新增 175 ⭐ · 总星 20,382 · Fork 2,380 · 日榜第 5 · TypeScript 榜第 1</div>
-<div class="verdict">💡 11 月 24 日随 Cursor 官方插件规范一同发布的仓库：一个插件就是一个带 <code>.cursor-plugin/plugin.json</code> 清单的目录，可打包规则（.mdc）、技能、自定义 Agent、斜杠命令、钩子、MCP 服务器与变量声明七类组件，零构建、Git 分发；同时兼容开放的 Agent Plugins 标准（根目录 plugin.json），跨工具可移植。README 表中已有 150 个官方插件，122 个是集成类，GitHub、Playwright、Salesforce、Notion 等 SaaS 厂商基本到齐；团队市场可统一分发给全员。生态刚起步一周，第三方插件质量参差，安装前看清它要哪些权限与变量。</div>
+<div class="verdict">💡 11 月 24 日随 Cursor 官方插件规范一同发布的仓库：一个插件就是一个带 <code>.cursor-plugin/plugin.json</code> 清单的目录，可打包规则（.mdc）、技能、自定义 Agent、斜杠命令、钩子、MCP 服务器与变量声明七类组件，零构建、Git 分发。README 表中已有 150 个官方插件，集成类占 122 个；团队市场可统一分发给全员。生态刚起步一周，第三方插件质量参差，安装前看清它要哪些权限与变量。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></h3>
 <div><span class="badge">代码评审</span><span class="badge">混合架构</span><span class="badge">阿里</span></div>
 <div class="stats">周新增 1,958 ⭐ · 总星 57,236 · Fork 4,706 · 周榜第 5</div>
-<div class="verdict">💡 阿里内部 AI 代码评审助手的开源版，Go 实现，Apache-2.0。核心主张是“确定性工程 × Agent”：文件选择等绝不能错的环节用工程逻辑锁死，只把需要判断的环节交给模型；读 Git diff 出带行号的结构化评审意见，配 VS Code 插件与 Agent 技能，可进 CI 也可进 Agent 工作流。项目方自建基准称同模型下比通用 Agent 精度与 F1 更高、token 仅约九分之一——这是自家基准数据，引用时要注明来源；官方说法是在阿里内部服务数万开发者两年、发现数百万缺陷。适合 PR 量大、想把评审接进流程的团队。</div>
+<div class="verdict">💡 阿里内部 AI 代码评审助手的开源版，Go 实现，Apache-2.0。核心主张是“确定性工程 × Agent”：文件选择等绝不能错的环节用工程逻辑锁死，只把需要判断的环节交给模型；读 Git diff 出带行号的结构化评审意见，配 VS Code 插件与 Agent 技能，可进 CI 也可进 Agent 工作流。项目方自建基准称同模型下比通用 Agent 精度与 F1 更高、token 仅约九分之一——这是自家基准数据，引用时要注明来源。适合 PR 量大、想把评审接进流程的团队。</div>
 </div>
 </section>
 <section><h2>日榜其余一句话点评</h2>
