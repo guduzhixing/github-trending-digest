@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 热榜解说 · 12月5日</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
+.wrap{max-width:720px;margin:0 auto}
+header{text-align:center;padding:36px 0 8px}
+header .kicker{color:#58a6ff;font-size:13px;letter-spacing:4px;margin-bottom:12px}
+header h1{font-size:30px;font-weight:800;letter-spacing:1px}
+header .sub{color:#8b949e;font-size:13px;margin-top:10px}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:20px;background:#161b22;border:1px solid #30363d;color:#8b949e;margin:3px 4px 3px 0}
+section{margin-top:36px}
+section>h2{font-size:19px;margin-bottom:16px;padding-left:12px;border-left:4px solid #58a6ff}
+.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:22px;margin-bottom:18px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card h3 a{color:#58a6ff;text-decoration:none}
+.stats{font-size:13px;color:#8b949e;margin:8px 0 12px}
+.stats b{color:#f778ba;font-size:15px}
+.card p{font-size:14.5px;color:#c9d1d9;margin-bottom:10px}
+.verdict{background:#0d1117;border-left:3px solid #3fb950;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#a5d6a7;margin-top:12px}
+ul.tight{list-style:none}
+ul.tight li{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px 16px;margin-bottom:10px;font-size:14px;color:#c9d1d9}
+ul.tight li a{color:#58a6ff;text-decoration:none;font-weight:600}
+code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
+footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
+</style></head>
+<body><div class="wrap">
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月5日</h1><div class="sub">榜单十天不变的格局被打破：日榜、周榜、月榜阵容同时大换血，Agent Skills 与多 Agent 编排仍是主线，Anthropic 的 Lean 形式化数学登上周榜首</div></header>
+<div><section><h2>重点项目</h2>
+<div class="card"><h3><a href="https://github.com/mattpocock/skills">mattpocock/skills</a></h3>
+<div><span class="badge">Agent Skills</span><span class="badge">编程方法论</span><span class="badge">TypeScript</span></div>
+<div class="stats">今日新增 694 ⭐ · 总星 339,520 · Fork 28,692 · 日榜第 1</div>
+<div class="verdict">💡 Total TypeScript 作者 Matt Pocock 开源的个人 Agent 技能集，口号是“给真正的工程师用的技能，直接来自我的 .agents 目录”。全库近 40 个技能，围绕编码 Agent 的四种典型翻车设计：对不齐需求就先“拷问”你（grill-me、grill-with-docs，回答沉淀成术语表与 ADR）；Agent 话太多就立共享语言（GLOSSARY.md）；代码跑不通就上反馈环（tdd 红绿重构、diagnosing-bugs 分阶段诊断）；越写越乱就天天做架构（to-spec、improve-codebase-architecture）。它刻意不做 GSD、BMAD 那种“接管流程”的重框架，坚持小而可组合，支持 Claude Code、Codex、Copilot、Gemini CLI 等，MIT 开源。总星 33.9 万，已是 GitHub 星数最高的仓库之一。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a></h3>
+<div><span class="badge">AI Coworker</span><span class="badge">桌面 Agent</span><span class="badge">本地优先</span></div>
+<div class="stats">今日新增 297 ⭐ · 总星 20,405 · Fork 2,953 · 日榜第 4 · Python 榜第 1</div>
+<div class="verdict">💡 吴恩达与 Rohit Prasad 7 月发布的开源“AI 同事”，定位是交付成品而不是聊天记录：读你的文件、跑命令、调 GitHub、Slack、日历等 25 个以上办公应用，交回一份写好的简报、表格或审过的 PR，动敏感操作前先请示。桌面应用本地优先，对话与密钥存在本机；另有 Harness SDK（Rust 引擎），供开发者把 Agent 循环、审批与持久会话嵌进自己的应用。模型中立，GPT、Claude、Gemini、Kimi、GLM、DeepSeek 都能接，也能走 Ollama 跑本地模型，免费开源（MIT）。发布 9 天即破万星，靠的是“开放、不绑定任何一家模型厂商”的立场。仍是公开 Beta：Windows 安装包未签名、暂无 Linux 桌面版。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/stablyai/orca">stablyai/orca</a></h3>
+<div><span class="badge">多 Agent 编排</span><span class="badge">Agent 开发环境</span><span class="badge">并行工作树</span></div>
+<div class="stats">周新增 14,211 ⭐ · 总星 156,455 · Fork 约 9,370 · 周榜第 11 · 本周吸星最多</div>
+<div class="verdict">💡 Stably AI 的开源 ADE（Agent 开发环境），本周新增 1.42 万星，是周榜所有项目里吸星最多的。它的出发点不是再造一个编程 Agent，而是解决“一个 Agent 一次只能干一件事”的瓶颈：把 Claude Code、Codex、Gemini、Grok、Cursor CLI 等 30 多个命令行 Agent 同时跑起来，每个占一个隔离的 git worktree，互不干扰，最后并排比较结果、合并最优的一份。账单走你自己的订阅，中间没有计费层；还支持从 Slack、Linear、GitHub 或定时任务派活，Bot 的记忆就是可读可改的 SOUL.md 与 MEMORY.md，手机端能随时查看与介入。仓库 2026 年 3 月创建，8 个月涨到 15.6 万星，MIT 开源，桌面、移动与远程运行时全有。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/thesysdev/openui">thesysdev/openui</a></h3>
+<div><span class="badge">生成式 UI</span><span class="badge">Agent 界面</span><span class="badge">流式渲染</span></div>
+<div class="stats">今日新增 231 ⭐ · 总星 17,177 · Fork 1,195 · 日榜第 3 · TypeScript 榜第 1</div>
+<div class="verdict">💡 Thesys 的开源生成式 UI 框架，自称“生成式 UI 的开放标准”：让 AI 应用不再只回一段纯文本，而是直接返回可交互的图表、表单与仪表盘。核心是 OpenUI Lang，一种紧凑的流式语言——模型按行输出组件声明，客户端边收边渲染，支持 React、Vue、Svelte、Angular 四端；组件先用 Zod Schema 注册，提示词由组件库自动生成。官方基准称 OpenUI Lang 比等价 JSON 省约 67% 的 token（七组 UI 场景、方法论公开在仓库 benchmarks 目录下）。MIT 开源，另有同名托管服务。需要注意的是，“标准”之名是项目自己的口号，1.0 规范一度以未合并的 PR 形式存在，生态仍在演进。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a></h3>
+<div><span class="badge">形式化数学</span><span class="badge">Lean 4</span><span class="badge">AI 科研</span></div>
+<div class="stats">周新增 761 ⭐ · 总星 1,912 · 周榜第 1</div>
+<div class="verdict">💡 Anthropic 公开的 Lean 4 形式化数学仓库，本周登上周榜首。11 月 30 日新添的 lattices 目录是这次上榜的直接原因：四篇格密码论文及配套 Lean 4 形式化，共 132 条主定理与 190 条中间结论，涉及格上的准多项式时间量子算法、SVP 到 SIS/SIVP/LWE 的归约等，结论由内部 Claude 研究模型发现、形式化本身也由 AI 模型写成。仓库另有两项秋季成果的形式化：可能证伪指数时间假设的 3-SAT 算法（eth），以及 VP 不等于 VNP 的证明（vp-vnp）。验证链路是亮点：lake build 编译证明、Comparator 工具用 Lean 内核与独立编写的 nanoda 内核双重回放，只认三条标准公理。但作者自己划了边界：这是不维护、不接受贡献的研究产物（Apache-2.0），结论都是渐近意义的，对 ML-KEM、ML-DSA 等实际参数没有现实威胁。</div>
+</div>
+</section>
+<section><h2>日榜其余一句话点评</h2>
+<ul class="tight">
+<li><a href="https://github.com/bitcoin/bitcoin">bitcoin/bitcoin</a> — 今日新增 49，总星 91,022，日榜第 2；比特币核心客户端集成树，老牌基础设施的日常露面。</li>
+<li><a href="https://github.com/Universidade-Livre/ciencia-da-computacao">Universidade-Livre/ciencia-da-computacao</a> — 今日新增 59，总星 21,308；面向自学者的计算机科学免费课程路径（葡萄牙语）。</li>
+<li><a href="https://github.com/ravindu644/Droidspaces-OSS">ravindu644/Droidspaces-OSS</a> — 今日新增 135，总星 3,071；安卓与 Linux 上轻量类 LXC 容器运行时，号称零性能损耗跑完整发行版。</li>
+<li><a href="https://github.com/Infisical/infisical">Infisical/infisical</a> — 今日新增 66，总星 31,344；开源密钥、证书与 AI Agent 访问管理平台。</li>
+<li><a href="https://github.com/cursor/plugins">cursor/plugins</a> — 今日新增 279，总星 21,648，日榜唯一留榜的老面孔；Cursor 官方插件规范与官方插件集。</li>
+<li><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a> — 今日新增 158，总星 60,597；给编码 Agent 用的 Chrome DevTools。</li>
+<li><a href="https://github.com/TauricResearch/TradingAgents">TauricResearch/TradingAgents</a> — 今日新增 215，总星 125,094；多 Agent 金融研究框架，模拟交易员团队做研报与决策。</li>
+</ul>
+</section>
+<section><h2>周榜 / 月榜</h2>
+<ul class="tight">
+<li>与昨日数据相比，日榜 10 席中 9 席为新面孔，周榜 14 席中 12 席为新面孔，月榜 18 席中 9 席为新面孔；此前连续十天阵容不变的格局就此打破。</li>
+<li>周榜第 1 是 <a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a>，周新增 761，总星 1,912；第 2 位 <a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a> 周新增 2,050，总星 45,489，无需训练改模型行为的工具。</li>
+<li><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a> 周新增 9,864，总星 35,294，周榜第 3；同时是月榜第 1，月新增 29,974——给 Claude Code 用的漏洞挖掘与红队技能包，85 个技能源自 681 份 HackerOne 公开报告；只应在自己拥有或获书面授权的目标上使用。</li>
+<li><a href="https://github.com/obra/superpowers">obra/superpowers</a> 周新增 6,175，总星 332,833，全榜总星最高的项目；RT 作者 Jesse Vincent 的 Agent 软件开发方法论，月新增 24,626。</li>
+<li><a href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a> 周新增 4,880，总星 79,178；给编码 Agent 用的图表设计技能，54 种图表类型，口号“No Mermaid slop”。</li>
+<li><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a> 周新增 4,676，总星 22,078；开源的 OpusClip 替代品，本地优先的 AI 剪辑桌面工具。</li>
+<li><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a> 周新增 4,550，总星 80,678；自称“第一搜索引擎”的 Agent 调研技能，并行查 30 多个来源出带引用的简报。</li>
+<li><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> 周新增 4,236，总星 70,976；港大出品，让桌面软件长出命令行供 Agent 直接调用。</li>
+<li><a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a> 周新增 3,289，总星 133,421；知名品牌设计系统 DESIGN.md 文件合集。</li>
+<li><a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a> 周新增 3,257，总星 82,390；下一代知识库，对标 Notion 与 Miro。</li>
+<li><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a> 周新增 2,963，总星 16,472；Google Labs 给 Stitch MCP 做的 Agent 技能库。</li>
+<li><a href="https://github.com/yc-software/qm">yc-software/qm</a> 周新增 440，总星 16,261，周榜新入第 13；面向团队的多人 Agent 协作框架。</li>
+<li>月新增星数最多的仍是 <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a>，月新增 44,283，总星 89,478，月榜第 8；用手机远程操控 Claude Code、Codex 等 Agent 的工具。</li>
+<li><a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> 月新增 25,867，总星 121,073；按用户名跨社交网络找账号的老牌工具。</li>
+<li><a href="https://github.com/milind-soni/OpenMausBot">milind-soni/OpenMausBot</a> 月新增 18,877，总星 30,610；开源的 Grok Bot 替代品，Bot 自带一台虚拟机干活。</li>
+<li><a href="https://github.com/anthropics/skills">anthropics/skills</a> 月新增 17,628，总星 204,404；Anthropic 官方 Agent Skills 仓库。</li>
+<li><a href="https://github.com/NVIDIA/auto-ontology">NVIDIA/auto-ontology</a> 月新增 15,591，总星 19,187，月榜新入第 11；英伟达的语义图谱推理框架。</li>
+<li><a href="https://github.com/google/elephant-goldfish-model">google/elephant-goldfish-model</a> 月新增 13,408，总星 24,987，月榜新入第 15；谷歌的 Agent 辅助软件设计与评审开源插件。</li>
+<li><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a> 月新增 10,163，总星 55,524；给 AI Agent 用的浏览器自动化 CLI。</li>
+<li><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a> 月新增 9,734，总星 14,277；给编码 Agent 用的本地视频编辑器，41 个 FFmpeg 工具。</li>
+<li><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a> 月新增 8,748，总星 75,976，月榜新入第 17；LLM 驱动的多市场股票智能分析系统。</li>
+<li><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> 月新增 3,790，总星 70,443，月榜新入第 18；真正独立的浏览器。</li>
+</ul>
+</section>
+<section><h2>开发者榜</h2>
+<ul class="tight">
+<li><a href="https://github.com/pbakaus">pbakaus</a> — 今日开发者榜第 1（与昨日相同），代表作 <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a>，月新增 2 万以上的 Agent 设计词汇表作者。</li>
+<li><a href="https://github.com/derekross">derekross</a> — 今日开发者榜第 2（新入前 25），代表作 <a href="https://github.com/derekross/omamobile">derekross/omamobile</a>。</li>
+<li><a href="https://github.com/sam-goodwin">sam-goodwin</a> — 今日开发者榜第 3（新入前 25），代表作 <a href="https://github.com/sam-goodwin/vocs">sam-goodwin/vocs</a>。</li>
+<li><a href="https://github.com/deepcoldy">deepcoldy</a> — 今日开发者榜第 4（新入前 25），代表作 <a href="https://github.com/deepcoldy/botmux">deepcoldy/botmux</a>。</li>
+<li><a href="https://github.com/backnotprop">backnotprop</a> — 今日开发者榜第 5（与昨日相同），代表作 <a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a>，周榜前列的多 Agent 协作工作台作者。</li>
+<li><a href="https://github.com/zhayujie">zhayujie</a> — 今日开发者榜第 7（昨日第 16），代表作 <a href="https://github.com/zhayujie/CowAgent">zhayujie/CowAgent</a>。</li>
+<li><a href="https://github.com/slavakurilyak">slavakurilyak</a> — 今日开发者榜第 8（昨日第 13），代表作 <a href="https://github.com/slavakurilyak/awesome-ai-agents">slavakurilyak/awesome-ai-agents</a>。</li>
+<li><a href="https://github.com/lalalune">lalalune</a> — 今日开发者榜第 9（昨日第 3），代表作 <a href="https://github.com/lalalune/vibestack">lalalune/vibestack</a>。</li>
+<li>开发者榜同样大洗牌：前 25 中 16 位为新面孔，昨日第 2 的 tiensonqin、第 4 的 colbymchenry、第 6 的 code-yeongyu、第 7 的 odykyi 等全部跌出前 25。</li>
+</ul>
+</section>
+<section><h2>分语言榜</h2>
+<ul class="tight">
+<li>Python 榜由 <a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a> 领跑，单日新增 297；增速最快的是 <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a>，单日新增 611，总星 158,769；<a href="https://github.com/ethanplusai/sellbird">ethanplusai/sellbird</a> 单日新增 291，总星 8,363；<a href="https://github.com/usestrix/strix">usestrix/strix</a> 单日新增 204，总星 79,120；<a href="https://github.com/Shubhamsaboo/awesome-llm-apps">Shubhamsaboo/awesome-llm-apps</a> 单日新增 143，总星 146,888。</li>
+<li>TypeScript 榜由 <a href="https://github.com/thesysdev/openui">thesysdev/openui</a> 领跑；增速最快的是 <a href="https://github.com/stablyai/orca">stablyai/orca</a>，单日新增 2,327，总星 156,454；<a href="https://github.com/cursor/plugins">cursor/plugins</a> 单日新增 279；<a href="https://github.com/WhiteTowerAI/ohmygame">WhiteTowerAI/ohmygame</a> 单日新增 266，总星 5,331；<a href="https://github.com/meta/astryx">meta/astryx</a> 单日新增 243，总星 34,920；<a href="https://github.com/TauricResearch/TradingAgents">TauricResearch/TradingAgents</a> 单日新增 215。</li>
+<li>Rust 榜增速领跑的是 <a href="https://github.com/dmtrKovalenko/fframes">dmtrKovalenko/fframes</a>，单日新增 481，总星 5,194；<a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a> 单日新增 190，总星 55,524；<a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a> 单日新增 152，总星 9,729。</li>
+<li>Go 榜由 <a href="https://github.com/jiwoochris/artex-global">jiwoochris/artex-global</a> 领跑，单日新增 203，总星 5,957；<a href="https://github.com/multica-ai/multica">multica-ai/multica</a> 单日新增 197，总星 59,185；<a href="https://github.com/Tencent/WeKnora">Tencent/WeKnora</a> 单日新增 92，总星 38,862。</li>
+</ul>
+<p>数据口径：未登录抓取 github.com/trending 页面解析；日榜 10 条、周榜 14 条、月榜 18 条、开发者榜 25 位；星数为采集时刻的页面数值，“今日新增”指该榜单周期内的新增星数；与昨日数据文件相比，日榜 10 席中 9 席、周榜 14 席中 12 席、月榜 18 席中 9 席为新面孔，开发者榜前 25 中 16 位为新面孔；采集时间 2026-12-05 08:21（Asia/Shanghai），采集成功，无错误。</p>
+</section>
+<footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
+</div></div></body></html>
