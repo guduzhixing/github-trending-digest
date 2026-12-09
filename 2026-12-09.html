@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 热榜解说 · 12月9日</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
+.wrap{max-width:720px;margin:0 auto}
+header{text-align:center;padding:36px 0 8px}
+header .kicker{color:#58a6ff;font-size:13px;letter-spacing:4px;margin-bottom:12px}
+header h1{font-size:30px;font-weight:800;letter-spacing:1px}
+header .sub{color:#8b949e;font-size:13px;margin-top:10px}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:20px;background:#161b22;border:1px solid #30363d;color:#8b949e;margin:3px 4px 3px 0}
+section{margin-top:36px}
+section>h2{font-size:19px;margin-bottom:16px;padding-left:12px;border-left:4px solid #58a6ff}
+.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:22px;margin-bottom:18px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card h3 a{color:#58a6ff;text-decoration:none}
+.stats{font-size:13px;color:#8b949e;margin:8px 0 12px}
+.stats b{color:#f778ba;font-size:15px}
+.card p{font-size:14.5px;color:#c9d1d9;margin-bottom:10px}
+.verdict{background:#0d1117;border-left:3px solid #3fb950;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#a5d6a7;margin-top:12px}
+ul.tight{list-style:none}
+ul.tight li{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px 16px;margin-bottom:10px;font-size:14px;color:#c9d1d9}
+ul.tight li a{color:#58a6ff;text-decoration:none;font-weight:600}
+code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
+footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
+</style></head>
+<body><div class="wrap">
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月9日</h1><div class="sub">今日主线：Agent 技能与本地推理双线爆发——ICM 方法论一日吸星 1709，Magnitude 让大模型跑进寻常电脑；周榜 Orca 单周狂揽 1.7 万星，月榜 t3code 远程控 agent 成新标配。</div></header>
+<div><section><h2>今日重点</h2>
+<div class="card"><h3><a href="https://github.com/RinDig/icm-architect">RinDig/icm-architect</a></h3>
+<div><span class="badge">Agent Skill</span><span class="badge">ICM 方法论</span><span class="badge">Claude Code / Codex / Gemini CLI</span></div>
+<div class="stats">今日新增 1,709 星 · 总星 10,022 · 日榜第 3</div>
+<p>一个把&quot;文件夹结构当作 agent 架构&quot;的 agent 技能，源自 Van Clief 与 McDermott 的论文《Interpretable Context Methodology》。它不用编排代码，改用编号文件夹承载执行顺序、层级承载上下文范围、纯 Markdown 文件承载状态：单个 agent 按需读对文件，就能干出多 agent 框架的活，而人打开任意文件夹都能看清系统处在什么状态。提供 Build（从零搭建工作区）与 Restructure（审计现有文件夹、按 catalog / contract / factory / product / dead 分类迁移）两种模式，内置&quot;walk test&quot;校验——一个零记忆的 agent 只凭文件能否定向、行动并汇报状态。遵循 Agent Skills 开放标准，Claude Code、Codex、Gemini CLI、Cursor、Copilot 通吃，7 月创建、仅 13 次提交就冲上日榜前三。</p>
+<div class="verdict">💡 点评：技能（skill）正在从&quot;提示词包&quot;升级为&quot;方法论载体&quot;，这支是本月最值得抄作业的一份——适合所有在搭 agent 工作流、被多 agent 编排复杂度折磨的人。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></h3>
+<div><span class="badge">本地推理</span><span class="badge">稀疏 MoE</span><span class="badge">Apple Silicon / NVIDIA / AMD</span></div>
+<div class="stats">今日新增 1,409 星 · 总星 13,043 · 日榜第 11 · 本周新增 3,172 星</div>
+<p>开源推理引擎，解决一个具体痛点：大模型放不进显存怎么办。它把模型按&quot;专家&quot;分层铺开——显存放共享层和最常用专家，内存放次常用专家，NVMe SSD 放其余部分；当前主流大模型多为稀疏 MoE，每 token 只激活约 5% 的专家，引擎会预测并提前把需要的专家从 SSD 预取到内存再到显存。同时按你的实际芯片自动调优内核、给每个模型配最合适的推测解码草稿模型，号称比通用引擎更快。一键接入 Pi、OpenCode、Claude Code、Codex 等 agent，Apache 2.0 协议，下载后离线可用、提示词不出本机。</p>
+<div class="verdict">💡 点评：本地推理的竞争焦点已从&quot;能不能跑&quot;转向&quot;在普通硬件上跑多快&quot;；Mac 和普通 PC 用户想白嫖大模型能力，这支是目前最顺手的入口。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/thesysdev/openui">thesysdev/openui</a></h3>
+<div><span class="badge">生成式 UI</span><span class="badge">开放标准</span><span class="badge">OpenUI Lang</span></div>
+<div class="stats">今日新增 1,187 星 · 总星 21,529 · 日榜第 8</div>
+<p>生成式 UI 的开放标准。核心是一门为模型输出 UI 而设计的紧凑流式语言 OpenUI Lang：组件库先生成系统提示词约束模型能用什么组件，模型边生成边流式输出，渲染器随 token 到达逐步画出界面；自测基准显示比等效 JSON 省约 52% 的 token。运行时覆盖 React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose，同一份输出还能编译成 Slack、Teams、Discord、Telegram、WhatsApp 的原生交互消息，另有 LangChain/LangGraph 与 assistant-ui 集成。</p>
+<div class="verdict">💡 点评：AI 助手正在从&quot;只会打字&quot;进化到&quot;直接给你一个能点的界面&quot;，OpenUI 想当这层的通用协议；做 Copilot 类产品、聊天机器人前端的人值得跟进。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/stablyai/orca">stablyai/orca</a></h3>
+<div><span class="badge">Agent 机队</span><span class="badge">桌面 + 手机</span><span class="badge">MIT</span></div>
+<div class="stats">本周新增 17,137 星 · 总星 166,415 · 周榜第 5</div>
+<p>用你自己的订阅（Claude Code、Grok、Agy、Codex 等）跑一支 bot 机队。在 Slack、Linear 或 GitHub 里向 bot 派活，回来的是经过测试的 PR；一个主 agent 拆任务、多 worker 在各自 worktree 里并行干活；远程服务器或云 VM 让 agent 在你合上笔记本后继续跑，手机 App 随时收到&quot;需要你拍板&quot;的提醒并接管对话。支持几乎所有能跑在终端里的 CLI agent，另有日程触发、Markdown 记忆、diff 行级批注等一整套围着&quot;人审 AI 产出&quot;转的功能。</p>
+<div class="verdict">💡 点评：本周涨幅断层第一——&quot;一个人指挥一群 agent&quot;正在从极客玩法变成默认工作方式；它与 t3code 的路线之争（桌面机队 vs 手机遥控）是接下来最值得看的对位。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a></h3>
+<div><span class="badge">远程控制</span><span class="badge">Claude Code / Codex</span><span class="badge">手机端</span></div>
+<div class="stats">本月新增 41,921 星 · 总星 93,549 · 月榜前列</div>
+<p>从任何电脑或手机远程控制 Claude Code、Codex 等 coding agent 的工具：出门在外也能派活、看进度、回消息，agent 在家里的机器上接着干。月榜单月新增 4.2 万星，是本月涨幅最猛的开发者工具之一，与 Orca 同属&quot;agent 不再被绑在工位上&quot;这波浪潮的两极——一个重桌面机队编排，一个重随时随地遥控。</p>
+<div class="verdict">💡 点评：如果你已经在用 Claude Code 做主力开发，t3code 是把&quot;下班时间&quot;也变成 agent 工作时间的最低成本方案；值得装上试一次。</div>
+</div>
+</section>
+<section><h2>日榜其余</h2>
+<ul class="tight">
+<li><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a>：Chrome 官方给 coding agent 的 DevTools MCP，今日 +398 星、日榜第 1，总星 62,226——浏览器自动化正式成为 agent 标配能力。</li>
+<li><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a>：自主红队黑客 agent，今日 +714 星，总星 9,199——攻防自动化也上榜了，安全从业者会多看两眼。</li>
+<li><a href="https://github.com/jesdga95/basalt">jesdga95/basalt</a>：专为 NVIDIA Blackwell 优化的本地推理引擎，今日 +618 星、总星 4,586，本周累计 +1,879——新卡一出，配套推理栈立刻有人卷。</li>
+<li><a href="https://github.com/jackwener/OpenCLI">jackwener/OpenCLI</a>：把任意网站变成 CLI、让 agent 操作你已登录的 Chrome，170+ 内置站点适配器，今日 +575 星，总星 32,762。</li>
+<li><a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a>：本地跑训 LLM 与扩散模型的 UI，刚支持 Qwen4、DeepSeek-V4.1、MiniMax-H3 等新模型，今日 +465 星，总星 82,531。</li>
+<li><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a>：吴恩达的新项目，今日 +247 星、总星 22,169，本周累计 +2,300——仓库简介未写明细节，单凭作者名气就冲榜，后续值得看它到底做什么。</li>
+<li><a href="https://github.com/rohitg00/ai-engineering-from-scratch">rohitg00/ai-engineering-from-scratch</a>：AI 工程从零学起的开源教程，今日 +219 星，总星 82,374。</li>
+<li><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo</a>：多智能体 swarm 编排框架，今日 +129 星，总星 83,394。</li>
+<li>云原生老将集体回归：<a href="https://github.com/helm/helm">helm/helm</a> +23、<a href="https://github.com/fluxcd/flux2">fluxcd/flux2</a> +13、<a href="https://github.com/rancher/rancher">rancher/rancher</a> +14、<a href="https://github.com/goharbor/harbor">goharbor/harbor</a> +24、<a href="https://github.com/prometheus/prometheus">prometheus/prometheus</a> +43、<a href="https://github.com/grafana/loki">grafana/loki</a> +29——Kubernetes 生态一日六将同登日榜，属少见的&quot;基建日&quot;。</li>
+<li><a href="https://github.com/nodejs/node">nodejs/node</a> +45、<a href="https://github.com/elastic/elasticsearch">elastic/elasticsearch</a> +18、<a href="https://github.com/prettier/prettier">prettier/prettier</a> +19、<a href="https://github.com/zeux/meshoptimizer">zeux/meshoptimizer</a> +27：基建与工具链的日常流量。</li>
+</ul>
+</section>
+<section><h2>周榜 / 月榜</h2>
+<ul class="tight">
+<li>周榜冠军是 <a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a>：收集各大品牌设计系统的 DESIGN.md，丢一份进项目就能让 coding agent 生成风格一致的 UI，本周 +7,273 星、总星 137,517——&quot;设计系统即提示词&quot;成了新共识。</li>
+<li><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a>：无需训练即可修改语言模型行为——去审查、降谄媚、去套话，本周 +1,942 星，总星 46,439；月榜累计 +6,583。</li>
+<li><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a>：Anthropic 的 Lean 形式化数学仓库，本周 +804 星，总星 2,316——体量小但来头大。</li>
+<li><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a>：自称第一的 agent 社交搜索引擎技能，横跨 Reddit、X、YouTube、TikTok 等 15+ 信源，本周 +3,692 星、月榜累计 +15,596，总星 82,394。</li>
+<li><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a>：开源 OpusClip 替代品，本地优先的 AI 剪辑工具，长视频一键剪短视频，本周 +3,360 星，总星 23,359。</li>
+<li><a href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a>：给 Claude Code 等用的编辑级图表设计技能，54 种图表类型，本周 +3,943 星，总星 80,797。</li>
+<li><a href="https://github.com/kunkundi/crossdesk">kunkundi/crossdesk</a>：支持 Web 客户端的轻量跨平台远程桌面，本周 +2,514 星，总星 12,749。</li>
+<li><a href="https://github.com/cursor/plugins">cursor/plugins</a>：Cursor 官方插件规范与插件集，本周 +1,782 星，总星 22,548。</li>
+<li>月榜方面：<a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a> 单月 +31,462 星（85 个漏洞猎手技能、681 份披露报告模式）；<a href="https://github.com/obra/superpowers">obra/superpowers</a> +24,572 星，总星 335,030；Meta 的开源设计系统 <a href="https://github.com/meta/astryx">meta/astryx</a> +20,739 星；<a href="https://github.com/anthropics/skills">anthropics/skills</a> +17,301 星，总星 205,920——Agent Skills 是贯穿整个月榜的最大主题。</li>
+</ul>
+</section>
+<section><h2>开发者榜</h2>
+<ul class="tight">
+<li><a href="https://github.com/tt-a1i">tt-a1i</a>：凭借 archify 登顶今日开发者榜。</li>
+<li><a href="https://github.com/hoangsvit">hoangsvit</a>：google-ai 项目受到关注。</li>
+<li><a href="https://github.com/koala73">koala73</a>：worldmonitor——开源实时全球情报仪表盘，今日 TypeScript 榜 +93 星。</li>
+<li><a href="https://github.com/ruvnet">ruvnet</a>：ruflo 作者，今日双榜（项目与作者）同时上榜。</li>
+<li><a href="https://github.com/mitchellh">mitchellh</a>：HashiCorp 联合创始人，vouch 项目上榜。</li>
+<li><a href="https://github.com/teorth">teorth</a>：陶哲轩，analysis 项目持续受到关注。</li>
+</ul>
+</section>
+<section><h2>分语言榜亮点</h2>
+<ul class="tight">
+<li>Python 榜：<a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> +748 星——给 agent 一双看遍全网的眼睛，Twitter、Reddit、YouTube、GitHub、B 站、小红书一站式搜索，零 API 费用；<a href="https://github.com/ayghri/i-have-adhd">ayghri/i-have-adhd</a> +303 星——治 coding agent&quot;把答案埋起来&quot;的技能，输出 ADHD 友好。</li>
+<li>Rust 榜：<a href="https://github.com/flectar/mail">flectar/mail</a> +825 星——原生性能邮件客户端，待机仅约 20MB 内存、秒开；<a href="https://github.com/trycua/cua">trycua/cua</a> +235 星——computer-use 2.0 的开源驱动与沙箱。</li>
+<li>Go 榜：<a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> +395 星；阿里开源的 <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> +278 星——确定性流水线 + LLM Agent 的混合代码评审工具，行级精准评论，内置多语言规则集。</li>
+<li>TypeScript 榜：<a href="https://github.com/Infisical/infisical">Infisical/infisical</a> +418 星——开源密钥与 AI Agent 权限管理平台；<a href="https://github.com/openclaw/openclaw">openclaw/openclaw</a> +132 星，总星 395,870。</li>
+</ul>
+<p>数据口径：未登录抓取 github.com/trending；日榜 21 条、周榜 15 条、月榜 17 条、开发者榜 25 位，分语言榜 Python 20 / TypeScript 16 / Rust 10 / Go 22 条。采集时间 2026-12-09 08:21（Asia/Shanghai），星数均为采集时刻快照。完整数据见 <a href="https://guduzhixing.github.io/github-trending-digest/">github-trending-digest</a>。</p>
+</section>
+<footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
+</div></div></body></html>
