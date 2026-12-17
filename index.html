@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GitHub 热榜解说 · 12月16日</title><style>
+<title>GitHub 热榜解说 · 12月17日</title><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
 .wrap{max-width:720px;margin:0 auto}
@@ -26,85 +26,86 @@ code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
 footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
 </style></head>
 <body><div class="wrap">
-<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月16日</h1><div class="sub">今日主线是「Agent 从写代码扩散到攻防与工程纪律，Rust 则在接管重型客户端」：红队 Agent Decepticon 空降日榜第 1，昨日登顶的 hyperframes 日增翻倍，Matt Pocock 的工程师 Skills 集总星冲到 34.8 万；另一边，用 Rust 重写的 Minecraft 与原生 Teams 客户端同日放量。</div></header>
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月17日</h1><div class="sub">今日主线是「插件与 Skills 成为 Agent 生态的货架，攻防 Agent 继续放量」：OpenAI 官方 Codex 插件仓登顶日榜，Claude Code 最佳实践集与 Matt Pocock 的 Skills 集同日上榜，Decepticon 日增再创新高；另一边，开源 .NET IDE Passenger 新上日榜，把付费 IDE 的调试与剖析工具免费化。</div></header>
 <div><section><h2>重点项目</h2>
 <div class="card"><h3><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a></h3>
 <div><span class="badge">自主红队 Agent</span><span class="badge">完整攻击链</span><span class="badge">LangGraph</span><span class="badge">Python</span></div>
-<div class="stats">日榜新增 <b>1,685</b> 星 · 总星 <b>16,006</b> · Fork 2,864 · 日榜第 1（新上日榜）· 周增 5,745 星、周榜第 2</div>
-<p>面向红队的自主黑客 Agent，卖点是跑完整攻击链而非跑一遍扫描器出报告：侦察、漏洞利用、提权、横向移动到 C2，按真实对手的方式推进。架构上 16 个按杀伤链分工的专职 Agent（编排、侦察、利用、后渗透、漏洞研究，以及 AD、云、智能合约、逆向等领域专家），每个目标开新上下文；所有命令跑在隔离的 Kali 沙箱里，交互式工具用持久 tmux 会话驱动。每次行动先有操作员批准的目标与交战规则（RoE）。官方在 XBOW 验证基准上自报 102/104 通过。形态有终端 CLI、可从 Claude Code / Codex 以 MCP 调用、也有 pip SDK；项目 2025 年 6 月 6 日创建，Apache-2.0，README 透露正在全量移植到 Rust 并做桌面端、原付费 Web 工作台将免费自托管。</p>
-<div class="verdict">💡 点评：昨日还在周榜第 5、今日直接空降日榜第 1，AI 攻防是这几周热榜最硬的一条线（月榜前两名也都是渗透类）；红队与安全研究读者值得在授权靶场里验，基准数字是官方自报、且只能打自有或已获书面授权的目标。</div>
+<div class="stats">日榜新增 <b>2,614</b> 星 · 总星 <b>17,911</b> · Fork 3,088 · 日榜第 6（昨日第 1）· 周增 7,756 星、周榜第 2</div>
+<p>面向红队的自主黑客 Agent，昨日已作重点介绍，今天再提是因为增量没有回落、反而放大：日增从昨日的 1,685 星涨到 2,614 星，是今日全榜日增最高的一项，周增 7,756 星稳居周榜第 2。它的卖点仍是跑完整攻击链而非出扫描报告——16 个按杀伤链分工的专职 Agent 在隔离 Kali 沙箱里推进侦察、利用、提权与横向移动，每次行动先有操作员批准的目标与交战规则；官方在 XBOW 验证基准上自报 102/104 通过。形态有终端 CLI、可从 Claude Code / Codex 以 MCP 调用，也有 pip SDK，Apache-2.0。</p>
+<div class="verdict">💡 点评：连续两天两千星量级增量，AI 攻防已是热榜最硬的一条线，月榜前两名也都是渗透类；红队与安全研究读者值得在授权靶场里验，基准数字是官方自报，且只能打自有或已获书面授权的目标。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></h3>
-<div><span class="badge">AI 视频编辑</span><span class="badge">HTML 转 MP4</span><span class="badge">Agent Skills</span><span class="badge">TypeScript</span></div>
-<div class="stats">日榜新增 <b>3,193</b> 星 · 总星 <b>106,703</b> · Fork 10,085 · 日榜第 2（昨日第 1）</div>
-<p>HeyGen 的开源 AI 视频编辑器，「写 HTML，渲染 MP4」：把 HTML、CSS、JavaScript、媒体与可寻址动画转成确定性视频，既能剪自己的素材，也能用 Claude Code、Codex 或免费 Studio 从一句话生成、复刻并逐帧改视频。昨日已作重点介绍，今天值得再提是因为势头没有回落——日增从昨日的 1,514 星涨到 3,193 星、翻了一倍还多，是今日全榜日增最高的正经项目，总星两天从约 10.4 万冲到 10.67 万。</p>
-<div class="verdict">💡 点评：「视频即代码」正在从开发者工具变成 Agent 的默认产出形态，连续两天两千星以上的增量说明这不是单日脉冲；做短视频与自动化内容管线的读者可以动手试，托管服务的额度与付费模型另算成本。</div>
+<div class="card"><h3><a href="https://github.com/openai/plugins">openai/plugins</a></h3>
+<div><span class="badge">Codex 插件</span><span class="badge">官方示例仓</span><span class="badge">Skills + MCP</span><span class="badge">JavaScript</span></div>
+<div class="stats">日榜新增 <b>620</b> 星 · 总星 <b>10,078</b> · Fork 1,251 · 日榜第 1（昨日第 11）· 周增 907 星</div>
+<p>OpenAI 官方的 Codex 插件示例仓，昨日日增只有 106 星、排日榜第 11，今日跳到第 1。仓库是精选的插件合集：每个插件住在 <code>plugins/&lt;name&gt;/</code> 下，必须带 <code>.codex-plugin/plugin.json</code> 清单，可选配 <code>skills/</code>、<code>.app.json</code>、<code>.mcp.json</code>、插件级 <code>agents/</code>、<code>commands/</code>、<code>hooks.json</code> 与资产文件；默认市场在 <code>.agents/plugins/marketplace.json</code>，API Key 登录用户另有一个市场清单。官方点名的富示例包括 Figma、Notion、iOS/macOS/Web 应用构建、Expo，以及 Netlify、Remotion、Google Slides 等 Skill 与 MCP 打包。项目 2026 年 3 月 4 日创建，已有 316 次提交。</p>
+<div class="verdict">💡 点评：官方亲自下场给插件形态立样板，说明 Codex 生态的竞争点正从模型转向「货架」；给 Codex 写插件或做内部工具分发的读者，这份清单规范就是现成的参照系。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a></h3>
-<div><span class="badge">Minecraft 重写</span><span class="badge">Rust + Vulkan</span><span class="badge">体素游戏</span></div>
-<div class="stats">日榜新增 <b>1,216</b> 星 · 总星 <b>13,973</b> · Fork 2,553 · 日榜第 4（昨日第 4）</div>
-<p>把 Minecraft 26.3 从零用 Rust 重写一遍的项目，能直接打开原有存档、连原版与 Horizon 服务器多人游玩，生存、创造、极限模式与各维度、地形、生物、村民、红石都对齐原版。超出原版的部分包括最远 1,024 个区块的视距、HDR、手柄支持、动态光源、自有 Mod 系统与光影包，还有高性能低内存的专用服务器。官方基准称在 Ryzen 7 9800X3D + RTX 5080 上，启动比带优化 Mod 的 Java 版快 3.5 倍、帧数比 Java + Sodium 高 38%。需要自备正版 Minecraft: Java Edition，它不分发游戏文件、从你买的游戏里构建；项目 2026 年 10 月 3 日创建，已有 5.3 万次提交与 380 个 Release，原创代码 LGPL-3.0。</p>
-<div class="verdict">💡 点评：昨日日增只有 85 星、今日跳到 1,216 星，是日榜增速放大最猛的一项；「用 Rust 重写经典软件」这条叙事在游戏这种性能敏感场景最有说服力，MC 玩家与游戏引擎读者都值得装启动器验一验帧数宣称。</div>
+<div class="card"><h3><a href="https://github.com/Zaneris/passenger">Zaneris/passenger</a></h3>
+<div><span class="badge">开源 .NET IDE</span><span class="badge">Avalonia</span><span class="badge">调试 + 剖析</span><span class="badge">MCP</span><span class="badge">C#</span></div>
+<div class="stats">日榜新增 <b>523</b> 星 · 总星 <b>1,887</b> · Fork 136 · 日榜第 7（新上日榜）</div>
+<p>用 Avalonia 写的开源 C#/.NET IDE，Windows、macOS、Linux 三平台，今日新上日榜、新增星占总星四分之一强。它把通常只在付费 IDE 或插件里出现的工具做成内置免费功能：每场调试全程录制、可从任意断点回退查看调用与变量值的 Step Back 调试，带 Hot Reload 的自有调试器，CPU 与内存剖析（调用树、火焰图、堆快照对比），Avalonia/WPF 的 XAML 工具与实时预览，数据库浏览编辑的 DB Deck，还带 MCP 服务器让 Claude Code、Codex 等编码 Agent 像人一样构建、测试、调试与剖析。无账号、无许可证密钥、无遥测，MIT 协议；项目 2026 年 10 月 11 日创建，已有 9,031 次提交与 26 个 Release，基于 .NET 11、能读 C# 15。</p>
+<div class="verdict">💡 点评：Visual Studio for Mac 退役后 Mac 上一直缺一款全功能 .NET IDE，这是它最现实的切口；.NET 开发者值得装上验回退调试与剖析的成色，年轻项目与生态兼容性是主要风险。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a></h3>
-<div><span class="badge">原生 Teams 客户端</span><span class="badge">Rust + GPUI</span><span class="badge">本地 MCP</span></div>
-<div class="stats">日榜新增 <b>621</b> 星 · 总星 <b>1,855</b> · Fork 217 · 日榜第 10（新上日榜）</div>
-<p>用 Rust 与 GPUI 写的原生 Microsoft Teams 客户端，Windows、Linux、macOS 三平台，登录工作账号即可用、不需要注册任何东西——它借 Teams 网页版的 API 与令牌工作，密码不经过它。功能面出乎意料地全：聊天与频道、置顶与文件夹、已读回执与在线状态、离线全文搜索、定时发送、1 对 1 与群组通话、会议入会与屏幕共享、Outlook 日历（可合并 Google 日历），甚至带一个默认关闭的本地 MCP 服务器，让 Agent 读你允许的聊天并起草回复——发送永远由人完成。数据先从本地 SQLite 缓存秒开、再走实时套接字同步。项目 2026 年 10 月 7 日创建，MIT 协议；官方明确声明是非官方客户端，依赖的网页 API 随时可能变。</p>
-<div class="verdict">💡 点评：总星只有 1,855、今日新增就占三分之一，是全榜最年轻的放量项目；被 Teams 官方客户端的臃肿折磨的读者可以试，但要接受非官方接口说变就变的生存风险，企业租户先小范围验证。</div>
+<div class="card"><h3><a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a></h3>
+<div><span class="badge">Claude Code 最佳实践</span><span class="badge">Agent 工程</span><span class="badge">HTML</span></div>
+<div class="stats">日榜新增 <b>753</b> 星 · 总星 <b>71,269</b> · Fork 7,021 · 日榜第 4（新上日榜）</div>
+<p>口号是「从 vibe coding 到 agentic engineering」的 Claude Code 最佳实践集，今日新上日榜。它把 Claude Code 的概念面逐项拆开——Subagents、Commands、Skills、Workflows、Hooks、MCP Servers、Plugins、Settings、Memory、Checkpointing、Sessions、上下文管理——每项给出文件位置与最佳实践/已实现标记，还收了 84 条技巧、跨模型工作流与 Skill/Agent 合集索引。核心编排范式是 Command → Agent → Skill，并横向对比了 Matt Pocock Skills、Superpowers、Spec Kit、gstack 等主流开发工作流，指出它们都收敛到 Research → Plan → Execute → Review → Ship。项目 2025 年 10 月 31 日创建，MIT 协议，已有 3,117 次提交。</p>
+<div class="verdict">💡 点评：总星 7.1 万的方法论文档仓还能单日新增 753 星，说明「怎么用好 Agent」本身已成独立赛道；重度 Claude Code 用户值得当索引手册用，具体条目按官方文档再核一遍。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/mattpocock/skills">mattpocock/skills</a></h3>
 <div><span class="badge">Agent Skills</span><span class="badge">工程纪律</span><span class="badge">Shell</span></div>
-<div class="stats">日榜新增 <b>953</b> 星 · 总星 <b>348,263</b> · Fork 29,582 · 日榜第 9（新上日榜）</div>
-<p>TypeScript 教育者 Matt Pocock 把自己 <code>.agents</code> 目录里的日常 Skills 直接开源，定位是「给真工程师的 Skills，不是 vibe coding」。他的论点是 GSD、BMAD、Spec-Kit 这类流程框架会夺走控制权，所以这套 Skills 做得小、可改、可组合、与模型无关，专治四个失败模式：Agent 没做你要的（用 <code>/grill-me</code>、<code>/grill-with-docs</code> 先拷问对齐）、Agent 太啰嗦（共享领域语言表）、代码跑不通（<code>/tdd</code> 红绿重构与 <code>/diagnosing-bugs</code>）、代码堆成泥球（<code>/improve-codebase-architecture</code> 定期体检）。分工程与效率两组、再分用户调用与模型自动调用，Claude Code、Codex、Copilot、Gemini CLI 等都有安装路径。项目 2026 年 2 月 3 日创建，MIT 协议。</p>
-<div class="verdict">💡 点评：总星 34.8 万为今日日榜最高、单日还新增近千星，说明 Skills 生态的竞争点已从「数量」转向「工程品味背书」；重度用编程 Agent 的读者值得把拷问对齐与架构体检两个 Skill 先装上试。</div>
+<div class="stats">日榜新增 <b>1,313</b> 星 · 总星 <b>349,573</b> · Fork 29,648 · 日榜第 5（昨日第 9）</div>
+<p>TypeScript 教育者 Matt Pocock 把自己 <code>.agents</code> 目录里的日常 Skills 直接开源，定位是「给真工程师的 Skills，不是 vibe coding」。昨日已作重点介绍，今天势头更强：日增从 953 星涨到 1,313 星，名次从第 9 升到第 5，总星 34.96 万仍为今日日榜最高。他的论点是 GSD、BMAD、Spec-Kit 这类流程框架会夺走控制权，所以这套 Skills 做得小、可改、可组合、与模型无关，专治四个失败模式：Agent 没做你要的（先拷问对齐）、Agent 太啰嗦（共享领域语言表）、代码跑不通（TDD 红绿重构与系统化调试）、代码堆成泥球（定期架构体检）。</p>
+<div class="verdict">💡 点评：与今日同榜的 claude-code-best-practice 互文——一个卖品味背书、一个卖索引全集，Skills 生态的货架正在成形；重度用编程 Agent 的读者值得先装拷问对齐与架构体检两个 Skill 试。</div>
 </div>
 </section>
 <section><h2>日榜其余</h2>
 <ul class="tight">
-<li><a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a>（+2,654 星，总星 17,284）：跨平台成人内容聚合客户端，日增全榜第二、名次从昨日第 7 升到第 5。</li>
-<li><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a>（+968 星，总星 41,166）：把工具输出挡在上下文之外的本地插件，昨日重点项目，今日日榜第 7、同时登顶周榜。</li>
-<li><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a>（+672 星，总星 273,015）：Nous 的 Agent，名次从昨日第 10 升到第 3。</li>
-<li><a href="https://github.com/obra/superpowers">obra/superpowers</a>（+588 星，总星 338,501）：Agent 开发方法论与 Skill 框架，新上日榜第 6，与 mattpocock/skills 同日互文。</li>
-<li><a href="https://github.com/openai/plugins">openai/plugins</a>（+106 星，总星 9,189）：OpenAI 官方插件仓，新上日榜第 11。</li>
-<li><a href="https://github.com/shiyu-coder/Kronos">shiyu-coder/Kronos</a>（+76 星，总星 49,448）：金融市场语言的基础模型，新上日榜第 8、日增垫底。</li>
+<li><a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a>（+825 星，总星 2,604）：Rust 原生 Teams 客户端，昨日重点项目，名次从第 10 升到第 2、增量继续放大。</li>
+<li><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a>（+2,118 星，总星 108,545）：HeyGen 开源 AI 视频编辑器，日增全榜第二、连续三天两千星量级，总星破 10.8 万。</li>
+<li><a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a>（+1,040 星，总星 14,807）：Rust 重写 Minecraft，昨日重点项目，今日日榜第 8、增量保持千星量级。</li>
+<li><a href="https://github.com/jamwithai/production-agentic-rag-course">jamwithai/production-agentic-rag-course</a>（+173 星，总星 10,888）：生产级 Agentic RAG 课程仓，新上日榜第 9。</li>
+<li><a href="https://github.com/vllm-project/vllm-ascend">vllm-project/vllm-ascend</a>（+6 星，总星 3,359）：vLLM 在华为昇腾上的社区硬件插件，日增垫底梯队。</li>
+<li><a href="https://github.com/aquasecurity/trivy">aquasecurity/trivy</a>（+48 星，总星 40,479）：容器与云环境漏洞/密钥/SBOM 扫描老牌工具，新上日榜第 11。</li>
+<li><a href="https://github.com/gofiber/fiber">gofiber/fiber</a>（+33 星，总星 40,672）：Go 的 Express 风格 Web 框架，新上日榜第 12。</li>
 </ul>
 </section>
 <section><h2>周榜</h2>
 <ul class="tight">
-<li><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a>（周增 5,826 星，总星 41,166）：从昨日周榜第 2 升到第 1，上下文管理成了本周的共识痛点。</li>
-<li><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a>（周增 7,804 星，总星 20,521）：把模型铺到 GPU、内存与 SSD 上跑的本地推理引擎，周榜第 3。</li>
-<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（周增 19,879 星，总星 185,990）：用自己的订阅跑一支机器人舰队，周增仍为全榜最高、名次升到第 8。</li>
-<li><a href="https://github.com/hindsightai/hindsight">hindsightai/hindsight</a>（周增 8,856 星，总星 73,691）：会学习的 Agent 记忆系统，周榜从第 14 升到第 10。</li>
-<li><a href="https://github.com/PurpleDoubleD/locally-uncensored">PurpleDoubleD/locally-uncensored</a>（周增 3,996 星，总星 9,372）：本地 AI 一体化桌面工作室，周榜从第 10 升到第 6。</li>
-<li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a>（周增 6,805 星，总星 213,925）：让 Agent 像最懒的资深工程师一样少写代码，新上周榜第 15。</li>
-<li><a href="https://github.com/flectar/mail">flectar/mail</a>（周增 1,251 星，总星 4,802）：Rust 原生邮件客户端、空闲内存约 20MB，新上周榜第 14，与 rusty-teams 同属原生客户端浪潮。</li>
-<li><a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a>（周增 6,857 星，总星 64,239）：消费级硬件跑大模型的推理引擎，周榜从第 9 跌到第 16。</li>
+<li><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a>（周增 6,499 星，总星 41,760）：把工具输出挡在上下文之外的本地插件，守住周榜第 1。</li>
+<li><a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a>（周增 12,710 星，总星 18,568）：跨平台成人内容聚合客户端，新上周榜第 3、周增全榜第二。</li>
+<li><a href="https://github.com/langbot-app/LangBot">langbot-app/LangBot</a>（周增 5,035 星，总星 25,300）：让 AI Agent 在飞书、钉钉、微信等聊天里干活的机器人平台，新上周榜第 4。</li>
+<li><a href="https://github.com/MiniMax-AI/minimax-code">MiniMax-AI/minimax-code</a>（周增 1,071 星，总星 3,685）：MiniMax 的编码 Agent，新上周榜第 5。</li>
+<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（周增 19,863 星，总星 188,802）：用自己的订阅跑一支机器人舰队，周增仍为全榜最高。</li>
+<li><a href="https://github.com/hindsightai/hindsight">hindsightai/hindsight</a>（周增 7,890 星，总星 74,033）：会学习的 Agent 记忆系统，周榜第 14。</li>
+<li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a>（周增 7,014 星，总星 214,705）：让 Agent 像最懒的资深工程师一样少写代码，周榜第 16。</li>
 </ul>
 </section>
 <section><h2>月榜</h2>
 <ul class="tight">
-<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（月增 60,391 星，总星 185,990）：月增继续登顶全榜，名次升到第 13。</li>
-<li><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a>（月增 39,085 星，总星 42,859）：AI 自主渗透测试系统，守住月榜第 1。</li>
-<li><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a>（月增 41,116 星，总星 101,866）：在任何电脑或手机上控制 Claude Code、Codex 的远程控制面，月榜第 7。</li>
-<li><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a>（月增 12,099 星，总星 77,094）：两小时从零训 64M 大模型的教学项目，月榜从第 13 升到第 9。</li>
-<li><a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a>（月增 13,667 星，总星 140,968）：知名品牌设计系统的 DESIGN.md 合集，喂给编程 Agent 生成同风格 UI，新上月榜第 14。</li>
+<li><a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a>（月增 39,545 星，总星 44,046）：AI 自主渗透测试系统，守住月榜第 1。</li>
+<li><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a>（月增 32,234 星，总星 38,991）：Claude Code 漏洞挖掘 Skill 包，月榜第 2，攻防线包揽月榜前二。</li>
+<li><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a>（月增 41,063 星，总星 102,958）：在任何电脑或手机上控制 Claude Code、Codex 的远程控制面，月榜第 7。</li>
+<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（月增 62,548 星，总星 188,805）：月增继续登顶全榜，月榜第 10。</li>
+<li><a href="https://github.com/cursor/plugins">cursor/plugins</a>（月增 9,125 星，总星 25,646）：Cursor 插件规范与官方插件，与今日日榜榜首 openai/plugins 同属「官方插件货架」。</li>
+<li><a href="https://github.com/Tencent/LoopForge">Tencent/LoopForge</a>（月增 5,349 星，总星 6,778）：腾讯自托管的编码 Agent 交付工作流，编排 CodeBuddy、Codex 与 Claude Code 并带人工审批门。</li>
 </ul>
 </section>
 <section><h2>开发者榜</h2>
 <ul class="tight">
-<li><a href="https://github.com/flaviomartil">flaviomartil</a>：代表作 personal-pin，连续两天登顶开发者榜。</li>
-<li><a href="https://github.com/danielmeppiel">danielmeppiel</a>：代表作 agentic-sdlc-handbook，今日开发者榜第 2。</li>
-<li><a href="https://github.com/garrytan">garrytan</a>：代表作 gstack，今日开发者榜第 17。</li>
+<li><a href="https://github.com/danielmeppiel">danielmeppiel</a>：代表作 agentic-sdlc-handbook，从昨日第 2 升到开发者榜第 1。</li>
+<li><a href="https://github.com/backnotprop">backnotprop</a>：代表作 pstack，今日开发者榜第 2。</li>
+<li><a href="https://github.com/garrytan">garrytan</a>：代表作 gstack，从昨日第 17 升到今日第 5。</li>
 </ul>
 </section>
 <section><h2>分语言榜</h2>
 <ul class="tight">
-<li>TypeScript 榜：hyperframes（+3,193 星）与 Hentai-Park（+2,654 星）包揽增量前二，AI 视频与内容聚合同热。</li>
-<li>Rust 榜：horizon（+1,216 星）居首、rusty-teams（+621 星）第二、llmfit（+486 星）第三，原生与性能叙事霸榜。</li>
-<li>Python 榜：Decepticon（+1,685 星）增量居首，hermes-agent（+672 星）次之，Agent 攻防与通用 Agent 同榜。</li>
-<li>Go 榜：BaaRai/ARTEX（+1,303 星）增量居首、libredesk（+563 星）第二，AI 渗透与自托管客服延续昨日格局。</li>
+<li>Python 榜：Decepticon（+2,614 星）增量居首，commaai/openpilot（+359 星）与 wshobson/agents（+221 星）随后。</li>
+<li>TypeScript 榜：hyperframes（+2,118 星）居首，Hentai-Park（+1,859 星）第二，AI 视频与内容聚合同热。</li>
+<li>Rust 榜：horizon（+1,040 星）居首、rusty-teams（+825 星）第二，原生与性能叙事继续霸榜。</li>
+<li>Go 榜：BaaRai/ARTEX（+1,276 星）增量居首、yetone/magpie（+404 星）第二，后者把多家订阅池化供任意 Agent 使用。</li>
 </ul>
-<p>数据口径：github.com/trending 未登录抓取；新增星数为各榜单周期内新增；榜单名次为抓取页面顺序；采集于北京时间 2026-12-16 08:21。</p>
+<p>数据口径：github.com/trending 未登录抓取；新增星数为各榜单周期内新增；榜单名次为抓取页面顺序；采集于北京时间 2026-12-17 08:21。</p>
 </section>
 <footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
 </div></div></body></html>
