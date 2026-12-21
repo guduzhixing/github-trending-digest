@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GitHub 热榜解说 · 12月20日</title><style>
+<title>GitHub 热榜解说 · 12月21日</title><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
 .wrap{max-width:720px;margin:0 auto}
@@ -26,84 +26,84 @@ code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
 footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
 </style></head>
 <body><div class="wrap">
-<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月20日</h1><div class="sub">今日主线是「Skills 继续霸榜，但榜首换成了数字人」：Google 的 GNM 新上日榜即登顶，Cinetic 日增 1,319 星为全榜最高、Matt Pocock 的 Skills 集紧随其后；另一条线是本地优先与科学计算回暖，anarlog 日增从昨日 24 星放大到 595 星，英伟达 PhysicsNeMo 也从 38 星涨到 304 星。</div></header>
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月21日</h1><div class="sub">今日主线是「Agent 基础设施从能干活走向可验证」：Google GNM 守住日榜第 1、日增放大到 1,240 星，cinetic 以 1,369 星为全榜最高；knolo-core 把知识做成可钉住、可挂载、可留回执的镜像冲到第 2，OpenHack 与 VoiceStudio 则分别把渗透测试和语音工作室搬到本地。</div></header>
 <div><section><h2>重点项目</h2>
 <div class="card"><h3><a href="https://github.com/google/GNM">google/GNM</a></h3>
 <div><span class="badge">参数化人体模型</span><span class="badge">数字人</span><span class="badge">3DMM</span><span class="badge">Python</span></div>
-<div class="stats">日榜新增 <b>351</b> 星 · 总星 <b>2,937</b> · Fork 281 · 日榜第 1（新上日榜）</div>
-<p>GNM 全称 Generative aNthropometric Model，Google 把它定位为开放的参数化人体模型与感知栈生态，目标是做最准确、最完整的 3D 参数化人体模型。当前开源的是 GNM Head——高保真统计 3D 头部模型，可细粒度、解耦地控制身份、表情与头部姿态，连眼球、牙齿、舌头等内部解剖结构都可控，并支持 NumPy、JAX、PyTorch、TensorFlow 多框架后端；12 月 17 日刚发布的 GNM Prediction 则是感知栈首个版本，能把无约束 RGB 图像与单目视频转成带表情的 3D 头部网格。项目 2026 年 3 月 23 日创建，Apache-2.0 协议，商用与非商用均可。</p>
-<div class="verdict">💡 点评：3D 可变形模型是视觉、图形与生成式 AI 的共同底座，Google 把头部模型加单目拟合整套开源，等于给数字人、虚拟形象与人脸感知团队发了一套可商用的地基，值得相关方向先收藏再评估。</div>
+<div class="stats">日榜新增 <b>1,240</b> 星 · 总星 <b>4,206</b> · Fork 387 · 日榜第 1（昨日第 1）</div>
+<p>GNM 是 Google 开放的参数化人体模型与感知栈生态，目标是做准确、完整的 3D 参数化人体模型。已开源的 GNM Head 可细粒度、解耦地控制身份、表情与头部姿态，连眼球、牙齿、舌头等内部解剖结构也可控，并支持 NumPy、JAX、PyTorch、TensorFlow；12 月 17 日发布的 GNM Prediction 是感知栈首个版本，能把无约束 RGB 图像与单目视频转成带表情的 3D 头部网格。昨日新上日榜即登顶，今日日增从 351 星放大到 1,240 星。项目 2026 年 3 月 23 日创建，Apache-2.0 协议，商用与非商用均可。</p>
+<div class="verdict">💡 点评：3D 可变形模型是视觉、图形与生成式 AI 的共同底座，Google 把头部模型加单目拟合整套开源，数字人、虚拟形象与人脸感知团队值得先收藏再评估。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a></h3>
+<div><span class="badge">Agent 知识共享</span><span class="badge">Knowledge Image</span><span class="badge">MCP</span><span class="badge">本地优先</span></div>
+<div class="stats">日榜新增 <b>327</b> 星 · 总星 <b>800</b> · Fork 316 · 日榜第 2（昨日第 4）</div>
+<p>knolo-core 要解决 Agent 之间如何共享知识：一个 Agent 把知识打包成可移植的 Knowledge Image，用摘要（digest）钉住版本，另一个 Agent 在本机经 MCP 挂载，查询返回回执编号与状态根，证明实际用了什么。它强调本地优先、确定性、无需向量数据库；当前 6.2.0 版加入 KAR，可从知识镜像与已提交证据图中确定性检索最小证据集。项目也明确划界：完整性校验不等于论断为真，验证通过不证明答案正确。仓库 2025 年 8 月 24 日创建，Apache-2.0 协议，已有 1,957 次提交。</p>
+<div class="verdict">💡 点评：当 Agent 开始互相调用，知识的版本、来源与回执会和模型本身一样重要；做多 Agent 系统、审计与合规的人值得跟，但别把「可验证」误读成「已证真」。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a></h3>
 <div><span class="badge">动态设计 Skill</span><span class="badge">发布片</span><span class="badge">Codex / Claude Code 插件</span><span class="badge">TypeScript</span></div>
-<div class="stats">日榜新增 <b>1,319</b> 星 · 总星 <b>5,295</b> · Fork 338 · 日榜第 2（昨日第 2）· 日增全榜最高</div>
-<p>Cinetic 昨日新上日榜第 2，今日日增从 677 星近乎翻倍到 1,319 星，成为全榜增量冠军。它是给编码 Agent 的动态设计 Skill：给一份发布、功能演示或讲解片简报，它帮 Agent 写脚本、做动画、按音乐剪辑并检查导出，交付成片的同时交付可改的代码。仓库同时提供独立 Skill 与 Codex、Claude Code 插件，插件内含 Studio 与上一代 Remotion 套件；本地工具走 Python 3.10+ 与 FFmpeg。它的差异化在导演方法：定时脚本排练、转场时哪些元素保持不动、八种合成效果、配乐试听与节奏复盘。项目 2026 年 9 月 28 日创建，已有 1,209 次提交与 12 个 Release，MIT 协议。</p>
-<div class="verdict">💡 点评：连续两天高增说明「让 Agent 做片子」不是猎奇需求；成片可改源码这一点比纯生成视频更适合产品迭代，要做发布片的独立开发者值得试。</div>
+<div class="stats">日榜新增 <b>1,369</b> 星 · 总星 <b>6,851</b> · Fork 451 · 日榜第 3（昨日第 2）· 日增全榜最高</div>
+<p>Cinetic v3 是给编码 Agent 的动态设计 Skill：给一份发布、功能演示、产品更新或讲解片简报，它帮 Agent 写脚本、做动画、按音乐剪辑并检查导出，交付成片的同时交付可改的代码。仓库同时提供独立 Skill 与 Codex、Claude Code 插件，插件内含 Studio 与上一代 Remotion 套件；本地工具走 Python 3.10+ 与 FFmpeg。它的差异化在导演方法：定时脚本排练、转场时哪些元素保持不动、八种合成效果、配乐试听与节奏复盘。连续三天高增且今日新进周榜第 6，项目 2026 年 9 月 28 日创建，MIT 协议。</p>
+<div class="verdict">💡 点评：「让 Agent 做片子」已不是猎奇需求；成片可改源码比纯生成视频更适合产品迭代，要做发布片的独立开发者值得试。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/mattpocock/skills">mattpocock/skills</a></h3>
-<div><span class="badge">工程 Skills 集</span><span class="badge">对齐与领域建模</span><span class="badge">TDD</span><span class="badge">Shell</span></div>
-<div class="stats">日榜新增 <b>1,170</b> 星 · 总星 <b>353,051</b> · Fork 29,930 · 日榜第 5（昨日第 1）</div>
-<p>Matt Pocock 的 Skills 集昨日登顶、今日退到第 5，但日增仍有 1,170 星，总星已达 35.3 万。它反对 GSD、BMAD、Spec-Kit 那类接管全流程的框架，主张小而可组合、可适配的 Skills，适用于任何模型，源自作者数十年工程经验。针对的四个失败模式很具体：Agent 没做对想要的东西，用 <code>/grill-me</code> 与 <code>/grill-with-docs</code> 先对齐；Agent 太啰嗦，用共享领域语言与术语表压缩表达；代码跑不通，用 <code>/tdd</code> 与 <code>/diagnosing-bugs</code> 建反馈回路；代码库长成泥球，用 <code>/improve-codebase-architecture</code> 定期体检。安装覆盖 Claude Code、Codex、Copilot、Gemini CLI 等，MIT 协议。</p>
-<div class="verdict">💡 点评：它卖的不是提示词技巧，而是把软件工程基本功翻译成 Agent 能执行的纪律；已经在用编码 Agent 的团队，挑对齐与 TDD 两条先装，收益最直接。</div>
+<div class="card"><h3><a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a></h3>
+<div><span class="badge">本地 AI 安全扫描</span><span class="badge">渗透测试 Harness</span><span class="badge">Docker 沙箱</span><span class="badge">TypeScript</span></div>
+<div class="stats">日榜新增 <b>511</b> 星 · 总星 <b>2,935</b> · Fork 538 · 日榜第 12（新上日榜）</div>
+<p>OpenHack 是本地 AI 安全扫描器，做两件事：源码扫描先摸清代码库、派聚焦审查、挑战每个候选发现并判定证据，确认的发现附可自行运行的概念验证；渗透测试则在 Docker 沙箱里从外部测试获授权的运行中 Web 应用，每个发现由独立 Agent 复现并写出、运行概念验证。扫描历史、发现与配置都留在本地工作区，无需账号；模型可接 API Key、OpenAI 兼容端点，或复用 Codex、Claude Code 订阅登录。当前安装器选 v2.1.1，支持 macOS 与 Linux，AGPL-3.0 协议。</p>
+<div class="verdict">💡 点评：安全 Agent 的分水岭不是会不会报漏洞，而是证据能不能复现；只测获授权系统这一条必须守死，做应用安全与独立开发的人值得在自有项目上试。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a></h3>
-<div><span class="badge">本地优先 AI 记事本</span><span class="badge">会议转写</span><span class="badge">BYOK</span><span class="badge">Rust / GPUI</span></div>
-<div class="stats">日榜新增 <b>595</b> 星 · 总星 <b>11,084</b> · Fork 904 · 日榜第 7（昨日第 10）· Rust 榜增量第 1</div>
-<p>anarlog 是开源、本地优先的 AI 会议记事本，定位为 Granola 的替代品，昨日日增仅 24 星、今日放大到 595 星。它不派机器人进会议，而是直接采集设备音频；转写可在本机跑（Apple Silicon 实时、Whisper 批处理覆盖三平台），笔记与转写存本地 SQLite、录音是本地文件，可随时导出 Markdown；摘要与聊天可用自带 API Key、Ollama 等本地模型或可选的托管云。2.0 版用原生 Rust 加 GPUI 重写了 Tauri 外壳，官方数据是 5,000 条笔记列表冷启动从 4,404.8 毫秒降到 248.7 毫秒、空闲内存从 985.1 MiB 降到 52.2 MiB。它还带 CLI 与本地 MCP 服务，Agent 可直接检索会议记录。项目 2024 年 12 月 9 日创建，MIT 协议。</p>
-<div class="verdict">💡 点评：会议数据是最敏感的企业数据之一，「无机器人、本地存、自带模型」正中隐私痛点；但它自承没有 SOC 2 等合规认证，企业采用前要先过合规关，个人与小团队可先试。</div>
-</div>
-<div class="card"><h3><a href="https://github.com/NVIDIA/physicsnemo">NVIDIA/physicsnemo</a></h3>
-<div><span class="badge">Physics-AI 框架</span><span class="badge">科学机器学习</span><span class="badge">PyTorch</span><span class="badge">Python</span></div>
-<div class="stats">日榜新增 <b>304</b> 星 · 总星 <b>4,120</b> · Fork 908 · 日榜第 8（昨日第 13）</div>
-<p>PhysicsNeMo 是英伟达开源的 Physics-AI 框架，昨日新上日榜第 13、今日升到第 8，日增从 38 星涨到 304 星。它基于 PyTorch，提供可复用的库组件与端到端训练配方，覆盖空气动力学、天气预报、半导体封装、结构力学、地球物理、医疗血流、数据中心热设计等场景；设计上强调可组合——可以只用一个架构、一层、一个数值算子或数据变换，不必替换现有 PyTorch 工作流；并原生处理规则网格、网格、点云、图等科学数据表示，还能用 ShardTensor 域并行把单个高分辨率样本切到多张 GPU 上。生态上与 PhysicsNeMo Curator、CFD、Earth2Studio 等分工衔接。项目 2023 年 1 月 26 日创建，已有 23 个 Release，Apache-2.0 协议。</p>
-<div class="verdict">💡 点评：当大模型卷到物理世界，仿真替代与科学计算就是下一块增量；做 CFD、气象、工业仿真的团队，这是目前最值得跟的开源 Physics-AI 底座之一。</div>
+<div class="card"><h3><a href="https://github.com/debpalash/VoiceStudio">debpalash/VoiceStudio</a></h3>
+<div><span class="badge">本地语音工作室</span><span class="badge">声音克隆</span><span class="badge">视频配音</span><span class="badge">Python</span></div>
+<div class="stats">日榜新增 <b>659</b> 星 · 总星 <b>131,478</b> · Fork 14,813 · 日榜第 14（新上日榜）</div>
+<p>VoiceStudio 自称开源、全本地的 ElevenLabs 替代品，把声音克隆、声音设计、视频配音、听写、转写与有声书制作装进一个应用，宣称支持 646 种语言。它默认由 k2-fsa/OmniVoice 驱动，也可在模型管理器里选其他本地引擎、只下载需要的模型；还带本地 API、MCP、可复用配方与监视文件夹，便于接进自动化流水线。桌面端覆盖 macOS、Windows、Linux，另有 Docker 镜像。需注意：应用代码为 AGPL-3.0，但默认 OmniVoice 权重为非商用 CC-BY-NC，商用前必须逐个核模型许可。</p>
+<div class="verdict">💡 点评：本地语音的吸引力在隐私与成本，但「应用开源」不等于「权重可商用」；做配音、有声书与本地化的人值得试，先把模型许可核清。</div>
 </div>
 </section>
 <section><h2>日榜其余</h2>
 <ul class="tight">
-<li><a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a>（+91 星，总星 52,146）：3,823+ 可复用 Agent Skills 合集，新上日榜第 3，增量不高但名次靠前。</li>
-<li><a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a>（+21 星，总星 452）：让 Agent 之间共享知识的开放框架，知识打包成可移植、可验证的 Knowledge Image，新上日榜第 4。</li>
-<li><a href="https://github.com/commaai/openpilot">commaai/openpilot</a>（+382 星，总星 66,196）：机器人操作系统兼驾驶辅助，守在日榜第 6，增量较昨日 719 星回落。</li>
-<li><a href="https://github.com/antirez/ds4">antirez/ds4</a>（+77 星，总星 24,856）：DeepSeek 4 Flash 与 PRO 的本地推理引擎，支持 Metal、CUDA 与 ROCm，新上日榜第 9。</li>
-<li><a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a>（+299 星，总星 15,735）：让 AI Agent 自主调用 150+ 安全工具的 MCP 服务，新上日榜第 10。</li>
-<li><a href="https://github.com/seemoo-lab/openhaystack">seemoo-lab/openhaystack</a>（+128 星，总星 14,947）：借苹果 Find My 网络自制 AirTag 类追踪器的框架，新上日榜第 11。</li>
-<li><a href="https://github.com/immich-app/immich">immich-app/immich</a>（+165 星，总星 122,313）：高性能自托管照片与视频管理，老牌项目新上日榜第 12。</li>
-<li><a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a>（+464 星，总星 7,089）：Google 官方 Gemini Skills，从昨日日榜第 5 退到第 13，但新进周榜。</li>
-<li><a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a>（+78 星，总星 40,698）：港大团队的个人交易 Agent，新上日榜第 14。</li>
+<li><a href="https://github.com/ag-ui-protocol/ag-ui">ag-ui-protocol/ag-ui</a>（+57 星，总星 23,338）：Agent 与用户交互协议，把 Agent 带进前端应用，新上日榜第 4。</li>
+<li><a href="https://github.com/1jehuang/jcode">1jehuang/jcode</a>（+180 星，总星 23,047）：Rust 写的高速编码 Agent Harness，面向重度多 Agent 开发工作流，新上日榜第 5。</li>
+<li><a href="https://github.com/antirez/ds4">antirez/ds4</a>（+202 星，总星 25,045）：DeepSeek 4 Flash 与 PRO 的本地推理引擎，支持 Metal、CUDA 与 ROCm，从昨日第 9 升到第 6。</li>
+<li><a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a>（+613 星，总星 52,761）：3,823+ 可复用 Agent Skills 合集，带本地目录发现与计划预览，从昨日第 3 退到第 7。</li>
+<li><a href="https://github.com/google-research/harness2">google-research/harness2</a>（+352 星，总星 30,897）：Google Research 的 Python 项目，仓库简介为空，新上日榜第 8，具体用途待核实、不臆测。</li>
+<li><a href="https://github.com/SnailSploit/Claude-Red">SnailSploit/Claude-Red</a>（+188 星，总星 12,952）：为 Claude Skills 系统整理的攻击性安全 Skills 库，覆盖 SQL 注入到 Shellcode、EDR 规避与漏洞开发，新上日榜第 9。</li>
+<li><a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a>（+533 星，总星 11,760）：开源、本地优先的 AI 会议记事本，无机器人、本地 SQLite、自带 Key，从昨日第 7 退到第 10。</li>
+<li><a href="https://github.com/immich-app/immich">immich-app/immich</a>（+682 星，总星 122,957）：高性能自托管照片与视频管理，日增为其余项目最高，名次从昨日第 12 升到第 11。</li>
+<li><a href="https://github.com/ZigZagBoi1/V14.00-v14.23-Research">ZigZagBoi1/V14.00-v14.23-Research</a>（+42 星，总星 930）：PS5 14.00–14.23 内核读写与越狱研究，新上日榜第 13。</li>
 </ul>
 </section>
 <section><h2>周榜</h2>
 <ul class="tight">
-<li><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a>（周增 6,668 星，总星 216,634）：让 Agent 像最懒的资深开发者一样思考、能不写的代码就不写，新进周榜第 14。</li>
-<li><a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a>（周增 1,508 星，总星 7,089）：官方 Gemini Skills 新进周榜第 11。</li>
-<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（周增 19,157 星，总星 196,674）：用自己的订阅跑机器人舰队，周增仍为全榜最高，名次从昨日第 16 升到第 13。</li>
-<li><a href="https://github.com/shiyu-coder/Kronos">shiyu-coder/Kronos</a>（周增 1,443 星，总星 50,303）：金融市场语言基础模型，从昨日周榜第 14 升到第 10。</li>
-<li><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a>（周增 2,226 星，总星 7,998）：Zed 的 GPU 加速 Rust UI 框架，从昨日周榜第 7 退到第 12。</li>
+<li><a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a>（周增 4,287 星，总星 6,850）：新进周榜第 6，日榜高增已传导到周榜。</li>
+<li><a href="https://github.com/abhinavxd/libredesk">abhinavxd/libredesk</a>（周增 1,662 星，总星 5,592）：单二进制自托管客服台，定位为 Intercom、Zendesk、Chatwoot 的轻量替代，新进周榜第 8。</li>
+<li><a href="https://github.com/mattpocock/skills">mattpocock/skills</a>（周增 7,773 星，总星 353,838）：面向真实工程师的 Skills 集，新进周榜第 14，周增仅次于头部几家。</li>
+<li><a href="https://github.com/Ray-lea/Argus">Ray-lea/Argus</a>（周增 11,319 星，总星 29,119）：Rust 与 GPUI Kit 写的现代 Windows 任务管理器，从昨日第 6 升到第 5。</li>
+<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（周增 19,558 星，总星 198,836）：用自己的订阅跑机器人舰队，周增仍为全榜最高，名次从昨日第 13 退到第 15。</li>
 </ul>
 </section>
 <section><h2>月榜</h2>
 <ul class="tight">
-<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（月增 67,271 星，总星 196,674）：月增全榜最高，名次从昨日第 10 升到第 6，是今日月榜最大上升。</li>
-<li><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a>（月增 8,666 星，总星 42,903）：把工具输出挡在 Agent 上下文之外的本地插件，从昨日月榜第 15 升到第 12。</li>
-<li><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a>（月增 9,770 星，总星 17,908）：给编码 Agent 的本地视频编辑 Skill，从昨日月榜第 18 升到第 15。</li>
-<li><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a>（月增 8,057 星，总星 18,498）：配合 Stitch MCP 的 Agent Skills 库，从昨日月榜第 6 退到第 9。</li>
+<li><a href="https://github.com/stablyai/orca">stablyai/orca</a>（月增 68,391 星，总星 198,841）：月增全榜最高，名次从昨日第 6 升到第 5。</li>
+<li><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a>（月增 6,220 星，总星 48,850）：免训练的语言模型修改工具，主打去除审查、抑制低质输出与谄媚，从昨日第 8 升到第 6。</li>
+<li><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a>（月增 14,224 星，总星 74,982）：让所有软件 Agent 原生化的 CLI 中枢，从昨日第 5 退到第 8，是今日月榜最大回落。</li>
+<li><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a>（月增 5,531 星，总星 72,476）：真正独立的 Web 浏览器，从昨日第 18 升到第 16。</li>
 </ul>
 </section>
 <section><h2>开发者榜</h2>
 <ul class="tight">
-<li><a href="https://github.com/ccheever">ccheever</a>：代表作 ccheever/llp，今日开发者榜第 1（昨日第 8）。</li>
-<li><a href="https://github.com/eduwxyz">eduwxyz</a>：代表作 eduwxyz/tucano，新进开发者榜第 2。</li>
-<li><a href="https://github.com/sam-goodwin">sam-goodwin</a>：代表作 sam-goodwin/eventual，今日开发者榜第 3（昨日第 4）。</li>
+<li><a href="https://github.com/mvanhorn">mvanhorn</a>：代表作 mvanhorn/last30days-skill，今日开发者榜第 1（昨日第 19），是今日最大上升。</li>
+<li><a href="https://github.com/lalalune">lalalune</a>：代表作 lalalune/hyperliquid-source，新进开发者榜第 2。</li>
+<li><a href="https://github.com/lollipopkit">lollipopkit</a>：代表作 lollipopkit/ServerBox，今日开发者榜第 3（昨日第 15）。</li>
 </ul>
 </section>
 <section><h2>分语言榜</h2>
 <ul class="tight">
-<li>Python 榜：gemini-skills（+464 星）增量居首，openpilot（+382 星）、GNM（+351 星）与 PhysicsNeMo（+304 星）随后。</li>
-<li>TypeScript 榜：cinetic（+1,319 星）增量断层领先，AiToEarn（+233 星）与 immich（+165 星）随后。</li>
-<li>Rust 榜：anarlog（+595 星）增量居首，opencode（+345 星）随后，GPUI 生态在榜单两侧同时出现。</li>
-<li>Go 榜：yetone/magpie（+265 星）增量居首，trivy（+219 星）紧随，安全工具热度未退。</li>
+<li>Python 榜：GNM（+1,240 星）增量断层领先，VoiceStudio 与 HKUDS/Vibe-Trading 同为 +659 星随后。</li>
+<li>TypeScript 榜：cinetic（+1,369 星）增量居首，immich（+682 星）与 OpenHack（+511 星）随后。</li>
+<li>Rust 榜：anarlog（+533 星）增量居首，jcode（+180 星）随后，本地优先与 Agent Harness 各占一席。</li>
+<li>Go 榜：ollama（+140 星）增量居首，google-gemini/gemini-api-cli（+120 星）随后，整体增量明显低于其他语言榜。</li>
 </ul>
-<p>数据口径：github.com/trending 未登录抓取；新增星数为各榜单周期内新增；榜单名次为抓取页面顺序；采集于北京时间 2026-12-20 08:21。</p>
+<p>数据口径：github.com/trending 未登录抓取；新增星数为各榜单周期内新增；榜单名次为抓取页面顺序；采集于北京时间 2026-12-21 08:21。</p>
 </section>
 <footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
 </div></div></body></html>
