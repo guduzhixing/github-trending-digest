@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 热榜解说 · 12月22日</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
+.wrap{max-width:720px;margin:0 auto}
+header{text-align:center;padding:36px 0 8px}
+header .kicker{color:#58a6ff;font-size:13px;letter-spacing:4px;margin-bottom:12px}
+header h1{font-size:30px;font-weight:800;letter-spacing:1px}
+header .sub{color:#8b949e;font-size:13px;margin-top:10px}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:20px;background:#161b22;border:1px solid #30363d;color:#8b949e;margin:3px 4px 3px 0}
+section{margin-top:36px}
+section>h2{font-size:19px;margin-bottom:16px;padding-left:12px;border-left:4px solid #58a6ff}
+.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:22px;margin-bottom:18px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card h3 a{color:#58a6ff;text-decoration:none}
+.stats{font-size:13px;color:#8b949e;margin:8px 0 12px}
+.stats b{color:#f778ba;font-size:15px}
+.card p{font-size:14.5px;color:#c9d1d9;margin-bottom:10px}
+.verdict{background:#0d1117;border-left:3px solid #3fb950;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#a5d6a7;margin-top:12px}
+ul.tight{list-style:none}
+ul.tight li{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px 16px;margin-bottom:10px;font-size:14px;color:#c9d1d9}
+ul.tight li a{color:#58a6ff;text-decoration:none;font-weight:600}
+code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
+footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
+</style></head>
+<body><div class="wrap">
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月22日</h1><div class="sub">今日主线是「Agent 从写代码扩到做片子、测安全、操电脑」：cinetic 以日增 1,926 星登顶日榜，Google GNM 借全身模型预览紧随其后，OpenHack 与 VoiceStudio 单日名次大涨；更值得注意的是 Python 分语言榜里的 NVIDIA NOCA，日增 3,282 星为今日采集到的最高单日增量。</div></header>
+<div><section><h2>重点项目</h2>
+<div class="card"><h3><a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a></h3>
+<div><span class="badge">动态设计 Skill</span><span class="badge">发布片</span><span class="badge">Codex / Claude Code 插件</span><span class="badge">TypeScript</span></div>
+<div class="stats">日榜新增 <b>1,926</b> 星 · 总星 <b>8,803</b> · Fork 569 · 日榜第 1（昨日第 3）· 周榜第 2</div>
+<p>Cinetic v3 是给编码 Agent 的动态设计 Skill：给一份发布、功能演示、产品更新或讲解片简报，它帮 Agent 写脚本、做动画、按音乐剪辑并检查导出，交付成片的同时交付可改的代码。安装有三条路——独立 Skill、Codex 插件、Claude Code 插件，插件内含 Studio 与上一代 Remotion 套件；本地渲染工具走 Python 3.10+ 与 FFmpeg。它的差异化不在特效数量，而在导演方法：定时脚本排练、转场时哪些元素保持不动、八种合成效果、配乐试听与节奏复盘。昨日日增 1,369 星、今日放大到 1,926 星，周榜也从第 6 冲到第 2。项目 2026 年 9 月 28 日创建，MIT 协议。</p>
+<div class="verdict">💡 点评：「让 Agent 做发布片」正在从演示变成工作流；成片附可改源码，比纯生成视频更适合产品迭代，独立开发者与增长团队值得试。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/google/GNM">google/GNM</a></h3>
+<div><span class="badge">参数化人体模型</span><span class="badge">数字人</span><span class="badge">GNM Body 预览</span><span class="badge">Python</span></div>
+<div class="stats">日榜新增 <b>1,839</b> 星 · 总星 <b>6,597</b> · Fork 585 · 日榜第 2（昨日第 1）</div>
+<p>GNM 是 Google 开放的参数化人体模型与感知栈生态，目标是做准确、完整的 3D 参数化人体模型。已开源的 GNM Head 可控制皮肤、眼球、牙齿、舌头与语义参数采样，支持 NumPy、JAX、PyTorch、TensorFlow；GNM Head Prediction 能把无约束 RGB 图像与单目视频转成带表情的 3D 头部网格。昨日新动态是关键：12 月 21 日发布 GNM Body 预览，把全身、头部与手部统一成一个模型，骨骼与软组织身份解耦，表情与关节姿态可控。这解释了它连续两天日增过千——从「一张脸」扩到「一整个人」。Apache-2.0 协议，商用与非商用均可。</p>
+<div class="verdict">💡 点评：3D 可变形模型是视觉、图形与生成式 AI 的共同底座；全身预览落地后，数字人、虚拟试穿与动作感知团队都该评估这套开源底座。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a></h3>
+<div><span class="badge">本地 AI 安全扫描</span><span class="badge">渗透测试 Harness</span><span class="badge">Docker 沙箱</span><span class="badge">TypeScript</span></div>
+<div class="stats">日榜新增 <b>1,134</b> 星 · 总星 <b>4,065</b> · Fork 665 · 日榜第 3（昨日第 12）</div>
+<p>OpenHack 是本地 AI 安全扫描器，做两件事：源码扫描先摸清代码库、派聚焦审查、挑战每个候选发现并判定证据，确认的发现附可自行运行的概念验证；渗透测试则在 Docker 沙箱里从外部测试获授权的运行中 Web 应用，每个发现由独立 Agent 复现并写出、运行概念验证，沙箱唯一出口是只放行范围内主机的代理。扫描历史、发现与配置都留在本地工作区，无需账号；模型可接 API Key、OpenAI 兼容端点，或复用 Codex、Claude Code 订阅登录（渗透测试目前需 API 类通道）。昨日日增 511 星、今日翻倍到 1,134 星，名次从第 12 冲到第 3。当前安装器选 v2.1.1，支持 macOS 与 Linux，AGPL-3.0 协议。</p>
+<div class="verdict">💡 点评：安全 Agent 的分水岭不是会不会报漏洞，而是证据能不能复现；只测获授权系统这一条必须守死，应用安全与独立开发者值得在自有项目上试。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/debpalash/VoiceStudio">debpalash/VoiceStudio</a></h3>
+<div><span class="badge">本地语音工作室</span><span class="badge">声音克隆</span><span class="badge">视频配音</span><span class="badge">Python</span></div>
+<div class="stats">日榜新增 <b>1,640</b> 星 · 总星 <b>133,125</b> · Fork 14,965 · 日榜第 4（昨日第 14）</div>
+<p>VoiceStudio 自称开源、全本地的 ElevenLabs 替代品，把声音克隆、声音设计、视频配音、听写、转写与有声书制作装进一个应用，宣称支持 646 种语言。默认由 k2-fsa/OmniVoice 驱动，也可在模型管理器里选其他本地引擎、只下载需要的模型；还带本地 API、MCP、可复用配方与监视文件夹，便于接进自动化流水线，桌面端覆盖 macOS、Windows、Linux，另有 Docker 镜像。昨日日增 659 星、今日放大到 1,640 星，一个 13 万星的老项目还能这样加速，说明本地语音需求在真实升温。注意许可分层：应用代码 AGPL-3.0，但默认 OmniVoice 权重为非商用 CC-BY-NC，商用前必须逐个核模型许可。</p>
+<div class="verdict">💡 点评：本地语音的吸引力在隐私与成本，但「应用开源」不等于「权重可商用」；做配音、有声书与本地化的人值得试，先把模型许可核清。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a></h3>
+<div><span class="badge">Computer-Use Agent</span><span class="badge">安全沙箱</span><span class="badge">基准评测</span><span class="badge">Python 分语言榜</span></div>
+<div class="stats">分语言榜（Python）新增 <b>3,282</b> 星 · 总星 <b>6,302</b> · Fork 609 · 今日采集到的最高单日增量</div>
+<p>NOCA（NVIDIA Open Computer Agent）是 NVIDIA 开源的实验性工具包，研究 AI Agent 如何安全地操作桌面应用、浏览器与终端：操作者在终端用 Go 写的 CLI 创建隔离的目标虚拟机与 OpenShell 沙箱，Python Agent 在沙箱内规划、执行、评估，模型凭据由 CLI 路由器保管、不进沙箱，工具调用可设审批，全部动作有记录可查。README 公布了多组基准结果，如 OSWorld 1.0 全成功 88.1%、WebArena-Verified 通过率 76.4%（均为项目自报口径，模型为 Claude Opus 5.5）。它没进综合日榜，却在 Python 榜拿到今日最高日增 3,282 星。Apache-2.0 协议，定位明确是研究与评测工具，不是开箱即用的桌面助手。</p>
+<div class="verdict">💡 点评：大厂下场做 computer-use 的「安全试验台」，价值在隔离、审批与可复盘的架构；做 Agent 评测与企业落地的人值得细读，普通用户先别当生产工具。</div>
+</div>
+</section>
+<section><h2>日榜其余</h2>
+<ul class="tight">
+<li><a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a>（+793 星，总星 12,527）：本地优先的 AI 会议记事本，无机器人入会、本地 SQLite、自带 Key，Rust/GPUI 原生应用对标 Granola，日榜第 5、新进周榜第 13。</li>
+<li><a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a>（+311 星，总星 41,683）：港大团队的个人交易 Agent，新上日榜第 6。</li>
+<li><a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a>（+678 星，总星 11,871）：NVIDIA 的 LLM 漏洞扫描器，新上日榜第 7——与 OpenHack 同日上榜，AI 安全是今日暗线。</li>
+<li><a href="https://github.com/scenario-labs/skills">scenario-labs/skills</a>（+115 星，总星 5,665）：让任意 Agent 生成生产级图片、视频、音频与 3D 的技能包，强调先报价再花钱、角色与品牌一致性，新上日榜第 8。</li>
+<li><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a>（+616 星，总星 326,304）：Agent Harness 性能优化系统，覆盖 Claude Code、Codex、Cursor 等的技能、记忆与安全，新上日榜第 9。</li>
+<li><a href="https://github.com/1jehuang/jcode">1jehuang/jcode</a>（+442 星，总星 23,426）：Rust 写的高速编码 Agent Harness，面向重度多 Agent 工作流，日榜第 10。</li>
+<li><a href="https://github.com/HuskerMinion/techo5">HuskerMinion/techo5</a>（+159 星，总星 1,712）：给 Echo Show 5 刷的开放固件，Alpine Linux 替代 Android、去掉 Alexa，变成本地 Home Assistant 语音卫星，新上日榜第 11、Go 榜第 1。</li>
+<li><a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a>（+471 星，总星 1,185）：Agent 间共享可验证知识镜像的框架，昨日第 2、今日回落到第 12。</li>
+<li><a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a>（+396 星，总星 11,590）：DeepSeek 的高性能分布式文件系统，为 AI 训练与推理负载设计，新上日榜第 13、周榜第 8。</li>
+<li><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a>（+137 星，总星 78,125）：LLM 驱动的多市场股票智能分析系统，带决策看板与自动推送，新上日榜第 14。</li>
+<li><a href="https://github.com/MengTo/Skills">MengTo/Skills</a>（+505 星，总星 12,427）：给设计师与构建者的 Agent 技能包，适配 Codex、Claude、Cursor，新上日榜第 15、月榜第 15。</li>
+</ul>
+</section>
+<section><h2>周榜 / 月榜动向</h2>
+<ul class="tight">
+<li>周榜：<a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> 守住第 1（周增 8,514 星），cinetic 从第 6 冲到第 2；新进榜有 deepseek-ai/3FS（第 8）、<a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a>（第 12，Rust 重写 Minecraft 26.3）、fastrepl/anarlog（第 13）；<a href="https://github.com/mattpocock/skills">mattpocock/skills</a> 从第 14 升到第 9（周增 7,815 星，总星 354,643）。</li>
+<li>月榜：<a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a> 守第 1（月增 34,294 星，AI 自主渗透测试）；唯一新进是 <a href="https://github.com/lemomo-ai/lemo-opuscar">lemomo-ai/lemo-opuscar</a>（第 13，月增 12,331 星，给 Claude Code 的 99 种代码电影风格工具箱）；<a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a> 从第 11 升到第 8。</li>
+</ul>
+</section>
+<section><h2>开发者榜</h2>
+<ul class="tight">
+<li><a href="https://github.com/elie222">elie222</a> 登顶今日开发者榜，代表作 elie222/rakazo。</li>
+<li><a href="https://github.com/mvanhorn">mvanhorn</a> 位列第 8，其 last30days-skill 同时在月榜第 5（月增 15,040 星）。</li>
+<li><a href="https://github.com/jamiepine">jamiepine</a> 位列第 15，代表作 voicebox 与今日 VoiceStudio 的语音热潮同频。</li>
+</ul>
+</section>
+<section><h2>分语言榜亮点</h2>
+<ul class="tight">
+<li>Python 榜除 NOCA 外，<a href="https://github.com/google-research/harness2">google-research/harness2</a> 日增 941 星、<a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a> 日增 894 星（免训练修改语言模型），都未进综合日榜。</li>
+<li>TypeScript 榜 <a href="https://github.com/immich-app/immich">immich-app/immich</a> 日增 758 星（自托管照片视频管理，总星 123,434），老牌自托管项目持续吸星。</li>
+<li>Rust 榜 <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a> 日增 400 星（给编码 Agent 的设计语汇，总星 129,282）；Go 榜 techo5 居首。</li>
+</ul>
+</section>
+<section><h2>数据口径</h2>
+<p>数据来自 github.com/trending 页面解析（无官方 API），采集于 2026-12-22 08:21（Asia/Shanghai），日榜 15 条、周榜 13 条、月榜 18 条、开发者榜 25 位，分语言榜覆盖 Python、TypeScript、Rust、Go。周期新增星数与总星数为采集时刻页面值；项目背景经仓库 README 核实，自报基准与语言支持数已注明出处口径，未核实的不写。</p>
+</section>
+<footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
+</div></div></body></html>
