@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 热榜解说 · 12月23日</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
+.wrap{max-width:720px;margin:0 auto}
+header{text-align:center;padding:36px 0 8px}
+header .kicker{color:#58a6ff;font-size:13px;letter-spacing:4px;margin-bottom:12px}
+header h1{font-size:30px;font-weight:800;letter-spacing:1px}
+header .sub{color:#8b949e;font-size:13px;margin-top:10px}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:20px;background:#161b22;border:1px solid #30363d;color:#8b949e;margin:3px 4px 3px 0}
+section{margin-top:36px}
+section>h2{font-size:19px;margin-bottom:16px;padding-left:12px;border-left:4px solid #58a6ff}
+.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:22px;margin-bottom:18px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card h3 a{color:#58a6ff;text-decoration:none}
+.stats{font-size:13px;color:#8b949e;margin:8px 0 12px}
+.stats b{color:#f778ba;font-size:15px}
+.card p{font-size:14.5px;color:#c9d1d9;margin-bottom:10px}
+.verdict{background:#0d1117;border-left:3px solid #3fb950;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#a5d6a7;margin-top:12px}
+ul.tight{list-style:none}
+ul.tight li{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px 16px;margin-bottom:10px;font-size:14px;color:#c9d1d9}
+ul.tight li a{color:#58a6ff;text-decoration:none;font-weight:600}
+code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
+footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
+</style></head>
+<body><div class="wrap">
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月23日</h1><div class="sub">今日主线是「大厂 Agent 基础设施与安全工具同台」：NVIDIA NOCA 登顶日榜、Google GNM 守住第 2，DeepSeek 3FS 与 reverse-api-engineer 紧随其后；cinetic 虽在日榜只列第 19，却以周增 8,028 星登顶周榜，热度并未退潮。</div></header>
+<div><section><h2>重点项目</h2>
+<div class="card"><h3><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a></h3>
+<div><span class="badge">Computer-Use Agent</span><span class="badge">安全沙箱</span><span class="badge">基准评测</span><span class="badge">Python</span></div>
+<div class="stats">日榜新增 <b>2,518</b> 星 · 总星 <b>8,713</b> · Fork 775 · 日榜第 1（昨日 Python 榜日增 3,282 星）</div>
+<p>NOCA（NVIDIA Open Computer Agent）是 NVIDIA 开源的实验性工具包，研究 AI Agent 如何安全地操作桌面应用、浏览器与终端。操作者用 Go 写的 CLI 创建隔离的目标虚拟机与 OpenShell 沙箱，Python Agent 在沙箱内分规划、执行、评估三角色工作，模型凭据由 CLI 路由器保管、不进沙箱，工具调用可设审批，动作与结果全部记录可查。README 公布的自报基准包括 OSWorld 1.0 全成功 88.1%、WebArena-Verified 通过率 76.4%（模型为 Claude Opus 5.5）。Apache-2.0 协议，定位是研究与评测，不是开箱即用的桌面助手。</p>
+<div class="verdict">💡 点评：computer-use 的竞争点正从「能不能点」转向隔离、审批与可复盘；做 Agent 评测与企业落地的人值得细读这套架构。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/google/GNM">google/GNM</a></h3>
+<div><span class="badge">参数化人体模型</span><span class="badge">数字人</span><span class="badge">GNM Body 预览</span><span class="badge">Python</span></div>
+<div class="stats">日榜新增 <b>2,312</b> 星 · 总星 <b>8,195</b> · Fork 736 · 日榜第 2（昨日第 2）</div>
+<p>GNM 是 Google 开放的参数化人体模型与感知栈生态，目标是做准确、完整的 3D 参数化人体模型。GNM Head 可控制皮肤、眼球、牙齿、舌头与语义参数采样，支持 NumPy、JAX、PyTorch、TensorFlow；GNM Head Prediction 能把无约束 RGB 图像与单目视频转成带表情的 3D 头部网格。12 月 17 日感知栈首发、12 月 21 日 GNM Body 预览把全身、头部与手部统一建模，骨骼与软组织身份解耦，表情与关节姿态可控，这解释了它连续多日日增过两千。Apache-2.0 协议，商用与非商用均可。</p>
+<div class="verdict">💡 点评：从「一张脸」扩到「一整个人」后，数字人、虚拟试穿与动作感知团队都该评估这套开源底座，而不是各自重复造轮子。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a></h3>
+<div><span class="badge">分布式文件系统</span><span class="badge">AI 基础设施</span><span class="badge">RDMA</span><span class="badge">KVCache</span><span class="badge">C++</span></div>
+<div class="stats">日榜新增 <b>568</b> 星 · 总星 <b>12,122</b> · Fork 1,291 · 日榜第 3（昨日第 13）· 周榜第 5</div>
+<p>3FS（Fire-Flyer File System）是 DeepSeek 为 AI 训练与推理负载设计的高性能分布式文件系统，利用现代 SSD 与 RDMA 网络提供共享存储层。当前默认分支 vnext 新增纠删码支持与专用 KVCache 客户端，后者经 chunk API 直连存储服务，不再把 KVCache 当普通文件存。README 给出的生产口径很硬：240 节点集群聚合读带宽平均 0.96 TiB/s、峰值 4.67 TiB/s；专用 300 节点实例存约 100 PiB KVCache，平均读带宽 6.3 TiB/s。强一致走 CRAQ，接口有 FUSE 与用户态 USRBIO。MIT 协议。</p>
+<div class="verdict">💡 点评：推理成本拼到最后拼的是 KVCache 命中率与存储带宽；3FS 把生产数字摊开讲，做 AI 基础设施的人值得对照自家架构。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a></h3>
+<div><span class="badge">网站转 API</span><span class="badge">类型化客户端</span><span class="badge">编码 Agent Skill</span><span class="badge">Python</span></div>
+<div class="stats">日榜新增 <b>324</b> 星 · 总星 <b>7,792</b> · Fork 786 · 日榜第 4（新上榜）</div>
+<p>Reverse API Engineer 把网站逆向成类型化 API 客户端：给它一个网站和目标，人或 Agent 浏览站点，网络流量录成 HAR，模型读流量后写出可运行的客户端，支持 Python、JavaScript、TypeScript、Go、Java、C#、PHP、Ruby、C、PowerShell 十种语言。它省掉的是手动开 DevTools、抄 cURL、拼客户端的苦活；可装成 Skill 让 Claude Code、Codex、Cursor、OpenCode 直接驱动 CLI，也有手动、Agent、基于旧抓包重生成三种模式。作者 kalil0321 今日同时位列开发者榜第 7。MIT 协议。</p>
+<div class="verdict">💡 点评：「没有 API 的网站」是 Agent 落地的常见堵点，把抓包到客户端这条链自动化很实用；使用时须守目标站点的条款与授权边界。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a></h3>
+<div><span class="badge">动态设计 Skill</span><span class="badge">发布片</span><span class="badge">Codex / Claude Code 插件</span><span class="badge">TypeScript</span></div>
+<div class="stats">日榜新增 <b>1,949</b> 星 · 总星 <b>10,426</b> · Fork 644 · 日榜第 19（昨日第 1）· 周榜第 1（周增 8,028 星）</div>
+<p>Cinetic v3 是给编码 Agent 的动态设计 Skill：给一份发布、功能演示、产品更新或讲解片简报，Cinetic Studio 帮 Agent 写脚本、做动画、按音乐剪辑并检查导出，交付成片的同时交付可改的代码。安装有独立 Skill、Codex 插件、Claude Code 插件三条路，插件内含 Studio 与上一代 Remotion 套件；本地渲染走 Python 3.10+ 与 FFmpeg。它的差异化在导演方法——定时脚本排练、转场时哪些元素保持不动、八种合成效果、配乐试听与节奏复盘。日榜名次回落但日增仍近两千、周榜登顶，说明是榜单算法波动而非热度消失。MIT 协议。</p>
+<div class="verdict">💡 点评：「让 Agent 做发布片」正在变成工作流；成片附可改源码，比纯生成视频更适合产品迭代，独立开发者与增长团队值得试。</div>
+</div>
+</section>
+<section><h2>日榜其余</h2>
+<ul class="tight">
+<li><a href="https://github.com/google/skills">google/skills</a>（+117 星，总星 26,715）：Google 产品与技术的 Agent Skills 官方仓，新上日榜第 5——大厂技能包继续成建制出现。</li>
+<li><a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a>（+838 星，总星 42,406）：港大团队的个人交易 Agent，日榜第 6、新进周榜第 15。</li>
+<li><a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a>（+1,025 星，总星 12,515）：NVIDIA 的 LLM 漏洞扫描器，日榜第 7，与 NOCA 同日霸榜，安全与评测是今日暗线。</li>
+<li><a href="https://github.com/google-research/harness2">google-research/harness2</a>（+510 星，总星 32,418）：Google Research 的 Python 项目，榜单未给出简介，新上日榜第 8，不猜用途。</li>
+<li><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a>（+63 星，总星 59,984）：阿里开源的代码审查工具，确定性流水线加 LLM Agent、行级评论、内置多语言规则集，兼容 OpenAI 与 Anthropic 接口，新上日榜第 9、Go 榜第 1。</li>
+<li><a href="https://github.com/openhackai/OpenHack">openhackai/OpenHack</a>（+1,089 星，总星 4,978）：开源渗透测试 Harness，昨日第 3、今日第 10，日增仍过千。</li>
+<li><a href="https://github.com/MengTo/Skills">MengTo/Skills</a>（+920 星，总星 13,144）：给设计师与构建者的 Agent 技能包，适配 Codex、Claude、Cursor，日榜第 11、月榜第 11。</li>
+<li><a href="https://github.com/1jehuang/jcode">1jehuang/jcode</a>（+338 星，总星 23,736）：Rust 写的高速编码 Agent Harness，面向重度多 Agent 工作流，日榜第 12、Rust 榜第 1。</li>
+<li><a href="https://github.com/twbs/bootstrap">twbs/bootstrap</a>（+22 星，总星 175,385）：老牌前端框架回榜，日榜第 13，靠存量影响力而非增量。</li>
+<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a>（+432 星，总星 167,310）：给多平台专业 UI/UX 的 AI 设计技能，日榜第 14。</li>
+<li><a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a>（+802 星，总星 13,255）：本地优先的 AI 会议记事本，无机器人入会、本地 SQLite、自带 Key，Rust/GPUI 原生应用，日榜第 15、周榜第 10。</li>
+<li><a href="https://github.com/earendil-works/pi">earendil-works/pi</a>（+321 星，总星 128,523）：AI Agent 工具包，含统一 LLM API、Agent 循环、TUI 与编码 Agent CLI，新上日榜第 16。</li>
+<li><a href="https://github.com/Jakubantalik/transitions.dev">Jakubantalik/transitions.dev</a>（+127 星，总星 7,449）：UI 动效 Agent 与 43 种以上手工转场库，附适配工作流的 Skill，新上日榜第 17。</li>
+<li><a href="https://github.com/vitejs/vite">vitejs/vite</a>（+42 星，总星 84,780）：下一代前端工具链回榜，日榜第 18。</li>
+<li><a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a>（+417 星，总星 100,635）：单图实时换脸与一键视频 deepfake，新上日榜第 20；能力越强，授权与滥用边界越要先讲清。</li>
+</ul>
+</section>
+<section><h2>周榜 / 月榜动向</h2>
+<ul class="tight">
+<li>周榜：cinetic 从第 2 升到第 1（周增 8,028 星），<a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> 从第 1 落到第 4（周增 7,614 星，红队自主黑客 Agent）；新进榜有 <a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a>（第 6，Rust 原生 Microsoft Teams 客户端）、<a href="https://github.com/commaai/openpilot">commaai/openpilot</a>（第 12，机器人操作系统，支持 300 款以上车型的驾驶辅助升级）、<a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a>（第 14，MCP 安全工具桥）、HKUDS/Vibe-Trading（第 15）。</li>
+<li>月榜：<a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a> 守第 1（月增 34,089 星，AI 自主渗透测试）；<a href="https://github.com/stablyai/orca">stablyai/orca</a> 从第 6 升到第 5（月增 72,467 星，为月榜最高增量，用自有订阅跑一队机器人）；唯一新进是 <a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a>（第 17，月增 24,312 星，写 HTML 渲染 MP4 的开源 AI 视频编辑器）。</li>
+</ul>
+</section>
+<section><h2>开发者榜</h2>
+<ul class="tight">
+<li><a href="https://github.com/evereq">evereq</a> 登顶今日开发者榜，代表作 evereq/gauzy。</li>
+<li><a href="https://github.com/kalil0321">kalil0321</a> 位列第 7，其 reverse-api-engineer 今日新上日榜第 4。</li>
+<li><a href="https://github.com/BaaRai">BaaRai</a> 位列第 18，其 ARTEX 同时守住月榜第 1。</li>
+</ul>
+</section>
+<section><h2>分语言榜亮点</h2>
+<ul class="tight">
+<li>TypeScript 榜 <a href="https://github.com/stablyai/orca">stablyai/orca</a> 日增 2,960 星为今日采集到的最高单日增量，却未进综合日榜；<a href="https://github.com/twobirdsfly/Hentai-Park">twobirdsfly/Hentai-Park</a> 日增 1,015 星（跨平台成人内容聚合客户端）。</li>
+<li>Rust 榜 <a href="https://github.com/Ray-lea/Argus">Ray-lea/Argus</a> 日增 1,934 星（Rust 与 GPUI Kit 写的现代 Windows 任务管理器），<a href="https://github.com/ruvnet/RuView">ruvnet/RuView</a> 日增 1,367 星（用 WiFi 信号做空间感知与生命体征监测）。</li>
+<li>Go 榜除 open-code-review 外，BaaRai/ARTEX 日增 1,076 星；Python 榜前五与综合日榜高度重合。</li>
+</ul>
+</section>
+<section><h2>数据口径</h2>
+<p>数据来自 github.com/trending 页面解析（无官方 API），采集于 2026-12-23 08:21（Asia/Shanghai），日榜 20 条、周榜 15 条、月榜 17 条、开发者榜 25 位，分语言榜覆盖 Python、TypeScript、Rust、Go。周期新增星数与总星数为采集时刻页面值；重点项目背景经仓库 README 核实，自报基准与生产数字已注明出处口径，未核实的不写。</p>
+</section>
+<footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
+</div></div></body></html>
