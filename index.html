@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GitHub 热榜解说 · 12月24日</title><style>
+<title>GitHub 热榜解说 · 12月25日</title><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
 .wrap{max-width:720px;margin:0 auto}
@@ -26,87 +26,83 @@ code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
 footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
 </style></head>
 <body><div class="wrap">
-<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月24日</h1><div class="sub">2026-12-24 08:21（Asia/Shanghai）采集 · 数据源 github.com/trending 未登录页面解析 · 今日主线：计算机使用智能体、技能包与 WiFi 感知继续抢镜</div></header>
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月25日</h1><div class="sub">2026-12-25 08:21（Asia/Shanghai）采集 · 数据源 github.com/trending 未登录页面解析 · 今日主线：智能体舰队与控制面同台，Google 两套官方技能包进日榜，沙箱成为标配话题</div></header>
 <div><section><h2>重点项目</h2>
-<div class="card"><h3><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a></h3>
-<div><span class="badge">计算机使用智能体</span><span class="badge">安全沙箱</span><span class="badge">NVIDIA 研究项目</span></div>
-<div class="stats">日榜第 18 位 · 今日新增 <b>2,957</b> 星 · 总星 <b>11,144</b></div>
-<p>英伟达开源的 Open Computer Agent（NOCA），让 AI 智能体在隔离的目标机器上操作桌面、浏览器与终端。架构上刻意把「智能体沙箱」与「被操作机器」分开：Go 写的 CLI 负责拉起虚拟机与 OpenShell 沙箱，Python 智能体在沙箱内规划执行，模型凭证由 CLI 路由器保管、不进沙箱；每一步工具调用可审批、可录制回放。仓库自报 OSWorld 1.0 完整成功率 88.1%（Claude Opus 5.5，360 个任务），属项目方自测口径。连续第二天单日新增近三千星，是今天增速最高的项目。</p>
-<div class="verdict">💡 适合研究智能体安全边界与计算机使用评测的人：它卖的不是又一个能点鼠标的演示，而是「凭证分离＋审批＋轨迹审计」这套可复现实验台。</div>
+<div class="card"><h3><a href="https://github.com/stablyai/orca">stablyai/orca</a></h3>
+<div><span class="badge">智能体舰队编排</span><span class="badge">自带订阅</span><span class="badge">桌面＋移动＋远程运行时</span></div>
+<div class="stats">日榜第 6 位 · 今日新增 <b>3,035</b> 星 · 总星 <b>210,737</b> · 月榜第 4 位、月增 <b>75,633</b></div>
+<p>今天增速最高的项目，也是月增最高的项目。Orca 的定位是「智能体开发环境（ADE）里的机器人舰队」：用你自己已订阅的 Claude Code、Codex、Grok、Antigravity 等任意 CLI 智能体，在 Slack、Linear 或 GitHub 里派活，回来收一个测过的 PR；大任务可由一个智能体拆分、派多个 worker 在各自 worktree 里并行，再把结果汇总。桌面、手机、远程 SSH 主机与云 VM 都能跑，笔记本合盖任务不停；机器人记忆就是可读可改的 <code>SOUL.md</code>／<code>MEMORY.md</code>。MIT 开源，仓库标注 YC-backed，今年 3 月建仓已积累 21 万星。</p>
+<div class="verdict">💡 适合同时养多个编码智能体订阅的人：它卖的不是新模型，而是「自带订阅＋并行 worktree＋手机审批」的调度层；与下文 t3code 是同一赛道的两种打法，值得对照看。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a></h3>
-<div><span class="badge">AI 技能包</span><span class="badge">UI/UX 设计系统</span><span class="badge">多智能体兼容</span></div>
-<div class="stats">日榜第 14 位 · 今日新增 <b>1,249</b> 星 · 总星 <b>168,511</b></div>
-<p>一个给编码智能体装的「设计智能」技能包：v2.0 的旗舰功能是设计系统生成器——按 194 类行业推理规则、80 种可检索 UI 风格、194 套配色与 74 组字体搭配做多域检索与 BM25 排序，输出含版式、配色、字体、动效与反模式清单的完整设计系统，并可持久化为 Master＋Overrides。兼容 Claude Code、Codex、Cursor、Copilot 等一长串智能体，仓库自带 CLI 与多语言 README。总星已逼近 16.9 万，仍能单日新增一千二百余星。</p>
-<div class="verdict">💡 技能包赛道的头部样本：把「审美」拆成可检索规则库而非提示词玄学，是它持续吃量的原因；注意基础版与付费 Premium 版的功能分界。</div>
+<div class="card"><h3><a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a></h3>
+<div><span class="badge">Gemini 团队技能包</span><span class="badge">深度研究</span><span class="badge">前端设计与视差叙事</span></div>
+<div class="stats">日榜第 2 位 · 今日新增 <b>560</b> 星 · 总星 <b>9,373</b></div>
+<p>Gemini 团队把自己做模型演示用的技能、提示词与脚本开源了，目前只有四个技能，但个个带评测口径：<code>deep-research</code> 并行派子智能体检索、核一手来源再合成带引用报告，项目方称数百次盲测中评委 90% 以上偏好带技能的产出；<code>gemini-frontend-design</code> 针对 Gemini 4 的设计怪癖调校，自报胜率对无技能 67%、对热门第三方前端技能 75%；另有 Nano Banana 3 透明图层做 2.5D 视差滚动站、以及把证据转成图表与示意图的 <code>research-visuals</code>。可装进 Claude Code、Codex、Cursor、Antigravity，Apache-2.0；README 明说这不是 Google 官方支持产品。</p>
+<div class="verdict">💡 适合想抄「模型厂商自家怎么给智能体装手艺」的人：技能只有四个，但每个都附盲测数字，评测口径是项目方自报、请打折看，方法本身可直接借鉴。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a></h3>
-<div><span class="badge">网站转 API</span><span class="badge">浏览器智能体</span><span class="badge">类型化客户端生成</span></div>
-<div class="stats">日榜第 17 位 · 今日新增 <b>851</b> 星 · 总星 <b>8,580</b> · 本周新进周榜第 9 位</div>
-<p>把任意网站逆向成类型化 API 客户端的工具：你或智能体浏览目标站，流量被抓成 HAR，模型读完流量后直接写出 Python、TypeScript、Go 等十种语言的可用客户端，省掉开 DevTools 抄 cURL 的手工活。三种模式——手动浏览、智能体自主抓取、对旧抓包重新生成；可作为技能装进 Claude Code、Codex、Cursor、OpenCode。昨天日新增 324、今天 851，周榜也新进第 9，开发者榜上作者 kalil0321 同步上榜。</p>
-<div class="verdict">💡 适合要把「只有网页、没有 API」的数据源接进自己系统的人；用之前先想清目标站条款与抓取合规，工具本身不替你担这部分。</div>
+<div class="card"><h3><a href="https://github.com/google/skills">google/skills</a></h3>
+<div><span class="badge">Google 官方技能库</span><span class="badge">Google Cloud 全家桶</span><span class="badge">Agent Skills 标准</span></div>
+<div class="stats">日榜第 3 位 · 今日新增 <b>267</b> 星 · 总星 <b>27,438</b></div>
+<p>与 demolab 的「四个精修技能」相反，这是 Google 官方的广度路线：面向 Google 产品与 Google Cloud 的 Agent Skills 大全，从 IAM 鉴权、GKE／TPU 排障、BigQuery、AlloyDB，到 Agent Platform 的评测与调优、多产品解决方案工作流，一条 <code>npx skills add google/skills</code> 按需挑选装进目标智能体。仓库 822 次提交、持续更新，还带插件目录与技能注册表。增速不算高但稳居日榜前三，说明「云厂商把运维手册写成技能包」正在成为智能体接入云的默认姿势。</p>
+<div class="verdict">💡 适合在 Google Cloud 上跑智能体或做运维自动化的人：先装对应产品的排障与最佳实践技能，比让模型凭记忆猜 gcloud 命令靠谱；不在 GCP 上的人看个生态风向即可。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/ruvnet/RuView">ruvnet/RuView</a></h3>
-<div><span class="badge">WiFi 感知</span><span class="badge">ESP32 边缘计算</span><span class="badge">无摄像头空间智能</span></div>
-<div class="stats">日榜第 12 位 · 今日新增 <b>649</b> 星 · 总星 <b>110,036</b> · Rust 日榜首位</div>
-<p>用普通 WiFi 信号做空间感知：低成本 ESP32 节点采集信道状态信息（CSI），推断人员在场、呼吸与心率、活动与跌倒风险，全程无摄像头、无穿戴。边缘侧 Rust 实现，预训练模型 4-bit 量化后约 8KB；可经 MQTT/Matter 接入 Home Assistant、Apple Home、Google Home 与 Alexa。项目方态度难得克制：主动撤回早期「100% 在场」说法，v2 编码器留出集时序三元组准确率报 82.3%，姿态估计的现场模型也明说还未达目标，README 标注 Beta。</p>
-<div class="verdict">💡 适合智能家居与边缘感知玩家；数字请按「厂商自测＋Beta」打折看，但它把准确率口径写在明处，比多数同类项目可信。</div>
+<div class="card"><h3><a href="https://github.com/anthropics/sandbox-runtime">anthropics/sandbox-runtime</a></h3>
+<div><span class="badge">智能体沙箱</span><span class="badge">操作系统级隔离</span><span class="badge">Anthropic 研究预览</span></div>
+<div class="stats">日榜第 15 位 · 今日新增 <b>435</b> 星 · 总星 <b>8,354</b></div>
+<p>Anthropic 为 Claude Code 开发的沙箱运行时（命令名 <code>srt</code>）单独开源：不用容器，直接用操作系统原语给任意进程划界——macOS 用 <code>sandbox-exec</code>、Linux 用 bubblewrap 加网络命名空间、Windows 用专用低权限账户加出站防火墙；文件写默认全禁、逐路径放行，网络默认全断、逐域名放行，流量经本机代理过滤。典型用法是把本地 MCP 服务器套进沙箱，防止被攻陷的进程读 SSH 私钥或外泄数据。官方标注 Beta 研究预览，API 与配置格式可能变，Apache-2.0。</p>
+<div class="verdict">💡 适合自己跑编码智能体或 MCP 服务器的人：这是「少弹权限确认框、靠隔离兜底」路线的参考实现；上生产前先读它的安全限制章节，Windows 版仍是 alpha。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/earendil-works/pi">earendil-works/pi</a></h3>
-<div><span class="badge">智能体工具包</span><span class="badge">编码智能体 CLI</span><span class="badge">极简可扩展</span></div>
-<div class="stats">日榜第 19 位 · 今日新增 <b>526</b> 星 · 总星 <b>128,959</b></div>
-<p>极简、可自改的智能体 harness：统一多供应商 LLM API、智能体运行时、终端 UI 与编码智能体 CLI 一套 monorepo。它故意不内置子智能体与计划模式，靠扩展、技能、提示词模板与主题让用户自己拼，包可经 npm/git 分享；也可走打印/JSON 模式、RPC 或 TypeScript SDK 嵌入应用。供应链硬化做得细：直接依赖精确钉版、安装默认忽略生命周期脚本、CI 跑 npm audit。注意它没有内置权限系统，默认以启动用户权限运行，强隔离需自己套容器或沙箱。</p>
-<div class="verdict">💡 适合想自己组装编码智能体、又在意依赖供应链的人；「少即是多」与全家桶路线正好对照。</div>
+<div class="card"><h3><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a></h3>
+<div><span class="badge">编码智能体控制面</span><span class="badge">远程与手机审批</span><span class="badge">MIT 开源</span></div>
+<div class="stats">日榜第 14 位 · 今日新增 <b>1,051</b> 星 · 总星 <b>110,991</b> · 月榜第 15 位、月增 <b>35,219</b></div>
+<p>与 orca 同赛道、不同气质的控制面：T3 Code 在你自己的机器上跑 Claude Code、Codex、OpenCode、Antigravity、Pi 等已登录的智能体，给它们一个统一界面——桌面起的线程，手机上批准下一步；不转售 token、只驱动你已有的订阅，线程中途可换模型、让 Claude 把活交给 Codex；每线程独立 worktree，审 diff 后一键提交、推送、开 PR；远程走局域网、Tailscale 或自家 T3 Connect。MIT 开源，README 直言「什么都不卖」，fork 须换自有品牌。</p>
+<div class="verdict">💡 适合已有本地编码栈、只缺远程控制与统一界面的人；和 orca 二选一时看你要的是「舰队编排」还是「一个快而克制的控制面」。</div>
 </div>
 </section>
 <section><h2>日榜其余项目一句话</h2>
 <ul class="tight">
-<li><a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a>（日榜第 1，+14，总 29,420）：老牌机器学习平台转向智能体与 LLM 的调试、评测与监控，榜首位置与增速不成比例，更像长尾关注。</li>
-<li><a href="https://github.com/pydantic/pydantic">pydantic/pydantic</a>（第 2，+34，总 30,114）：Python 类型提示数据校验的事实标准，稳态在榜。</li>
-<li><a href="https://github.com/apache/kafka">apache/kafka</a>（第 3，+17，总 34,436）：分布式事件流平台常青树，无新动作也难掉榜。</li>
-<li><a href="https://github.com/solidjs/solid">solidjs/solid</a>（第 4，+1，总 37,178）：细粒度响应式 UI 库，今天只新增 1 星，名次纯靠存量热度。</li>
-<li><a href="https://github.com/sveltejs/svelte">sveltejs/svelte</a>（第 5，+24，总 90,219）：编译型前端框架，稳定输出。</li>
-<li><a href="https://github.com/golang/go">golang/go</a>（第 6，+45，总 138,387）：Go 语言本体上榜，基础设施的日常。</li>
-<li><a href="https://github.com/dmlc/xgboost">dmlc/xgboost</a>（第 7，+5，总 29,152）：梯度提升库，多语言多平台，经典机器学习仍在桌上。</li>
-<li><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a>（第 8，+55，总 99,411）：高吞吐 LLM 推理引擎，总星逼近十万。</li>
-<li><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a>（第 9，+139，总 215,121）：可自托管的工作流自动化平台，原生 AI 能力加 400+ 集成，是老项目里今天涨得最实的。</li>
-<li><a href="https://github.com/electron/electron">electron/electron</a>（第 10，+17，总 124,502）：跨平台桌面应用框架，存量生态托底。</li>
-<li><a href="https://github.com/eslint/eslint">eslint/eslint</a>（第 11，+4，总 27,772）：JavaScript 代码检查工具，工具链日常。</li>
-<li><a href="https://github.com/gohugoio/hugo">gohugoio/hugo</a>（第 13，+14，总 90,850）：以速度著称的静态站点生成器。</li>
-<li><a href="https://github.com/mongodb/mongo">mongodb/mongo</a>（第 15，+7，总 28,772）：MongoDB 数据库本体。</li>
-<li><a href="https://github.com/keycloak/keycloak">keycloak/keycloak</a>（第 16，+23，总 38,570）：开源身份与访问管理，企业自托管刚需。</li>
-<li><a href="https://github.com/appwrite/appwrite">appwrite/appwrite</a>（第 20，+34，总 59,209）：面向智能体与开发者的开源云后端，认证、数据库、存储一站式。</li>
-<li><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a>（第 21，+414，总 60,352）：阿里开源的代码审查工具，确定性流水线加 LLM 智能体的混合架构，单日新增四百余星值得单独留意。</li>
-<li><a href="https://github.com/mrdoob/three.js">mrdoob/three.js</a>（第 22，+150，总 122,270）：Web 3D 库常青树，今天增速在老项目里靠前。</li>
-<li><a href="https://github.com/evanw/esbuild">evanw/esbuild</a>（第 23，+4，总 40,304）：极速 Web 打包器，前端工具链地基。</li>
+<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a>（日榜第 1，+1,251，总 169,997）：给编码智能体装设计系统的技能包，连续多日高位高增速，设计类技能的头部样本。</li>
+<li><a href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA</a>（第 4，+1,669，总 12,287）：英伟达的计算机使用智能体，昨日已重点讲过，今天增速仍居日榜第二，热度未退。</li>
+<li><a href="https://github.com/earendil-works/pi">earendil-works/pi</a>（第 5，+422，总 129,389）：极简可自改的智能体 harness，统一 LLM API 加编码 CLI，昨日重点项目、今日续榜。</li>
+<li><a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a>（第 7，+986，总 9,970）：把网站逆向成类型化 API 客户端，周榜已升至第 5，作者同步进开发者榜第 9。</li>
+<li><a href="https://github.com/f/prompts.chat">f/prompts.chat</a>（第 8，+127，总 181,105）：前身 Awesome ChatGPT Prompts 的社区提示词库，可自托管，老牌项目回榜。</li>
+<li><a href="https://github.com/hacksider/Deep-Live-Cam">hacksider/Deep-Live-Cam</a>（第 9，+450，总 101,888）：单图实时换脸与一键视频 deepfake，总星破十万；能力越强，合规与滥用风险越要先想清。</li>
+<li><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a>（第 10，+444，总 60,840）：阿里开源代码审查，确定性流水线加 LLM 智能体混合架构，Go 榜首位。</li>
+<li><a href="https://github.com/BerriAI/litellm">BerriAI/litellm</a>（第 11，+75，总 65,772）：Rust 核心加 Python SDK 的 AI 网关，一个接口调一百多家 LLM API 并做成本与限流。</li>
+<li><a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a>（第 12，+373，总 14,163）：本地优先、无机器人入会的 AI 会议笔记，Rust/GPUI 原生，周榜升至第 3。</li>
+<li><a href="https://github.com/anthropics/skills">anthropics/skills</a>（第 13，+414，总 211,877）：Anthropic 官方 Agent Skills 公开库，与 Google 两套技能包同日进榜，技能标准之争摆上台面。</li>
+<li><a href="https://github.com/pydantic/monty">pydantic/monty</a>（第 16，+118，总 9,854）：Rust 写的安全 Python 沙箱，专为执行 AI 生成代码而设，与 sandbox-runtime 同日呼应。</li>
+<li><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a>（第 17，+361，总 16,917）：自建 AI 新闻雷达，生成中英双语每日简报。</li>
+<li><a href="https://github.com/x119/OpenIHU">x119/OpenIHU</a>（第 18，+37，总 226）：「接管你的沃尔沃」，小众车载项目靠新奇感上榜，总星仅 226。</li>
 </ul>
 </section>
 <section><h2>周榜 / 月榜动向</h2>
 <ul class="tight">
-<li>周榜新进：<a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> 空降第 9（周增 2,748）；<a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> 新进第 12（周增 2,983），主打 3,925+ 可复用智能体技能合集。</li>
-<li>周榜名次大动：<a href="https://github.com/fastrepl/anarlog">fastrepl/anarlog</a>（本地优先 AI 会议笔记）从第 10 升至第 5，周增 3,416；<a href="https://github.com/HKUDS/Vibe-Trading">HKUDS/Vibe-Trading</a> 从第 15 升至第 11。榜首仍是 <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a>（周增 9,219，代码生成电影感发布片）。</li>
-<li>月榜新进：<a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a> 新进第 8（月增 3,336）；<a href="https://github.com/thesysdev/openui">thesysdev/openui</a> 新进第 18（月增 9,639），生成式 UI 的开放标准。</li>
-<li>月榜大动：<a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> 从第 8 滑至第 12，但月增仍有 37,026；月增最高仍是 <a href="https://github.com/stablyai/orca">stablyai/orca</a> 的 74,100。</li>
+<li>周榜新进：<a href="https://github.com/anomalyco/rune">anomalyco/rune</a> 第 12（周增 3,444，Rust 原生 UI 框架）；<a href="https://github.com/immich-app/immich">immich-app/immich</a> 第 14（周增 2,210，自托管照片视频管理）；<a href="https://github.com/NVIDIA/garak">NVIDIA/garak</a> 第 15（周增 2,487，LLM 漏洞扫描器）。昨日在榜的 Decepticon 与 mattpocock/skills 掉出。</li>
+<li>周榜名次大动：<a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a> 从第 9 升至第 5（周增 3,416）；<a href="https://github.com/deepseek-ai/3FS">deepseek-ai/3FS</a> 从第 4 升至第 2（周增 2,094，面向 AI 训练推理的分布式文件系统）；<a href="https://github.com/openai/plugins">openai/plugins</a> 从第 2 滑至第 7。榜首仍是 <a href="https://github.com/Leonxlnx/cinetic">Leonxlnx/cinetic</a>（周增 9,476），周增最高的是第 8 位 <a href="https://github.com/Ray-lea/Argus">Ray-lea/Argus</a> 的 11,887（Rust 现代 Windows 任务管理器）。</li>
+<li>月榜新进：<a href="https://github.com/langbot-app/LangBot">langbot-app/LangBot</a> 空降第 5（月增 7,830，把智能体接进钉钉、飞书、企业微信、Telegram 等聊天平台）；<a href="https://github.com/wondelai/skills">wondelai/skills</a> 第 14（月增 1,041，把商业与营销畅销书框架做成 50 个技能）。</li>
+<li>月榜大动：<a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a> 升至第 2（月增 7,115，无训练改模型行为）；<a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a> 从第 4 滑至第 9（月增仍有 20,419）；月增最高仍是 orca 的 75,633，榜首 <a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a> 月增 33,170（AI 自主渗透测试）。</li>
 </ul>
 </section>
 <section><h2>开发者榜</h2>
 <ul class="tight">
-<li><a href="https://github.com/elie222">elie222</a> 登顶，代表作 rakazo；昨日榜首 evereq 今天未进前列。</li>
-<li><a href="https://github.com/DouweM">DouweM</a> 第 2，靠 ai-harness-course 上榜——智能体 harness 课程与工具同热。</li>
-<li><a href="https://github.com/kalil0321">kalil0321</a> 第 5，与 reverse-api-engineer 日榜、周榜双进互相印证。</li>
+<li><a href="https://github.com/davdxpx">davdxpx</a> 登顶，代表作 peanuts-native。</li>
+<li><a href="https://github.com/DouweM">DouweM</a> 连续第二天第 2，靠 ai-harness-course——智能体 harness 的课程与工具同热。</li>
+<li><a href="https://github.com/amir20">amir20</a> 第 3，代表作 dozzle（Docker 日志查看）；<a href="https://github.com/kalil0321">kalil0321</a> 第 9，与 reverse-api-engineer 日榜周榜双进互相印证。</li>
 </ul>
 </section>
 <section><h2>分语言榜亮点</h2>
 <ul class="tight">
-<li>Rust 榜被感知与本地 AI 包场：RuView 第 1（+649）、anarlog +640 紧随，ardia-browser/ardia +246 是新面孔。</li>
-<li>Go 榜 alibaba/open-code-review +414 一骑绝尘，其余多为两位数。</li>
-<li>Python 榜前排全是技能与智能体项目（NOCA、ui-ux-pro-max-skill、reverse-api-engineer），传统库靠存量在榜。</li>
+<li>Python 榜前排被技能与智能体包场：ui-ux-pro-max-skill、google/skills、NOCA、reverse-api-engineer、anthropics/skills 占据前列，传统库靠存量在榜。</li>
+<li>TypeScript 榜是控制面之争：orca +3,035、t3code +1,051、pi +422，另有 anthropics/sandbox-runtime +435。</li>
+<li>Rust 榜设计与本地 AI 领跑：pbakaus/impeccable +458（给编码智能体的设计词表）、ruvnet/RuView +378（WiFi 感知）、anarlog +373。</li>
+<li>Go 榜 alibaba/open-code-review +444 一骑绝尘，其余多为两位数；multica +151、ollama +140 是少数破百的。</li>
 </ul>
 </section>
 <section><h2>数据口径</h2>
 <ul class="tight">
-<li>数据来自 2026-12-24 08:21（Asia/Shanghai）对 github.com/trending 未登录页面的解析：日榜 23、周榜 14、月榜 18、开发者榜 25，Python/TypeScript/Rust/Go 分语言榜各 21–25 条，采集无错误。</li>
-<li>名次为 trending 页面返回顺序，不等于新增星数排序（今日日榜前列多为低增速老项目）；「今日新增」为页面标注的周期新增星数，总星为采集时点值，重点项目背景已对照各仓库 README 核实，自报基准数字均已注明口径。</li>
+<li>数据来自 2026-12-25 08:21（Asia/Shanghai）对 github.com/trending 未登录页面的解析：日榜 18、周榜 15、月榜 18、开发者榜 25，Python 18／TypeScript 19／Rust 15／Go 17 条分语言榜，采集无错误。</li>
+<li>名次为 trending 页面返回顺序，不等于新增星数排序；「今日新增」为页面标注的周期新增星数，总星为采集时点值。重点项目背景已对照各仓库 README 核实，项目方自报评测数字均已注明口径；与昨日榜单的对比基于 2026-12-24 同口径采集。</li>
 <li>永久链接：https://guduzhixing.github.io/github-trending-digest/</li>
 </ul>
 </section>
