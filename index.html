@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GitHub 热榜解说 · 12月26日</title><style>
+<title>GitHub 热榜解说 · 12月27日</title><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
 .wrap{max-width:720px;margin:0 auto}
@@ -26,76 +26,67 @@ code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
 footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
 </style></head>
 <body><div class="wrap">
-<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月26日</h1><div class="sub">2026-12-26 08:21（Asia/Shanghai）采集 · 数据源 github.com/trending 未登录页面解析 · 今日主线：把智能体装进口袋与把新闻装进雷达同台，代码审查与沙箱两条「给智能体上规矩」的线一起进日榜</div></header>
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月27日</h1><div class="sub">2026-12-27 08:21（Asia/Shanghai）采集 · 数据源 github.com/trending 未登录页面解析 · 今日主线：技能包继续霸榜——设计、逆向 API、游戏美术三条技能线同进日榜前五，生成式 UI 与智能体评测平台紧随其后</div></header>
 <div><section><h2>重点项目</h2>
-<div class="card"><h3><a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a></h3>
-<div><span class="badge">智能体装进口袋</span><span class="badge">手机本机运行＋遥控电脑</span><span class="badge">社区客户端</span></div>
-<div class="stats">日榜第 2 位（昨日未上日榜）· 今日新增 <b>2,375</b> 星，为日榜最高 · 总星 <b>77,616</b> · 月榜第 13 位新上榜、月增 <b>47,045</b></div>
-<p>今天增速第一的项目。DSH Go 是 DeepSeek Harness 的社区客户端（非官方），把 DSH 与 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode 等编码智能体装进同一个 App，覆盖 Android、iOS、鸿蒙与 Windows/macOS/Linux：手机上可本机跑 DSH，也可经 SSH 或局域网网关遥控电脑上的智能体，模型 Key 在「Model Channels」里填一次跨智能体共享。还有 Agent Hive 蜂巢地图让多台设备上的智能体同房间分工、插件市场与飞书/企业微信/钉钉连接器、原生 MCP 管理。核心 AGPL-3.0，今年 10 月下旬建仓，两个月攒到 7.7 万星，作者同日还有姐妹项目 dsh-TUI 进日榜第 9 位。</p>
-<div class="verdict">💡 适合手里养着多个编码智能体、想在手机上派活和审批的人：它和 t3code、Orca 是同一条「控制面」赛道，差异在多智能体同屏＋手机本机运行时；注意 iOS/鸿蒙为未签名包需自签，手机控制类功能默认拦截密码与支付步骤。</div>
-</div>
-<div class="card"><h3><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a></h3>
-<div><span class="badge">AI 新闻雷达</span><span class="badge">自定义编辑规则</span><span class="badge">中英双语简报</span></div>
-<div class="stats">日榜第 1 位（昨日第 17 位）· 今日新增 <b>950</b> 星 · 总星 <b>18,035</b></div>
-<p>从昨日第 17 位冲到日榜第一。Horizon 是自托管的 AI 新闻雷达：把 RSS、Hacker News、Reddit、Telegram、X、GitHub、财经新闻等信源收进一条流水线，按你定义的 Processing Profile（编辑规则）打分、过滤、去重、配额平衡，再生成中英双语每日简报，推到 GitHub Pages、邮箱、微信或飞书/钉钉/Slack webhook。亮点是「不同内容不同待遇」：科技新闻讲为什么重要、工程深挖讲能用什么、财经讲市场影响，每类有自己的 0–10 分评分标准与输出结构，改规则只改 Markdown 不动 Python；还带历史简报检索与社区讨论补充。MIT 开源，今年 2 月建仓。</p>
-<div class="verdict">💡 适合想自建每日简报流水线的人：它的 profile 机制把「编辑判断」显式成可改的规则文件，比一锅烩的摘要工具更可调；代价是要自己配信源、模型 Key 与定时运行。</div>
-</div>
 <div class="card"><h3><a href="https://github.com/kalil0321/reverse-api-engineer">kalil0321/reverse-api-engineer</a></h3>
-<div><span class="badge">网站逆向成 API</span><span class="badge">HAR 抓包＋模型写客户端</span><span class="badge">技能形态</span></div>
-<div class="stats">日榜第 7 位 · 今日新增 <b>1,504</b> 星 · 总星 <b>11,517</b> · 周榜第 3 位、周增 <b>4,978</b></div>
-<p>把「开 DevTools 抄 cURL 拼客户端」自动化：给它一个网站和一个目标（如抓某公司全部职位），浏览器（你手动驱动或智能体经 Playwright/Chrome DevTools MCP 自主驱动）访问站点并把网络流量录成 HAR，你配置的模型读流量后写出带类型的 API 客户端，支持 Python、TypeScript、Go 等十种语言。装成技能后可在 Claude Code、Codex、Cursor、OpenCode 里直接使唤。MIT 开源，去年 12 月下旬建仓、已发 33 个 release；录制文件含所访站点的 cookie 与令牌，README 明示需自行保管。</p>
+<div><span class="badge">网站逆向成 API</span><span class="badge">HAR 抓包＋模型写客户端</span><span class="badge">日增第一</span></div>
+<div class="stats">日榜第 5 位 · 今日新增 <b>1,380</b> 星，为日榜最高 · 总星 <b>12,875</b> · 周榜第 3 位、周增 <b>6,164</b></div>
+<p>把「开 DevTools 抄 cURL 拼客户端」自动化：给它一个网站和一个目标（如抓某公司全部职位），浏览器由你手动或智能体经 Playwright、Chrome DevTools MCP 自主驱动访问站点，网络流量录成 HAR，你配置的模型读流量后写出带类型的 API 客户端，支持 Python、TypeScript、Go 等十种语言；装成技能后可在 Claude Code、Codex、Cursor、OpenCode 里直接使唤。MIT 开源，去年 12 月下旬建仓、已发 33 个 release。README 明示录制文件含所访站点的 cookie 与令牌，需自行保管。</p>
 <div class="verdict">💡 适合需要快速接无官方 API 网站数据的人与智能体工作流：价值在把抓包到客户端这段脏活产品化；用之前先想清目标站点的条款与凭据保管，抓包即凭据。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a></h3>
-<div><span class="badge">阿里内部工具开源</span><span class="badge">确定性流水线＋LLM 智能体</span><span class="badge">行级审查评论</span></div>
-<div class="stats">日榜第 4 位（昨日第 10 位）· 今日新增 <b>469</b> 星 · 总星 <b>61,268</b></div>
-<p>阿里集团内部官方 AI 代码审查助手开源版，项目方称过去两年服务数万开发者、识别数百万代码缺陷。它的核心主张是混合架构：文件选择、打包分组、规则匹配、评论定位与反思这些「不能出错」的环节用确定性工程逻辑兜底，模型只负责动态判断与上下文检索，专治通用智能体审查的漏审、行号漂移与质量波动；内置多语言规则集（空指针、线程安全、XSS、SQL 注入等），兼容 OpenAI 与 Anthropic 接口。两种用法：原生模式自带模型配置跑完整流水线，委托模式借宿主智能体（如 Claude Code）的订阅与认证、只借它的流水线与护栏。Apache-2.0，今年 5 月建仓。</p>
-<div class="verdict">💡 适合想把 AI 审查接进 CI 或日常 PR 流程的团队：没有单独 API Key 可先走委托模式；其 AACR-Bench 基准与内部规模数字为项目方自报，效果请在自己仓库上实测。</div>
+<div class="card"><h3><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a></h3>
+<div><span class="badge">设计智能技能</span><span class="badge">194 条行业推理规则</span><span class="badge">总星破 17 万</span></div>
+<div class="stats">日榜第 3 位 · 今日新增 <b>1,299</b> 星 · 总星 <b>172,980</b></div>
+<p>给编码智能体装的设计大脑：v2.0 的旗舰功能是设计系统生成器，分析你的项目需求后，用 194 类产品匹配、80 种可检索 UI 风格、194 套配色、34 种落地页模式与 74 组字体搭配做多域并行检索，再经推理引擎（BM25 排序＋JSON 决策规则）输出完整的页面模式、风格、配色、字体、动效与反模式清单，并附交付前检查表。支持 Claude Code、Codex、Cursor 等多个智能体与多技术栈，MIT 开源，去年 11 月底建仓，一年多攒到 17.3 万星，是技能形态里体量最大的项目之一。</p>
+<div class="verdict">💡 适合用智能体做前端、又不想每次从零定风格的人：它把「设计判断」沉淀成可检索的规则库；注意免费版与付费 Premium 版有功能差，先看清对比表再决定。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/pydantic/monty">pydantic/monty</a></h3>
-<div><span class="badge">Rust 写的 Python 沙箱</span><span class="badge">为 AI 生成代码而生</span><span class="badge">毫秒级启动</span></div>
-<div class="stats">日榜第 10 位（昨日第 16 位）· 今日新增 <b>294</b> 星 · 总星 <b>10,208</b></div>
-<p>Pydantic 团队出的安全 Python 沙箱，专为运行 LLM 生成的代码：不用容器，池中取一个新沙箱项目方称不到 1 毫秒（对比沙箱服务约 1500 毫秒）。沙箱内不存在文件系统、环境变量与网络，代码只能通过你传入的函数与挂载触达宿主——示例里模型写的代码调用宿主函数取营养数据，沙箱只看到返回值。开源版 MIT、Python 3.15 子集，另有托管在 Pydantic Logfire 的 Agent Sandboxes；提供 Python、JavaScript/TypeScript、Rust 三种包，社区还有 Go 与 Dart 绑定，它同时驱动 Pydantic AI 的 Code Mode。</p>
-<div class="verdict">💡 适合在智能体里跑模型现写代码、又不想为每次执行起容器的场景：启动快、攻击面小；代价是只支持 Python 子集，复杂代码先查其 limitations 文档。</div>
+<div class="card"><h3><a href="https://github.com/thesysdev/openui">thesysdev/openui</a></h3>
+<div><span class="badge">生成式 UI 开放标准</span><span class="badge">流式渲染语言</span><span class="badge">比 JSON 省 token</span></div>
+<div class="stats">日榜第 7 位（昨日第 12 位）· 今日新增 <b>938</b> 星 · 总星 <b>26,782</b> · 月榜第 14 位、月增 <b>10,996</b></div>
+<p>Thesys 出的生成式 UI 全栈框架，核心是 OpenUI Lang——一门为模型生成界面设计的紧凑流式语言：你先定义允许的组件库，框架据此生成给模型的提示词，模型流式输出 OpenUI Lang，前端边收边渲染成图表、表单、表格等结构化界面。项目方基准称其 token 用量比等价 JSON 最多少 67%（七个场景合计约省一半）。同一套输出可渲染到 React、Vue、Svelte、Angular、SwiftUI 与 Jetpack Compose，还能编译成 Slack、Teams、Discord 等聊天平台的原生交互卡片。MIT 开源，2024 年 12 月建仓。</p>
+<div class="verdict">💡 适合在做智能体产品界面、想让模型直接生成可交互 UI 而非纯文本的团队：组件白名单把渲染控制权留在你手里；token 数字为项目方自测，接入前在自己场景复测。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/future-agi/future-agi">future-agi/future-agi</a></h3>
+<div><span class="badge">智能体自改进基础设施</span><span class="badge">追踪＋评测＋仿真闭环</span><span class="badge">可自托管</span></div>
+<div class="stats">日榜第 10 位新上榜 · 今日新增 <b>906</b> 星 · 总星 <b>6,474</b></div>
+<p>开源端到端平台，把智能体的追踪、评测与仿真接成改进闭环：先逐步追踪每次运行（基于 OpenTelemetry，项目方称 50 多个框架有现成埋点），再用智能体裁判、LLM 裁判或代码三种方式评测对错，接着用仿真用户在测试环境里复现失败，最后找改动并在上线前证明有效，线上流量再由网关与护栏兜底，新运行又被追踪、闭环重启。内置 130 多个评测（幻觉、工具使用、PII 等），Apache-2.0，可用 Docker 自托管，今年 4 月建仓。</p>
+<div class="verdict">💡 适合已经把智能体跑上生产、开始被「改了提示词不知道变好还是变坏」折磨的团队：卖点是追踪到评测到仿真共用同一份数据；自托管需 2 vCPU、4GB 起步，先评估运维成本。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a></h3>
+<div><span class="badge">一句话生成 2D 游戏美术</span><span class="badge">技能包</span><span class="badge">从素材到可玩游戏</span></div>
+<div class="stats">日榜第 2 位（昨日第 14 位）· 今日新增 <b>512</b> 星 · 总星 <b>8,029</b></div>
+<p>给 Claude Code、Codex、Grok、Antigravity 的智能体技能包：你批准一张生成的角色定妆图，智能体为每个动作生成一段图生视频，确定性 Python 工具再做抠图、配准、循环挑选、节奏重定时与打包，导出到 Godot、Aseprite 或网页游戏。v1.0 更进一步，能直接做出三类浏览器可玩的完整游戏——HD-2D Boss 战、有真实纵深的横版关卡、可漫步的俯视地图，均为单个 HTML 文件；风格不预设，先出三四种画风让你选，之后所有画面跟随。MIT 开源，今年 4 月建仓。</p>
+<div class="verdict">💡 适合独立开发者与想快速验证游戏想法的人：它把「AI 出图」推进到「AI 出可玩成品」；生成质量依赖你接入的图像与视频路线，费用需自理。</div>
 </div>
 </section>
 <section><h2>日榜其余项目一句话</h2>
 <ul class="tight">
-<li><a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a>（第 3 位，+870，总星 10,183）：Gemini 团队开源的演示技能包昨日已深讲，今天仍在前三，势头未减。</li>
-<li><a href="https://github.com/mlflow/mlflow">mlflow/mlflow</a>（第 5 位新上榜，+69，总星 30,305）：老牌开源 AI 工程平台，管智能体与 LLM 的调试、评测与监控，靠存量口碑回榜。</li>
-<li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a>（第 6 位，+1,962，总星 171,750）：昨日日榜第一的设计智能技能，今天增速仍是日榜第二，总星已破 17 万。</li>
-<li><a href="https://github.com/Gamer92000/echo-dot-assist">Gamer92000/echo-dot-assist</a>（第 8 位新上榜，+281，总星 3,761）：把旧 Echo Dot 改造成本地 Home Assistant 语音卫星，保留亚马逊的麦克风处理与唤醒词。</li>
-<li><a href="https://github.com/ccch1mneyyy/dsh-TUI">ccch1mneyyy/dsh-TUI</a>（第 9 位新上榜，+83，总星 9,660）：dsh-Go 同作者的 DeepSeek Harness 终端界面插件，卖点是高性能与像素鲸鱼。</li>
-<li><a href="https://github.com/armanlife/arman-vpn-client">armanlife/arman-vpn-client</a>（第 11 位新上榜，+340，总星 2,477）：非官方 Firefox VPN 客户端，覆盖安卓与桌面三平台，用 Mozilla 账号登录。</li>
-<li><a href="https://github.com/thesysdev/openui">thesysdev/openui</a>（第 12 位新上榜，+354，总星 25,996）：生成式 UI 的开放标准，月榜第 15 位、月增 10,163，属持续爬坡型。</li>
-<li><a href="https://github.com/BerriAI/litellm">BerriAI/litellm</a>（第 13 位，+271，总星 66,048）：AI 网关老将，Rust 核心＋Python SDK，一个 OpenAI 格式接口调 100 多家 LLM API。</li>
-<li><a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a>（第 14 位新上榜，+142，总星 7,402）：智能体技能包，一句话生成 2D 游戏美术——角色、动作、地图乃至浏览器可玩的完整游戏。</li>
-<li><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a>（第 15 位，+1,281，总星 112,244）：昨日已深讲的智能体控制面，今天增速反超多数新面孔，月增 34,030。</li>
+<li><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a>（第 1 位，+1,276，总星 19,587）：昨日已深讲的 AI 新闻雷达守住日榜第一，并新进周榜第 9 位。</li>
+<li><a href="https://github.com/google/or-tools">google/or-tools</a>（第 4 位新上榜，+207，总星 15,306）：Google 的运筹优化工具集，排程、路径、装箱类组合优化的老牌选手回榜。</li>
+<li><a href="https://github.com/anthropics/claude-code-action">anthropics/claude-code-action</a>（第 6 位新上榜，+253，总星 11,014）：Anthropic 官方的 Claude Code GitHub Action，把编码智能体接进 CI 流水线。</li>
+<li><a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a>（第 8 位，+433，总星 61,882）：昨日已深讲的阿里代码审查工具，仍居 Go 语言榜第一。</li>
+<li><a href="https://github.com/google-gemini/demolab">google-gemini/demolab</a>（第 9 位，+740，总星 10,775）：Gemini 团队的演示技能包，从昨日第 3 位回落但增速仍高。</li>
+<li><a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a>（第 11 位新上榜，+71，总星 7,268）：12 个 Claude Code 与 Codex 技能，在终端里写 LinkedIn 帖子、评论与发布节奏。</li>
+<li><a href="https://github.com/meta/astryx">meta/astryx</a>（第 12 位新上榜，+183，总星 37,830）：Meta 开源的可定制设计系统，主打对智能体友好。</li>
+<li><a href="https://github.com/RxinnotRstar/Rxinns-video-museum">RxinnotRstar/Rxinns-video-museum</a>（第 13 位新上榜，+930，总星 6,316）：「收录某些奇怪的视频」的中文项目，增速冲进日榜前列，猎奇向。</li>
+<li><a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a>（第 14 位新上榜，+71，总星 86,306）：把 PDF 与 Office 文档转成 LLM 可读的 Markdown/JSON，老牌文档解析工具回榜。</li>
+<li><a href="https://github.com/agegr/pi-web">agegr/pi-web</a>（第 15 位新上榜，+157，总星 9,297）：给 pi 编码智能体套的 Web 界面，控制面赛道再添一员。</li>
 </ul>
 </section>
 <section><h2>周榜 / 月榜动向</h2>
 <ul class="tight">
-<li>周榜：Leonxlnx/cinetic 守住第 1 位（周增 9,306，智能体导演的电影级发布片）；NVIDIA/garak 从第 15 位跳到第 6 位（周增 2,675，LLM 漏洞扫描器）；immich 从第 14 位升到第 9 位；新上榜 1jehuang/jcode（第 12 位，Rust 写的高性能编码智能体 harness）与 Jakubantalik/transitions.dev（第 14 位，66 个动效过渡的 UI 动效智能体）；Ray-lea/Argus 周增 11,506 为周榜最高（Rust 写的 Windows 任务管理器）。</li>
-<li>月榜：BaaRai/ARTEX 守第 1 位（月增 32,473，AI 自主渗透测试）；新上榜 jesdga95/basalt 直接冲到第 2 位（月增 7,891，为 NVIDIA Blackwell 优化的本地推理引擎）、dsh-Go 第 13 位、unslothai/unsloth 第 18 位（本地跑与训练 LLM）、jundot/omlx 第 20 位（Apple Silicon 上的 LLM 推理服务）；stablyai/orca 月增 76,589 仍是月榜增速王。</li>
+<li>周榜：google/GNM 新上榜直接登顶第 1 位（周增 7,764，参数化人体模型与感知栈的开放生态，从 GNM Head 起步）；Leonxlnx/cinetic 第 2 位（周增 8,807，智能体导演的电影级发布片）；新上榜还有 sickn33/agentic-awesome-skills（第 8 位，周增 3,392，3,978 个可复用智能体技能）、Thysrael/Horizon（第 9 位）、hacksider/Deep-Live-Cam（第 13 位，单图实时换脸）、mlflow/mlflow（第 14 位）；shanraisshan/claude-code-best-practice 从第 5 位跌到第 11 位；Ray-lea/Argus 周增 11,333 仍是周榜增速王（Rust 写的 Windows 任务管理器）。</li>
+<li>月榜：BaaRai/ARTEX 守第 1 位（月增 32,184，AI 自主渗透测试）；新上榜 zhouxiaoka/autoclip（第 18 位，月增 8,704，本地优先的开源 AI 视频剪辑，长视频自动剪短视频）与 shanraisshan/claude-code-best-practice（第 20 位，月增 6,823）；stablyai/orca 月增 76,151 仍是月榜增速王，ccch1mneyyy/dsh-Go 月增 48,794 紧随其后。</li>
 </ul>
 </section>
-<section><h2>开发者榜</h2>
+<section><h2>开发者榜与分语言榜</h2>
 <ul class="tight">
-<li>第 1 位 DenisSergeevitch，代表作 ex-ussr-kinship-research（前苏联亲属关系研究），是榜上少见的非 AI 项目。</li>
-<li>第 2、3 位 sokrypton（colabfold-agents）与 morluto（rea）；今日重点项目的作者 ccch1mneyyy 与 kalil0321 分列第 9、10 位，与日榜热度互为印证。</li>
-</ul>
-</section>
-<section><h2>分语言榜亮点</h2>
-<ul class="tight">
-<li>Python 榜 Horizon 居首、reverse-api-engineer 与 ui-ux-pro-max-skill 增速居前；Go 榜 open-code-review 居首（+469）；Rust 榜 monty 居首，但 cc-switch 今日 +298 略高于它；TypeScript 榜 t3code 增速（+1,281）远超榜首 dsh-TUI（+83），名次与增速并不一致。</li>
+<li>开发者榜：MervinPraison 居首（代表作 PraisonAI）；DenisSergeevitch 第 2 位（代表作 ex-ussr-kinship-research）；kalil0321 第 3 位，与其 reverse-api-engineer 日增第一互为印证。</li>
+<li>分语言榜：Python 榜前三即日榜的 Horizon、agent-sprite-forge、ui-ux-pro-max-skill，技能包包揽；TypeScript 榜由 claude-code-action、openui、astryx 领跑；Rust 榜第一是 pydantic/monty（+277，昨日深讲的 Python 沙箱）；Go 榜第一是 alibaba/open-code-review（+433）。</li>
 </ul>
 </section>
 <section><h2>数据口径</h2>
-<ul class="tight">
-<li>数据源：github.com/trending 未登录页面解析，2026-12-26 08:21（Asia/Shanghai）采集；日榜 15 条、周榜 14 条、月榜 20 条、开发者榜 25 位、分语言榜 Python 18 / TypeScript 18 / Rust 11 / Go 17 条，无采集错误。</li>
-<li>「今日新增」为 trending 页面的周期新增星数，名次变化与昨日（12-25）采集对比；项目功能与背景以各仓库 README 为准，项目方自报数字已注明，未核实的不写。</li>
-<li>完整版永久链接：https://guduzhixing.github.io/github-trending-digest/</li>
-</ul>
+<p>数据来自 github.com/trending 未登录页面解析，2026-12-27 08:21（Asia/Shanghai）采集：日榜 15 条、周榜 15 条、月榜 20 条、开发者榜 25 条、分语言榜 Python 19 / TypeScript 18 / Rust 8 / Go 15 条，采集无错误。周期新增星数为页面标注的对应周期增量，总星数为采集时点值；项目背景经各仓库 README 核实，项目方自报数字已注明。</p>
 </section>
 <footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
 </div></div></body></html>
