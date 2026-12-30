@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GitHub 热榜解说 · 12月29日</title><style>
+<title>GitHub 热榜解说 · 12月30日</title><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
 .wrap{max-width:720px;margin:0 auto}
@@ -26,63 +26,63 @@ code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
 footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
 </style></head>
 <body><div class="wrap">
-<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月29日</h1><div class="sub">2026-12-29 08:21（Asia/Shanghai）采集 · 数据源 github.com/trending 未登录页面解析 · 今日主线：智能体开始接管真实世界界面——微信、真手机、红队攻击链，游戏美术则冲上日榜第一</div></header>
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月30日</h1><div class="sub">2026-12-30 08:21（Asia/Shanghai）采集 · 数据源 github.com/trending 未登录页面解析 · 今日主线：技能包统治榜单——工程技能、设计词汇、游戏美术三线齐热，红队智能体日增登顶</div></header>
 <div><section><h2>重点项目</h2>
-<div class="card"><h3><a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a></h3>
-<div><span class="badge">2D 游戏美术技能包</span><span class="badge">日榜登顶</span><span class="badge">一句话出角色与整局游戏</span></div>
-<div class="stats">日榜第 1 位（昨日第 2 位）· 今日新增 <b>1,492</b> 星 · 总星 <b>10,707</b> · 周榜第 11 位新上榜、周增 <b>3,153</b></div>
-<p>给 Claude Code、Codex、Grok、Antigravity 的智能体技能集：说一句话，生成 2D 角色、动作帧、地图，甚至浏览器里可直接玩的整局游戏。它不自带模型，借你已订阅的 AI 绘画——Codex/Grok/Antigravity 可独立导演加作画，Claude Code 只导演、需搭配绘画者。流程是先批准一张主图，再由工具量测修补像素网格、背景、配色、时序与脚步滑动，只重画坏掉的那帧，导出 PNG 序列、Aseprite、Godot 4、Tiled/LDtk 地图或单文件 HTML。MIT 开源，今年 4 月建仓。</p>
-<div class="verdict">💡 适合独立游戏与原型开发者：价值不在「AI 画图」，而在把批准、量测、修补、导出做成流水线；手和脸仍要人眼把关，生成素材的权利归模型服务条款。</div>
+<div class="card"><h3><a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a></h3>
+<div><span class="badge">Render Anything Engine</span><span class="badge">日榜新上榜</span><span class="badge">React 写视频/3D/游戏、本机 GPU 渲染</span></div>
+<div class="stats">日榜第 5 位新上榜 · 今日新增 <b>295</b> 星 · 总星 <b>7,761</b> · TypeScript 榜第 1 位</div>
+<p>告诉 AI 你想做什么，它用 React 与 TypeScript 写出来，在你自己的 GPU 上渲染：视频、动态图形、3D 场景和游戏同一套代码。底层是 Rust + Bevy 引擎，macOS、Linux、Windows 三平台；同一文件可渲染成 MP4、可实时当游戏玩、也可渲单帧给智能体自己看图修正。配套应用以对话为中心：智能体产出落进项目信息流，你可拖时间线手改、走进 3D 场景标注，批注回传智能体。<code>raea check</code> 还能在交付前查文字裁切、对比度、安全区、冻结帧与响度。今年 10 月建仓，已发 47 个版本；README 明说仍不稳定、尤其 Linux 与 Windows。许可证为 FSL-1.1-ALv2（禁做竞品，两年后转 Apache-2.0），不是严格意义的开源。</p>
+<div class="verdict">💡 适合用智能体做视频与互动内容的人：它把 Remotion 式的「代码即视频」扩到 3D 与游戏，并为智能体自查留了单帧与质检口；代价是实验期粗糙与 FSL 许可限制，商用前先读许可。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/mattpocock/skills">mattpocock/skills</a></h3>
+<div><span class="badge">真工程师的技能包</span><span class="badge">总星 36 万</span><span class="badge">反对流程接管、主张小而可组合</span></div>
+<div class="stats">日榜第 8 位新上榜 · 今日新增 <b>1,134</b> 星 · 总星 <b>360,776</b></div>
+<p>TypeScript 圈知名作者 Matt Pocock 把自己 <code>.agents</code> 目录里的日常技能开源：不搞 GSD、BMAD、Spec-Kit 那套「接管整个流程」的方法论，而是小、可改、可组合的技能，适配任意模型。直击四个失败模式：智能体没做对想要的——用 <code>/grill-me</code>、<code>/grill-with-docs</code> 先盘问对齐；太啰嗦——建共享领域语言与术语表；代码跑不通——<code>/tdd</code> 红绿重构与 <code>/diagnosing-bugs</code> 分阶段排障；堆成泥球——<code>/improve-codebase-architecture</code> 定期深挖模块。支持 Claude Code、Codex、Copilot、Gemini CLI 等多家插件或 skills.sh 安装。MIT 开源，今年 2 月建仓。</p>
+<div class="verdict">💡 适合认真用编码智能体做真实项目的人：36 万星说明「基本功技能化」是刚需；它的价值在可裁剪——挑三五个进自己的流程，别整包照单全收。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a></h3>
+<div><span class="badge">给编码智能体的设计词汇</span><span class="badge">63 条反套路规则</span><span class="badge">13.3 万星</span></div>
+<div class="stats">日榜第 9 位新上榜 · 今日新增 <b>561</b> 星 · 总星 <b>133,000</b> · Rust 榜第 2 位</div>
+<p>专治 AI 生成界面的千篇一律：Inter 字体、紫蓝渐变、卡中卡、灰字压彩底。它给智能体一套设计词汇与 24 条命令——<code>bolder</code>、<code>quieter</code>、<code>polish</code>、<code>critique</code>、<code>audit</code> 等，每条加载针对该动作的打法并指向具体目标；<code>init</code> 先写 <code>PRODUCT.md</code>、<code>document</code> 沉淀 <code>DESIGN.md</code>，后续命令都读这两份上下文。核心武器是 63 条确定性规则的套路检测器：不用大模型、不要 API 密钥，可跑在智能体钩子、CI 命令行或 Chrome 扩展里，输出 SARIF/GitHub 标注。还支持浏览器内 live 模式点选元素热换变体。Apache-2.0，2025 年 11 月建仓，已发 221 个版本。</p>
+<div class="verdict">💡 适合用智能体做前端、又受够默认审美的人：检测器是确定性规则、可进 CI 门禁，这是它区别于「提示词求好看」的关键；live 模式只限本地检出，别往生产站注入。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/HeyPuter/everything">HeyPuter/everything</a></h3>
+<div><span class="badge">重写全世界软件</span><span class="badge">单仓几十款开源替代品</span><span class="badge">Office 到 CAD 全覆盖</span></div>
+<div class="stats">日榜第 10 位新上榜 · 今日新增 <b>692</b> 星 · 总星 <b>17,462</b></div>
+<p>口号毫不谦虚：从零重建并开源全世界的软件。一个单体仓库装下几十款应用，逐个对标专有产品——Spreadsheet 对 Excel、Documents 对 Word、Photo Studio 对 Photoshop、CAD 对 AutoCAD、Teamchat 对 Slack、CRM 对 Salesforce，还有会议、邮件、日历、会计、开票、项目管理乃至棋类游戏，每款都有在线试用与独立源码目录，Node.js 22.12 以上即可本地跑。MIT 开源，今年 10 月建仓，两个多月 922 次提交。完成度显然参差：README 只给对标表与试用链接，不承诺与原版功能等价。</p>
+<div class="verdict">💡 适合想找开源替代、或研究「AI 时代重写 SaaS」可行性的人：当目录与灵感库极好，当生产替代要逐款验数据迁移与边缘功能；星数涨的是野心，留存看完成度。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a></h3>
-<div><span class="badge">自主红队智能体</span><span class="badge">月榜新上榜即第一</span><span class="badge">真实攻击链而非扫描报告</span></div>
-<div class="stats">日榜第 4 位新上榜 · 今日新增 <b>1,546</b> 星 · 总星 <b>28,210</b> · 月榜第 1 位新上榜、月增 <b>20,027</b></div>
-<p>专业自主红队智能体：按真实对手的方式执行侦察、利用、提权、横向移动与 C2 攻击链，而不是跑一遍 nmap 打印报告。每次行动先由操作者批准目标与交战规则（RoE），可选计划模式生成作战计划；交互式工具（msfconsole、sliver-client 等）跑在持久 tmux 会话里自动识别提示符；全部命令隔离在 Kali 沙箱的专用网络，与管理面分离。可用终端 CLI、Claude Code/Codex 的 MCP、或 pip SDK 三种方式接入。项目方自报 XBOW 验证基准 102/104 通过。Apache-2.0，2025 年 6 月建仓。</p>
-<div class="verdict">💡 适合有授权的红队与安全研究：沙箱隔离与 RoE 前置是它区别于演示型「AI 黑客」的关键；基准分是项目方自测，且任何使用都必须在明确授权范围内。</div>
-</div>
-<div class="card"><h3><a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a></h3>
-<div><span class="badge">开源微信客户端</span><span class="badge">Rust 直连协议</span><span class="badge">桌面/CLI/API/智能体四入口</span></div>
-<div class="stats">日榜第 3 位新上榜 · 今日新增 <b>841</b> 星 · 总星 <b>3,495</b> · Rust 榜第 1 位，作者 thisnick 位列开发者榜第 4 位</div>
-<p>不用官方微信、不用 RPA 点界面的开源微信客户端：基于官方 Linux 版实现，用 Rust 直接与微信服务器通信。桌面应用、<code>wx</code> 命令行、HTTP/WebSocket API 与 OpenClaw 插件共享同一后端，覆盖私聊群聊、原图视频、语音、视频号、朋友圈、收藏、转账状态等日常功能，还能原地读写官方 Linux 版的本地档案。底层 <code>wechat-protocol</code> 是纯 Rust、可编译到 WebAssembly 的库，可嵌入 Node.js 或自有应用。MIT 开源，今年 2 月建仓，已发 217 个版本。</p>
-<div class="verdict">💡 适合想让智能体或脚本正经接入微信的人：协议直连比钩子/RPA 稳定得多；但 README 明说非腾讯出品、用非官方客户端可能被限制账号，主号慎用。</div>
-</div>
-<div class="card"><h3><a href="https://github.com/lusor-ai/lusor">lusor-ai/lusor</a></h3>
-<div><span class="badge">智能体上真手机</span><span class="badge">云端真机规模化</span><span class="badge">名次与增速双跳</span></div>
-<div class="stats">日榜第 6 位（昨日第 12 位）· 今日新增 <b>920</b> 星（昨日仅 58）· 总星 <b>2,587</b> · TypeScript 榜第 1 位</div>
-<p>让智能体操作真实 iPhone 与安卓应用：本地可用 <code>npx lusor-ai</code> 经 Wi-Fi/USB 连自己的安卓机（iPhone 需 Mac 与 WebDriverAgent），云端则租托管真机（项目方标价安卓机 40 美元/月/台）。已知流程跑确定性的 <code>phone.*</code> 脚本，界面变了自动回退到 AI 智能体；还提供按应用划分的导航技能与可运行的任务包（比价、找房、结账前暂停等），并可经 MCP 接入 Claude Code、Codex、Cursor 等。项目方称其生产版在 AndroidWorld 基准 116/116，开源 CLI 未参与该基准。MIT 开源，今年 10 月建仓。</p>
-<div class="verdict">💡 适合做移动端自动化与真实应用数据采集的人：模拟器测的是你编译的应用，真机跑的是人们真正在用的应用；云真机与账号风控的成本要先算清。</div>
-</div>
-<div class="card"><h3><a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a></h3>
-<div><span class="badge">给智能体装眼睛</span><span class="badge">日增全场最高</span><span class="badge">12.8 万星再加速</span></div>
-<div class="stats">日榜第 9 位（昨日第 3 位）· 今日新增 <b>2,232</b> 星，为日榜最高 · 总星 <b>128,605</b></div>
-<p>昨日已深讲，今天只报异动：名次虽退到第 9，日增却从 1,913 涨到 2,232、仍是全场最高，总星两天净增近 4,000。它用一个 CLI 给智能体打通小红书、B站、YouTube、Reddit、V2EX、雪球、GitHub、LinkedIn 等 14 个渠道的搜索与阅读，号称零 API 费用；默认渠道装好即用，需登录与实验渠道分档标注，只读不发帖、登录态只留本机。</p>
-<div class="verdict">💡 连续两天日增破两千，说明「智能体看不见中文社区与登录后内容」是真痛点；登录态复用与平台条款仍需自担，实验渠道别押生产流程。</div>
+<div><span class="badge">自主红队智能体</span><span class="badge">日增全场最高</span><span class="badge">月榜连冠</span></div>
+<div class="stats">日榜第 2 位（昨日第 4 位）· 今日新增 <b>2,508</b> 星，为日榜最高 · 总星 <b>30,372</b> · 月榜第 1 位、月增 <b>22,629</b> · 周榜第 15 位新上榜</div>
+<p>昨日已深讲，今天只报异动：日增从 1,546 涨到 2,508、登顶全场，名次升至第 2，总星一天净增两千余并突破 3 万；月榜继续第 1 位，月增从 20,027 涨到 22,629，周榜也新上榜第 15 位。它按真实对手方式跑侦察、利用、提权、横向移动与 C2 攻击链，行动前由操作者批准目标与交战规则，命令隔离在 Kali 沙箱专用网络。Apache-2.0，2025 年 6 月建仓，项目方自报 XBOW 基准 102/104。</p>
+<div class="verdict">💡 连续两天加速，说明「能真打的红队智能体」需求在升温；沙箱隔离与规则前置是底线，任何使用必须在明确授权范围内，基准分仍是项目方自测。</div>
 </div>
 </section>
 <section><h2>日榜其余项目一句话</h2>
 <ul class="tight">
-<li><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a>（第 2 位，+1,853，总星 22,634）：昨日深讲的 AI 新闻雷达退一位，但日增创新高，并登顶周榜。</li>
-<li><a href="https://github.com/NVIDIA/warp">NVIDIA/warp</a>（第 5 位，+680，总星 8,681）：英伟达 Python GPU 加速仿真框架，面向机器人与机器学习，日增近三倍于昨日。</li>
-<li><a href="https://github.com/google/or-tools">google/or-tools</a>（第 7 位，+605，总星 16,523）：Google 运筹优化工具集，排程、路径、装箱类组合优化老牌选手，热度延续。</li>
-<li><a href="https://github.com/yushui2022/Moltskin-Browser">yushui2022/Moltskin-Browser</a>（第 8 位，+532，总星 1,678）：魔改 Chromium 的开源指纹浏览器，为智能体提供隔离档案与代理，合规边界需自查。</li>
-<li><a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a>（第 10 位，+1,071，总星 88,304）：昨日深讲的文档转 LLM 可读格式工具，日增破千、总星逼近 8.9 万。</li>
-<li><a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a>（第 11 位，+910，总星 8,917）：昨日深讲的 LinkedIn 内容技能包，日增继续放大。</li>
+<li><a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a>（第 1 位，+2,086，总星 12,989）：昨日登顶的 2D 游戏美术技能包守住榜首，日增再放大，并杀入周榜第 4 位、月榜第 23 位。</li>
+<li><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a>（第 3 位，+1,197，总星 23,757）：AI 新闻雷达退一位，但周榜连冠、月榜新上榜第 14 位。</li>
+<li><a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a>（第 4 位，+1,877，总星 5,115）：开源微信客户端日增翻倍有余，Rust 榜继续居首，作者 thisnick 位列开发者榜第 6 位。</li>
+<li><a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a>（第 6 位新上榜，+280，总星 96,661）：老牌 RAG 引擎自称长成「智能体原生数据库/上下文基础设施」，Go 榜居首。</li>
+<li><a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a>（第 7 位，+1,676，总星 130,232）：给智能体装眼睛的 CLI 热度延续，周榜新上榜第 11 位、周增 6,938。</li>
+<li><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a>（第 11 位新上榜，+390，总星 277,501）：Nous Research 的「与你一起成长的智能体」以 27.7 万总星压轴进榜。</li>
 </ul>
 </section>
 <section><h2>周榜 / 月榜动向</h2>
 <ul class="tight">
-<li>周榜：Thysrael/Horizon 从第 4 位升至第 1 位（周增 6,163）；0x0funky/agent-sprite-forge（第 11 位，周增 3,153）、nextlevelbuilder/ui-ux-pro-max-skill（第 13 位，周增 8,272，UI/UX 设计智能技能）、Gamer92000/echo-dot-assist（第 16 位，周增 1,556，把 Echo 改成本地 Home Assistant 语音卫星）三支新上榜；Ray-lea/Argus 周增 10,904 仍是周榜增速王。</li>
-<li>月榜：BitterSecurity/Decepticon 新上榜直冲第 1 位（月增 20,027）；openai/plugins（第 6 位，月增 5,116）与 VoltAgent/awesome-design-md（第 8 位，月增 18,612，品牌设计系统 DESIGN.md 集合）新上榜；stablyai/orca 月增 76,969 仍是月榜增速王，ccch1mneyyy/dsh-Go 月增 51,425 紧随其后。</li>
+<li>周榜：Thysrael/Horizon 连冠（周增 7,285）；NVIDIA/NOCA 新上榜直冲第 2 位（周增 7,007，英伟达开源桌面/浏览器/终端 computer-use 智能体）；0x0funky/agent-sprite-forge 从第 11 位升至第 4 位，nextlevelbuilder/ui-ux-pro-max-skill 从第 13 位升至第 8 位（周增 8,920，为周榜最高）；Panniantong/Agent-Reach、sergebulaev/linkedin-skills、BitterSecurity/Decepticon、anthropics/sandbox-runtime、google/or-tools、opendatalab/MinerU 六支新上榜。</li>
+<li>月榜：BitterSecurity/Decepticon 连冠（月增 22,629）；google-gemini/demolab 新上榜直冲第 2 位（月增 9,343，Gemini 模型演示的技能与脚本集）；Thysrael/Horizon（第 14 位）、EL4CTEO/blender-skills（第 18 位，Blender 工作流技能包）、0x0funky/agent-sprite-forge（第 23 位）新上榜；stablyai/orca 月增 78,849 仍是月榜增速王，ccch1mneyyy/dsh-Go 月增 52,290 紧随其后。</li>
 </ul>
 </section>
 <section><h2>开发者榜与分语言榜</h2>
 <ul class="tight">
-<li>开发者榜：igorlukanin 居首（页面未标注代表作）；InlitX 第 2 位（代表作 GymMane）；mertkayacs 第 3 位（代表作 tholos）；agent-wechat 作者 thisnick 第 4 位。</li>
-<li>分语言榜：Python 榜前列与日榜高度重合，Agent-Reach 日增 2,232 居首；TypeScript 榜 lusor-ai/lusor 居首，thesysdev/openui（+713，生成式 UI 开放标准）次之；Rust 榜 thisnick/agent-wechat 居首；Go 榜 BaaRai/ARTEX 日增 1,411 最抢眼（AI 自主渗透测试系统，总星 56,416），其余多为常青工具。</li>
+<li>开发者榜：sokrypton 居首（代表作 colabfold-agents）；runkids 第 2 位（代表作 skillshare，技能同步工具）；phantomptr 第 3 位（代表作 ps5upload）；agent-wechat 作者 thisnick 第 6 位。</li>
+<li>分语言榜：Python 榜前列与日榜高度重合，Decepticon 日增 2,508 居首；TypeScript 榜 shinyobjectz/raea 居首，lusor-ai/lusor（+662，智能体上真手机）次之，pingdotgg/t3code 日增 1,526 最抢眼；Rust 榜 thisnick/agent-wechat 居首、pbakaus/impeccable 次之；Go 榜 infiniflow/ragflow 居首，BaaRai/ARTEX 日增 1,666（AI 自主渗透测试系统，总星 58,215）增速最猛。</li>
 </ul>
 </section>
 <section><h2>数据口径</h2>
-<p>数据来自 github.com/trending 未登录页面解析，2026-12-29 08:21（Asia/Shanghai）采集：日榜 11 条、周榜 17 条、月榜 21 条、开发者榜 25 条、分语言榜 Python 15 / TypeScript 20 / Rust 9 / Go 16 条，采集无错误。周期新增星数为页面标注的对应周期增量，总星数为采集时点值；名次变化与昨日同口径数据对比；项目背景经各仓库 README 核实，项目方自报数字已注明。</p>
+<p>数据来自 github.com/trending 未登录页面解析，2026-12-30 08:21（Asia/Shanghai）采集：日榜 11 条、周榜 18 条、月榜 23 条、开发者榜 25 条、分语言榜 Python 15 / TypeScript 17 / Rust 10 / Go 17 条，采集无错误。周期新增星数为页面标注的对应周期增量，总星数为采集时点值；名次变化与昨日同口径数据对比；项目背景经各仓库 README 核实，项目方自报数字已注明。</p>
 </section>
 <footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
 </div></div></body></html>
