@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub 热榜解说 · 12月30日</title><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
+.wrap{max-width:720px;margin:0 auto}
+header{text-align:center;padding:36px 0 8px}
+header .kicker{color:#58a6ff;font-size:13px;letter-spacing:4px;margin-bottom:12px}
+header h1{font-size:30px;font-weight:800;letter-spacing:1px}
+header .sub{color:#8b949e;font-size:13px;margin-top:10px}
+.badge{display:inline-block;font-size:12px;padding:2px 10px;border-radius:20px;background:#161b22;border:1px solid #30363d;color:#8b949e;margin:3px 4px 3px 0}
+section{margin-top:36px}
+section>h2{font-size:19px;margin-bottom:16px;padding-left:12px;border-left:4px solid #58a6ff}
+.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:22px;margin-bottom:18px}
+.card h3{font-size:18px;margin-bottom:8px}
+.card h3 a{color:#58a6ff;text-decoration:none}
+.stats{font-size:13px;color:#8b949e;margin:8px 0 12px}
+.stats b{color:#f778ba;font-size:15px}
+.card p{font-size:14.5px;color:#c9d1d9;margin-bottom:10px}
+.verdict{background:#0d1117;border-left:3px solid #3fb950;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#a5d6a7;margin-top:12px}
+ul.tight{list-style:none}
+ul.tight li{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:12px 16px;margin-bottom:10px;font-size:14px;color:#c9d1d9}
+ul.tight li a{color:#58a6ff;text-decoration:none;font-weight:600}
+code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
+footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
+</style></head>
+<body><div class="wrap">
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 12月30日</h1><div class="sub">2026-12-30 08:21（Asia/Shanghai）采集 · 数据源 github.com/trending 未登录页面解析 · 今日主线：技能包统治榜单——工程技能、设计词汇、游戏美术三线齐热，红队智能体日增登顶</div></header>
+<div><section><h2>重点项目</h2>
+<div class="card"><h3><a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a></h3>
+<div><span class="badge">Render Anything Engine</span><span class="badge">日榜新上榜</span><span class="badge">React 写视频/3D/游戏、本机 GPU 渲染</span></div>
+<div class="stats">日榜第 5 位新上榜 · 今日新增 <b>295</b> 星 · 总星 <b>7,761</b> · TypeScript 榜第 1 位</div>
+<p>告诉 AI 你想做什么，它用 React 与 TypeScript 写出来，在你自己的 GPU 上渲染：视频、动态图形、3D 场景和游戏同一套代码。底层是 Rust + Bevy 引擎，macOS、Linux、Windows 三平台；同一文件可渲染成 MP4、可实时当游戏玩、也可渲单帧给智能体自己看图修正。配套应用以对话为中心：智能体产出落进项目信息流，你可拖时间线手改、走进 3D 场景标注，批注回传智能体。<code>raea check</code> 还能在交付前查文字裁切、对比度、安全区、冻结帧与响度。今年 10 月建仓，已发 47 个版本；README 明说仍不稳定、尤其 Linux 与 Windows。许可证为 FSL-1.1-ALv2（禁做竞品，两年后转 Apache-2.0），不是严格意义的开源。</p>
+<div class="verdict">💡 适合用智能体做视频与互动内容的人：它把 Remotion 式的「代码即视频」扩到 3D 与游戏，并为智能体自查留了单帧与质检口；代价是实验期粗糙与 FSL 许可限制，商用前先读许可。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/mattpocock/skills">mattpocock/skills</a></h3>
+<div><span class="badge">真工程师的技能包</span><span class="badge">总星 36 万</span><span class="badge">反对流程接管、主张小而可组合</span></div>
+<div class="stats">日榜第 8 位新上榜 · 今日新增 <b>1,134</b> 星 · 总星 <b>360,776</b></div>
+<p>TypeScript 圈知名作者 Matt Pocock 把自己 <code>.agents</code> 目录里的日常技能开源：不搞 GSD、BMAD、Spec-Kit 那套「接管整个流程」的方法论，而是小、可改、可组合的技能，适配任意模型。直击四个失败模式：智能体没做对想要的——用 <code>/grill-me</code>、<code>/grill-with-docs</code> 先盘问对齐；太啰嗦——建共享领域语言与术语表；代码跑不通——<code>/tdd</code> 红绿重构与 <code>/diagnosing-bugs</code> 分阶段排障；堆成泥球——<code>/improve-codebase-architecture</code> 定期深挖模块。支持 Claude Code、Codex、Copilot、Gemini CLI 等多家插件或 skills.sh 安装。MIT 开源，今年 2 月建仓。</p>
+<div class="verdict">💡 适合认真用编码智能体做真实项目的人：36 万星说明「基本功技能化」是刚需；它的价值在可裁剪——挑三五个进自己的流程，别整包照单全收。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a></h3>
+<div><span class="badge">给编码智能体的设计词汇</span><span class="badge">63 条反套路规则</span><span class="badge">13.3 万星</span></div>
+<div class="stats">日榜第 9 位新上榜 · 今日新增 <b>561</b> 星 · 总星 <b>133,000</b> · Rust 榜第 2 位</div>
+<p>专治 AI 生成界面的千篇一律：Inter 字体、紫蓝渐变、卡中卡、灰字压彩底。它给智能体一套设计词汇与 24 条命令——<code>bolder</code>、<code>quieter</code>、<code>polish</code>、<code>critique</code>、<code>audit</code> 等，每条加载针对该动作的打法并指向具体目标；<code>init</code> 先写 <code>PRODUCT.md</code>、<code>document</code> 沉淀 <code>DESIGN.md</code>，后续命令都读这两份上下文。核心武器是 63 条确定性规则的套路检测器：不用大模型、不要 API 密钥，可跑在智能体钩子、CI 命令行或 Chrome 扩展里，输出 SARIF/GitHub 标注。还支持浏览器内 live 模式点选元素热换变体。Apache-2.0，2025 年 11 月建仓，已发 221 个版本。</p>
+<div class="verdict">💡 适合用智能体做前端、又受够默认审美的人：检测器是确定性规则、可进 CI 门禁，这是它区别于「提示词求好看」的关键；live 模式只限本地检出，别往生产站注入。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/HeyPuter/everything">HeyPuter/everything</a></h3>
+<div><span class="badge">重写全世界软件</span><span class="badge">单仓几十款开源替代品</span><span class="badge">Office 到 CAD 全覆盖</span></div>
+<div class="stats">日榜第 10 位新上榜 · 今日新增 <b>692</b> 星 · 总星 <b>17,462</b></div>
+<p>口号毫不谦虚：从零重建并开源全世界的软件。一个单体仓库装下几十款应用，逐个对标专有产品——Spreadsheet 对 Excel、Documents 对 Word、Photo Studio 对 Photoshop、CAD 对 AutoCAD、Teamchat 对 Slack、CRM 对 Salesforce，还有会议、邮件、日历、会计、开票、项目管理乃至棋类游戏，每款都有在线试用与独立源码目录，Node.js 22.12 以上即可本地跑。MIT 开源，今年 10 月建仓，两个多月 922 次提交。完成度显然参差：README 只给对标表与试用链接，不承诺与原版功能等价。</p>
+<div class="verdict">💡 适合想找开源替代、或研究「AI 时代重写 SaaS」可行性的人：当目录与灵感库极好，当生产替代要逐款验数据迁移与边缘功能；星数涨的是野心，留存看完成度。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a></h3>
+<div><span class="badge">自主红队智能体</span><span class="badge">日增全场最高</span><span class="badge">月榜连冠</span></div>
+<div class="stats">日榜第 2 位（昨日第 4 位）· 今日新增 <b>2,508</b> 星，为日榜最高 · 总星 <b>30,372</b> · 月榜第 1 位、月增 <b>22,629</b> · 周榜第 15 位新上榜</div>
+<p>昨日已深讲，今天只报异动：日增从 1,546 涨到 2,508、登顶全场，名次升至第 2，总星一天净增两千余并突破 3 万；月榜继续第 1 位，月增从 20,027 涨到 22,629，周榜也新上榜第 15 位。它按真实对手方式跑侦察、利用、提权、横向移动与 C2 攻击链，行动前由操作者批准目标与交战规则，命令隔离在 Kali 沙箱专用网络。Apache-2.0，2025 年 6 月建仓，项目方自报 XBOW 基准 102/104。</p>
+<div class="verdict">💡 连续两天加速，说明「能真打的红队智能体」需求在升温；沙箱隔离与规则前置是底线，任何使用必须在明确授权范围内，基准分仍是项目方自测。</div>
+</div>
+</section>
+<section><h2>日榜其余项目一句话</h2>
+<ul class="tight">
+<li><a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a>（第 1 位，+2,086，总星 12,989）：昨日登顶的 2D 游戏美术技能包守住榜首，日增再放大，并杀入周榜第 4 位、月榜第 23 位。</li>
+<li><a href="https://github.com/Thysrael/Horizon">Thysrael/Horizon</a>（第 3 位，+1,197，总星 23,757）：AI 新闻雷达退一位，但周榜连冠、月榜新上榜第 14 位。</li>
+<li><a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a>（第 4 位，+1,877，总星 5,115）：开源微信客户端日增翻倍有余，Rust 榜继续居首，作者 thisnick 位列开发者榜第 6 位。</li>
+<li><a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow</a>（第 6 位新上榜，+280，总星 96,661）：老牌 RAG 引擎自称长成「智能体原生数据库/上下文基础设施」，Go 榜居首。</li>
+<li><a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a>（第 7 位，+1,676，总星 130,232）：给智能体装眼睛的 CLI 热度延续，周榜新上榜第 11 位、周增 6,938。</li>
+<li><a href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a>（第 11 位新上榜，+390，总星 277,501）：Nous Research 的「与你一起成长的智能体」以 27.7 万总星压轴进榜。</li>
+</ul>
+</section>
+<section><h2>周榜 / 月榜动向</h2>
+<ul class="tight">
+<li>周榜：Thysrael/Horizon 连冠（周增 7,285）；NVIDIA/NOCA 新上榜直冲第 2 位（周增 7,007，英伟达开源桌面/浏览器/终端 computer-use 智能体）；0x0funky/agent-sprite-forge 从第 11 位升至第 4 位，nextlevelbuilder/ui-ux-pro-max-skill 从第 13 位升至第 8 位（周增 8,920，为周榜最高）；Panniantong/Agent-Reach、sergebulaev/linkedin-skills、BitterSecurity/Decepticon、anthropics/sandbox-runtime、google/or-tools、opendatalab/MinerU 六支新上榜。</li>
+<li>月榜：BitterSecurity/Decepticon 连冠（月增 22,629）；google-gemini/demolab 新上榜直冲第 2 位（月增 9,343，Gemini 模型演示的技能与脚本集）；Thysrael/Horizon（第 14 位）、EL4CTEO/blender-skills（第 18 位，Blender 工作流技能包）、0x0funky/agent-sprite-forge（第 23 位）新上榜；stablyai/orca 月增 78,849 仍是月榜增速王，ccch1mneyyy/dsh-Go 月增 52,290 紧随其后。</li>
+</ul>
+</section>
+<section><h2>开发者榜与分语言榜</h2>
+<ul class="tight">
+<li>开发者榜：sokrypton 居首（代表作 colabfold-agents）；runkids 第 2 位（代表作 skillshare，技能同步工具）；phantomptr 第 3 位（代表作 ps5upload）；agent-wechat 作者 thisnick 第 6 位。</li>
+<li>分语言榜：Python 榜前列与日榜高度重合，Decepticon 日增 2,508 居首；TypeScript 榜 shinyobjectz/raea 居首，lusor-ai/lusor（+662，智能体上真手机）次之，pingdotgg/t3code 日增 1,526 最抢眼；Rust 榜 thisnick/agent-wechat 居首、pbakaus/impeccable 次之；Go 榜 infiniflow/ragflow 居首，BaaRai/ARTEX 日增 1,666（AI 自主渗透测试系统，总星 58,215）增速最猛。</li>
+</ul>
+</section>
+<section><h2>数据口径</h2>
+<p>数据来自 github.com/trending 未登录页面解析，2026-12-30 08:21（Asia/Shanghai）采集：日榜 11 条、周榜 18 条、月榜 23 条、开发者榜 25 条、分语言榜 Python 15 / TypeScript 17 / Rust 10 / Go 17 条，采集无错误。周期新增星数为页面标注的对应周期增量，总星数为采集时点值；名次变化与昨日同口径数据对比；项目背景经各仓库 README 核实，项目方自报数字已注明。</p>
+</section>
+<footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
+</div></div></body></html>
