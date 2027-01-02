@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GitHub 热榜解说 · 1月1日</title><style>
+<title>GitHub 热榜解说 · 1月2日</title><style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:#0d1117;color:#e6edf3;line-height:1.75;padding:24px 16px 64px}
 .wrap{max-width:720px;margin:0 auto}
@@ -26,64 +26,68 @@ code{background:#0d1117;padding:1px 6px;border-radius:6px;font-size:13px}
 footer{margin-top:44px;text-align:center;color:#6e7681;font-size:12px}
 </style></head>
 <body><div class="wrap">
-<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 1月1日</h1><div class="sub">2027-01-01 08:21（Asia/Shanghai）采集 · 日榜 11 / 周榜 14 / 月榜 23 · 新年第一榜：显卡「开核」一天涨 1,774 星，技能与 Agent 基础设施继续霸榜</div></header>
-<div><p>今日主题：显卡「开核」一天涨 1,774 星，技能与 Agent 基础设施继续霸榜</p>
+<header><div class="kicker">DAILY DIGEST</div><h1>GitHub 热榜解说 · 1月2日</h1><div class="sub">2027-01-02 08:21（Asia/Shanghai）采集 · 日榜 15 / 周榜 14 / 月榜 25 · 显卡「开核」登顶日榜，技能、联网与全模态模型三线并进</div></header>
+<div><p>今日主题：显卡「开核」登顶日榜，技能、联网与全模态模型三线并进</p>
 <section><h2>重点项目</h2>
 <div class="card"><h3><a href="https://github.com/physicsdolphin/nv-uefi-unlocker">physicsdolphin/nv-uefi-unlocker</a></h3>
 <div><span class="badge">Rust</span><span class="badge">UEFI 预驱动</span><span class="badge">NVIDIA GPU 解锁</span></div>
-<div class="stats">日榜第 10 · 今日新增 1,774 星 · 总星 7,761 · Fork 555</div>
-<p>一款在操作系统驱动加载之前、从 UEFI 阶段动手解除 NVIDIA 消费级显卡性能限制的工具，覆盖 GTX 16 与 RTX 20/30/40 系列，Windows、Linux 与 Hackintosh 等任意 EFI 可启动系统均可。从 U 盘启动即可，不刷 VBIOS、断电即恢复原状。它针对的是两类「刀法」：一是 Tensor 计算的半速限制，二是被屏蔽的 SM/TPC/GPC 计算单元。仓库 README 称实测 FP16/BF16/TF32 张量吞吐最高约 2.6 倍（逐卡数据与功耗墙约束见其兼容性矩阵）。昨天它还在日榜靠后，今天单日新增 1,774 星、占总星近四分之一，是全榜增速最异常的一个。导火索很具体：12 月 31 日更新宣称 TU106 版 GTX 1650（1f0a）被解锁成满血 TU106，14→36 SM、CUDA 核心 +157%，Tensor/RT 阵列随之恢复——「GTX 变 RTX」这种标题自带传播力。提醒一句：这是固件层操作，逐卡兼容性差异大，动手前务必先读其 FAQ 与兼容性矩阵，别拿主力卡盲试。</p>
-<div class="verdict">💡 适合本地跑 AI 推理/出图的老卡用户围观：免费算力很香，但先核对自己的卡型与芯片代号再决定。</div>
+<div class="stats">日榜第 1（昨日第 10）· 今日新增 1,564 星 · 总星 9,559 · Fork 648</div>
+<p>昨天还在日榜第 10，今天直接登顶，而且是全榜单日新增最高。它在操作系统驱动加载之前的 UEFI 阶段动手，解除 GTX 16 与 RTX 20/30/40 系列被限制的 Tensor 半速与被屏蔽的 SM/TPC/GPC 单元，从 U 盘启动、不刷 VBIOS、断电即恢复。README 称实测 FP16/BF16/TF32 张量吞吐最高约 2.6 倍，12 月 31 日的更新更把 TU106 版 GTX 1650 解锁成满血 TU106（14→36 SM、CUDA 核心 +157%）。两天合计新增三千多星、占总星三分之一强，传播点很清楚：老卡免费涨算力。但这是固件层操作，逐卡兼容性差异大，动手前先核对卡型、芯片代号与兼容性矩阵。</p>
+<div class="verdict">💡 本地跑 AI 的老卡用户值得围观，先查自己的卡在不在已验证名单里，别拿主力卡盲试。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/mattpocock/skills">mattpocock/skills</a></h3>
 <div><span class="badge">Shell</span><span class="badge">Agent 技能</span><span class="badge">工程师工作流</span></div>
-<div class="stats">日榜第 2 · 今日新增 1,489 星 · 总星 363,589 · Fork 30,739</div>
-<p>一句简介：「Skills for Real Engineers. Straight from my .agents directory.」——把作者自己 .agents 目录里的技能原样开源。总星 36.3 万、Fork 3 万，是今天日榜里体量最大的仓库，单日仍能新增近 1,500 星，说明「技能包」已经从尝鲜变成了开发者标配式收藏：大家不再只装编码 Agent 本体，而是成套搬运别人调教好的工作流。它和日榜第 1 的 agent-sprite-forge、月榜里成片的 skills 仓库互相印证——2026 年下半年以来，热榜的竞争单位从「模型/框架」下沉到了「技能与流程」。这类仓库的价值不在代码量，而在可复用的判断：什么任务该拆、怎么验收、哪里设门禁。对团队而言，照抄不如挑两三条改成自己的规范，技能越堆越多时，冲突与过期才是真问题。</p>
-<div class="verdict">💡 还没给编码 Agent 建技能库的团队值得翻一遍：先学结构，再挑与自己流程合拍的条目。</div>
-</div>
-<div class="card"><h3><a href="https://github.com/0x0funky/agent-sprite-forge">0x0funky/agent-sprite-forge</a></h3>
-<div><span class="badge">Python</span><span class="badge">Agent 技能</span><span class="badge">2D 游戏美术</span></div>
-<div class="stats">日榜第 1 · 今日新增 1,260 星 · 总星 15,932 · 周榜 +8,531 星</div>
-<p>一组 Agent 技能，把一句话需求变成 2D 游戏美术：角色、动作、地图，乃至能在浏览器里直接玩的完整游戏。支持 Claude Code、Codex、Grok 与 Antigravity，宣称一份 AI 订阅即可、无需 API Key。它的打法很聪明：先让 Agent 用三四种风格各画一小块场景，用户选定后全程沿用该风格——8-bit、16-bit、HD-2D、水墨等八种风格同场演示同一场战斗，传播素材拉满。分工上 Claude 负责导演与逐像素修补、能画图的模型负责落笔，README 还给了不同组合做同一动作的耗时对照（单次运行、非排名）。日榜第一、周榜一周 +8,531 星、总星 1.59 万，势头还没停。它证明技能类项目的天花板不在「提示词合集」，而在把审美流程固化成可复现的生产线。</p>
-<div class="verdict">💡 独立游戏与像素风爱好者必看；做内容的人也能借它的「先选风格样张」流程管 AI 出图一致性。</div>
+<div class="stats">日榜第 2 · 今日新增 1,051 星 · 总星 364,807 · Fork 30,851</div>
+<p>总星 36.4 万的日榜体量冠军，单日仍新增上千星。它的主张和多数「流程框架」相反：不接管你的开发流程，只给一堆小而可组合的技能，源自作者自己的 .agents 目录，适用于任何模型。README 把四类常见失败讲得很透——Agent 没做对想要的、话太多、代码跑不通、代码库变成一团泥——对应解法分别是先盘问对齐、建共享术语表、TDD 与诊断闭环、持续改善架构。技能已经从提示词收藏进化成工程纪律的载体，这也是它在 Claude Code、Codex、Copilot、Gemini CLI 全渠道分发的原因。照抄整包不如挑两三条改成团队自己的规范。</p>
+<div class="verdict">💡 还没给编码 Agent 建技能库的团队，先学它的结构与取舍，再挑合拍的条目落地。</div>
 </div>
 <div class="card"><h3><a href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a></h3>
-<div><span class="badge">TypeScript</span><span class="badge">Agent 联网</span><span class="badge">网页抓取基础设施</span></div>
-<div class="stats">日榜第 6 · 今日新增 1,189 星 · 总星 227,352 · Fork 11,852</div>
-<p>定位一句话：给 Agent 用的知识基础设施——把 Agent 接到整个 Web 上。网页抓取、清洗成模型可读的文本，这类「脏活」在 Agent 时代从配角变成了刚需：模型再强，读不到、读不准实时网页就只能编。总星 22.7 万、单日 +1,189 星，老牌项目还能保持这种增速，靠的是 Agent 应用井喷带来的刚性需求。它和今天榜上的 MinerU（文档转 Markdown）、Agent-Reach（给 Agent 装眼睛读各平台）是同一条暗线：谁掌握「把外部世界变成干净上下文」的入口，谁就卡住 Agent 产业链的咽喉。对自建 Agent 的团队，选型时别只比抓取成功率，还要看反爬合规、速率与成本——抓得猛不等于抓得久，尊重目标站规则才是长期可用。</p>
-<div class="verdict">💡 在做 Agent 联网能力的团队，把它与自研抓取、浏览器方案放在一起按成功率与合规成本实测再选。</div>
+<div><span class="badge">TypeScript</span><span class="badge">Agent 联网</span><span class="badge">知识基础设施</span></div>
+<div class="stats">日榜第 3 · 今日新增 909 星 · 总星 228,327 · Fork 11,923</div>
+<p>定位是「给 Agent 用的知识基础设施」：把 Agent 接到整个 Web，并接入其自称的 Alexandria 资料库。网页抓取与清洗听起来是脏活，但在 Agent 时代它是刚需——模型读不到、读不准实时网页，就只能编。22.8 万总星的老项目还能单日 +909，靠的是 Agent 应用井喷带来的刚性需求；它与周榜的 MinerU（文档转 Markdown）、Agent-Reach（读各平台内容）是同一条暗线：谁掌握「把外部世界变成干净上下文」的入口，谁就卡住产业链咽喉。自建联网能力的团队选型时，别只比抓取成功率，反爬合规、速率与成本决定能用多久。</p>
+<div class="verdict">💡 做 Agent 联网的团队，把它与自研抓取、浏览器方案按成功率与合规成本一起实测再选。</div>
 </div>
-<div class="card"><h3><a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU</a></h3>
-<div><span class="badge">Python</span><span class="badge">文档解析</span><span class="badge">PDF 转 Markdown/JSON</span></div>
-<div class="stats">日榜第 4 · 今日新增 968 星 · 总星 90,573 · 周榜 +4,706 星</div>
-<p>把 PDF、Office 等复杂文档转成 LLM 可直接用的 Markdown/JSON，面向 Agentic 工作流。总星 9 万、日榜 +968、周榜一周 +4,706，连续多日在榜，属于「不性感但人人要用」的基础设施：企业知识库、RAG、研报与论文处理，第一步永远是把版式复杂的文档拆干净——表格、公式、双栏、扫描件，任何一处拆错，后面检索与生成全跟着错。文档解析这条赛道拼的不是演示效果，而是长尾版式的鲁棒性与批处理成本，MinerU 能长期留在热榜，说明它在真实语料上经得起用。选型建议很实在：拿自己最难看的 20 份文档（带合并单元格的表、扫描件、公式页）做验收集，逐项比对结构还原度，再谈速度与部署方式。</p>
-<div class="verdict">💡 做知识库/RAG 的团队先用自有难文档验货，别被示例 PDF 的效果说服。</div>
+<div class="card"><h3><a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB/MiniCPM-o</a></h3>
+<div><span class="badge">Python</span><span class="badge">全模态模型</span><span class="badge">全双工交互</span></div>
+<div class="stats">日榜第 6（昨日第 11）· 今日新增 362 星 · 总星 28,368 · Fork 2,228</div>
+<p>清华 THUNLP 与面壁智能的开源全模态模型线，12 月 29 日刚开源 MiniCPM-o 5.5，热度延续到今天并从日榜第 11 升到第 6。新版是 35B-A3B MoE 架构，主打原生全双工：边看实时视频、边听、边说、边推理、边调工具，工具运行时也不中断对话，还能把长程任务委派给后台 Agent。README 称其在多项全双工基准上居 100B 以下开源模型前列，并能在 M4 iPad 上本地实时运行（自述数据，未独立实测）。同门的 VoxCPM 今天新进周榜，语音与全模态这条线在榜上互相抬轿。对做实时语音/视觉 Agent 的人，这是少数权重、部署指南都齐的开源选项。</p>
+<div class="verdict">💡 做全双工语音或桌面 Agent 的团队值得拿权重实测延迟与打断体验，别只看基准分。</div>
+</div>
+<div class="card"><h3><a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a></h3>
+<div><span class="badge">TypeScript</span><span class="badge">AI 渗透测试</span><span class="badge">安全 Agent</span></div>
+<div class="stats">日榜第 7 · 今日新增 444 星 · 总星 56,459 · Fork 6,652</div>
+<p>面向 Web 应用与 API 的 AI 渗透测试工具：先读源码找攻击面，再真执行利用来证明漏洞，而不是只报一堆疑似问题。「能复现才算漏洞」的证据导向，正是安全 Agent 与传统扫描器拉开差距的地方——误报越少，开发团队越愿意把它接进流水线。5.6 万总星、单日 +444，且周榜榜首的 Decepticon、月榜的 ARTEX 同属自主渗透方向，安全是这段时间热榜最热的垂直赛道之一。提醒同样重要：这类工具只能对自有或已获授权的系统使用，授权边界先于技术好奇心。</p>
+<div class="verdict">💡 有自有 Web/API 资产的团队可评估把它放进上线前检查，先在隔离环境验证误报率。</div>
 </div>
 </section>
 <section><h2>日榜其余项目</h2>
 <ul class="tight">
-<li><a href="https://github.com/KeygraphHQ/shannon">KeygraphHQ/shannon</a> — AI 渗透测试：读源码找攻击面，并真执行利用来证明漏洞，总星 55,995、今日 +207；「能复现才算漏洞」的证据导向是对的。</li>
-<li><a href="https://github.com/soxoj/maigret">soxoj/maigret</a> — 按用户名从 3 万个网站拼人物档案的 OSINT 工具，总星 42,929、今日 +152；用前先想清授权与隐私边界。</li>
-<li><a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> — Render Anything Engine：让 AI 用 TypeScript（Solid + Three.js）在本机 GPU 上做视频、动效、3D 与游戏，总星 9,554、今日 +318、周榜新进 +2,488；「影片即代码」且多版本共享渲染是亮点，许可证为 FSL-1.1-ALv2、两年后转 Apache 2.0。</li>
-<li><a href="https://github.com/hatchet-dev/hatchet">hatchet-dev/hatchet</a> — Go 写的后台任务、AI Agent 与持久化工作流编排引擎，总星 8,752、今日 +35；增速不高，胜在定位扎实。</li>
-<li><a href="https://github.com/bytedance/deer-flow">bytedance/deer-flow</a> — 字节开源的长程 SuperAgent 框架：沙箱、记忆、工具、技能、子 Agent 与消息网关齐备，总星 88,274、今日 +376。</li>
-<li><a href="https://github.com/OpenBMB/MiniCPM-o">OpenBMB/MiniCPM-o</a> — 「边看、边听、边说、边想、边行动」的全模态模型，总星 28,037、今日 +213；同门 VoxCPM 昨日在日榜，今天换它接棒。</li>
+<li><a href="https://github.com/t8y2/motty">t8y2/motty</a> — SSH、SFTP、端口转发、VNC/RDP、AI 助手与 MCP 塞进一个原生窗口的 Go 桌面应用，也可经 Docker 在浏览器跑，总星 6,902、今日 +124。</li>
+<li><a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> — 一条命令查数百个模型与服务商中哪些能在你的硬件上跑，总星 42,467、今日 +45；本地选模型的实用小工具。</li>
+<li><a href="https://github.com/soxoj/maigret">soxoj/maigret</a> — 按用户名从 3 万个网站拼人物档案的 OSINT 工具，总星 43,750、今日 +684，为 Python 榜单日最高；用前先想清授权与隐私边界。</li>
+<li><a href="https://github.com/google/osv-scanner">google/osv-scanner</a> — Google 的漏洞扫描器，Go 编写，总星 12,626、今日 +144。</li>
+<li><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a> — 主打真正独立的浏览器引擎，总星 73,608、今日 +161；不依赖现有引擎的长期工程。</li>
+<li>unslothai/unsloth — 本地运行与训练 LLM 和扩散模型，支持 GGUF、MLX 等格式，总星 86,595、今日 +200、月榜 +6,034。</li>
+<li>huggingface/speech-to-speech — Hugging Face 的开源语音 Agent 构建工具，总星 14,750、今日 +195。</li>
+<li>hatchet-dev/hatchet — Go 写的后台任务、AI Agent 与持久化工作流编排引擎，总星 9,130、今日 +309。</li>
+<li>NVIDIA/SkillEvaluator — NVIDIA 的 Agent 技能与插件多层评估框架：质量门禁、安全扫描、兼容性检查与真实 Agent 评测，总星 5,861、今日 +177；技能生态开始补「验收」这一环。</li>
+<li>DavidHDev/react-bits — 大型开源动画与交互 React/Next.js 组件库，自称同时为人类与 AI Agent 而建，总星 56,679、今日 +397。</li>
 </ul>
 </section>
 <section><h2>周榜与月榜动向</h2>
 <ul class="tight">
-<li>周榜：<a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea</a> 与 <a href="https://github.com/google/or-tools">google/or-tools</a>（运筹优化工具集，一周 +2,299）新进，<a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> 从月榜杀回周榜、一周 +13,294 为全榜最高；<a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> 一周 +9,499、<a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a> 回榜 +8,475，Agent 安全与 Agent 联网两条线周维度都在加速。</li>
-<li>月榜：格局基本稳定，<a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a> 以一月 +26,025 居首，<a href="https://github.com/jesdga95/basalt">jesdga95/basalt</a>（Blackwell 本地推理引擎）升至第 2；<a href="https://github.com/stablyai/orca">stablyai/orca</a> 一月 +82,420 仍是月榜增速王，<a href="https://github.com/ccch1mneyyy/dsh-Go">ccch1mneyyy/dsh-Go</a> +54,433 紧随。</li>
+<li>周榜：OpenBMB/VoxCPM（无分词器多语言 TTS，一周 +2,621）、bytedance/deer-flow（字节长程 SuperAgent 框架）与 NVIDIA/warp（GPU 加速仿真/机器人框架，一周 +1,550）新进；BitterSecurity/Decepticon 一周 +9,949 为周榜最高，Panniantong/Agent-Reach +8,655、Thysrael/Horizon +7,767 紧随。</li>
+<li>月榜：artemnovitckii/claude-animation-skills（十六个做动画短片的 Claude Code 技能）与 fastrepl/anarlog（本地优先 AI 会议笔记，一月 +5,578）新进；stablyai/orca 一月 +81,861 仍是月榜增速王，ccch1mneyyy/dsh-Go +54,919 次之，BitterSecurity/Decepticon 以一月 +26,819 居月榜首位。</li>
 </ul>
 </section>
 <section><h2>开发者榜与分语言榜</h2>
 <ul class="tight">
-<li>开发者榜：<a href="https://github.com/koala73">koala73</a> 凭 worldmonitor 居首；<a href="https://github.com/physicsdolphin">physicsdolphin</a> 随 nv-uefi-unlocker 爆发进榜；<a href="https://github.com/ruvnet">ruvnet</a> 以 RuView 在榜，其 ruflo 也在 TypeScript 榜。</li>
-<li>分语言榜：TypeScript 榜 <a href="https://github.com/cursor/plugins">cursor/plugins</a> 今日 +1,946 为各语言榜单日最高，<a href="https://github.com/morluto/rea">morluto/rea</a> 总星已达 518,361、今日 +1,416；Python 榜 Decepticon +1,413；Rust 榜 <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a>（给编码 Agent 的设计语汇）+937；Go 榜 <a href="https://github.com/BaaRai/ARTEX">BaaRai/ARTEX</a>（AI 自主渗透）+1,420——安全 Agent 在四个语言榜里占了三席。</li>
+<li>开发者榜：ruvnet 凭 ruflo 居首，thelegendtubaguy 与 MervinPraison（PraisonAI）分列二三；physicsdolphin 随 nv-uefi-unlocker 登顶进到第 11。</li>
+<li>分语言榜：TypeScript 榜 shinyobjectz/raea 今日 +1,014 为各语言榜单日最高；Go 榜 BaaRai/ARTEX（自主渗透平台）+869；Rust 榜由 nv-uefi-unlocker 领跑；Python 榜 maigret +684 居首——安全与 Agent 工具在四个语言榜里继续占席。</li>
 </ul>
 </section>
 <section><h2>数据口径</h2>
-<p>数据来自 github.com/trending 未登录页面解析，2027-01-01 08:21（Asia/Shanghai）采集：日榜 11 条、周榜 14 条、月榜 23 条、开发者榜 25 位、分语言榜 Python 16 / TypeScript 15 / Rust 9 / Go 20，采集无错误。周期新增星数为页面标注的对应周期增量；项目功能与数据为仓库简介及 README 自述，已标注来源口径，未做独立实测。</p>
+<p>数据来自 GitHub Trending 未登录页面解析，2027-01-02 08:21（Asia/Shanghai）采集：日榜 15 条、周榜 14 条、月榜 25 条、开发者榜 25 位、分语言榜 Python 15 / TypeScript 18 / Rust 16 / Go 20，采集无错误。周期新增星数为页面标注的对应周期增量；项目功能与性能数字为仓库简介及 README 自述，已标注口径，未做独立实测。</p>
 </section>
 <footer>数据来源 github.com/trending（周期新增星数口径）<br>由 Muse 每日自动生成</footer>
 </div></div></body></html>
